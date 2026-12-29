@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="no">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Oppgaver – Induksjon</title>
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+        <link rel="stylesheet" href="styleOppgaver.css">
+    </head>
+    <body>
+        <nav class="side-menu" aria-label="Innholdsfortegnelse">
+            <a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+                  <a href="Teori.html" class="back-link">🧐 Til teorisiden</a>
+                  <br>
+            <strong>Innhold</strong>
+            <a href="#del-1">Faradays induksjonslov</a>
+            <a href="#del-2">Rektangulær ledersløyfe i magnetfelt</a>
+            <a href="#del-3">Energiproduksjon</a>
+        </nav>
+        <main>
+            <button class="print-button" onclick="window.print()">🖨️ Skriv til PDF</button>
+            <h1>Oppgaver – Induksjon</h1>
+            <section id="del-1">
+                <h2>Faradays induksjonslov</h2>
+
+                <article class="exercise" id="oppgave-1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En kobberring ligger i et magnetfelt, som vist på figuren.</p>
+                    <figure>
+                        <img src="ring.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 21%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Bestem retningen på den induserte strømmen hvis magnetfeltet</div>
+                    <div class="subtask">&emsp; <strong>1) </strong>minker</div>
+                    <div class="subtask">&emsp; <strong>2) </strong>øker</div>
+                    <div class="subtask">&emsp; <strong>3) </strong>er konstant.</div>
+
+                    <p>Arealet av ringen er \(0\text{,}050\,\mathrm{m}^2\) . Resistansen i kretsen er \(5\text{,}0\,\Omega\)
+                        . Med positiv retning inn i papirplanet varierer magnetfeltet slik grafen viser.</p>
+                    <figure>
+                        <img src="indgraf.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 42%;">
+                    </figure>
+                    <div class="subtask"><strong>b) </strong>Bestem fluksendringen fra 0 til \(0\text{,}40\,\mathrm{s}\).</div>
+                    <div class="subtask"><strong>c) </strong>Bestem størrelsen til den induserte spenningen mellom 0 og \(0\text{,}40\,\mathrm{s}\).</div>
+                    <div class="subtask"><strong>d) </strong>Bestem størrelsen til den induserte strømmen mellom 0 og \(0\text{,}40\,\mathrm{s}\).</div>
+                    <div class="subtask"><strong>e) </strong>Lag en graf som viser den induserte strømmen mellom 0 og \(0\text{,}60\,\mathrm{s}\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-felkrets">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En strømsløyfe med areal \(A\) og resistans \(R\) er i ro i et homogent magnetfelt. Den magnetiske
+                        flukstettheten, \(B\) , står vinkelrett på papirplanet, se figuren under. Verdien av \(B\) øker.</p>
+                    <figure>
+                        <img src="FeltKrets.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 24%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Forklar at det går en strøm i sløyfa. Hvilken vei går strømmen?</div>
+                    <p>I et tidsrom varierer \(B\) lineært med tiden \(t\), slik at vi kan skrive
+                        \[ B(t) = k\cdot t\;,\;\;\;\text{ hvor }k\text{ er en konstant}   \]                  </p>
+                    <div class="subtask"><strong>b) </strong>Bestem et uttrykk for strømmen i sløyfa.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>Lenz’ lov: Den induserte strømmen motvirker økningen i fluks.<br>
+                            <strong>b) </strong>\(I=\frac{kA}{R}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-variabelB">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>En kvadratisk spole med sidekanter på 10 cm danner en lukket krets. Spolen har 5 vindinger og er
+                        plassert i et magnetfelt \(B\) som varierer med tiden \(t\) gitt ved formelen</p>
+\[ B(t) = B_0 \cdot e^{-k\, t^2} \;,\; \text{ der } B_0 = 0\text{,}17 \text{ T } \text{ og } k = 100 \text{ s}^{-2} \]
+<p>Magnetfeltet står hele tiden vinkelrett på spoleplanet. Se figuren.</p>
+                    <figure>
+                        <img src="FeltKrets.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 24%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Regn ut fluksen gjennom spolen ved tidspunktet \(t = 0\text{,}50 \text{ s}\).</div>
+                    <div class="subtask"><strong>b) </strong>Regn ut den elektromotoriske spenningen i spolen på det samme tidspunktet.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(\Phi=AB_0e^{-kt^2}=2\text{,}36\cdot10^{-14}\,\mathrm{Wb}\) per vinding<br>
+                            <strong>b) </strong>\(|\varepsilon|=2NAB_0kt e^{-kt^2}=1\text{,}18\cdot10^{-11}\,\mathrm{V}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En kobberring faller over en magnet, slik figuren viser.</p>
+                    <figure>
+                        <img src="ringfall.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 13%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Forklar at kobberringen faller med en akselerasjon som er mindre enn
+                        tyngdeakselerasjonen, selv om vi kan se bort fra luftmotstanden.</div>
+                    <div class="subtask"><strong>b) </strong>Forklar at strømretningen i ringen snur når den passerer midten av magneten.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>Den induserte strømmen gir en magnetisk kraft som motvirker fallet.<br>
+                            <strong>b) </strong>Fluksen går fra å øke til å avta.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En magnet faller gjennom en sylinder som er laget av et elektrisk ledende materiale. På vei gjennom
+                        sylinderen induseres strømmer som om den falt gjennom en uendelig rekke lukkede sløyfer.</p>
+                    <figure>
+                        <img src="magnetfaller.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 33%;">
+                    </figure>
+                    <p>Hvilken figur viser riktige strømretninger til de induserte strømmene over og under magneten mens den faller?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                    <figure>
+                        <img src="magnetfaller2.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 13%;">
+                    </figure>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En stavmagnet slippes fra ro, med nordpolen ned, gjennom en spole. Spenningen i spolen, som funksjon
+                        av tiden, blir registrert med en datalogger.</p>
+                    <figure>
+                        <img src="IngaSlipp.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 77%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Forklar hvorfor det induseres en spenning.</div> 
+                    <div class="subtask"><strong>b) </strong>Hvorfor er absoluttverdien av spenningen mindre på den første toppen enn den andre?</div> 
+                    <div class="subtask"><strong>c) </strong>Forklar hva arealene representerer, og forklar hvorfor \(A_1 \approx A_2\).</div>
+                    <p>Magneten slippes på nytt. Denne gangen med sørpolen ned, og fra en større høyde.</p>
+                    <div class="subtask"><strong>d) </strong>Skisser en graf som viser spenning som funksjon av tid. Få fram likheter og
+                        ulikheter med grafen i oppgaveteksten.</div>  
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>Magnetisk fluks gjennom spolen endres.<br>
+                            <strong>b) </strong>Magneten har større fart ved den andre toppen.<br>
+                            <strong>c) </strong>\(\left|\int\varepsilon\,dt\right|=N|\Delta\Phi|\). Fluksen øker og avtar omtrent like mye.<br>
+                            <strong>d) </strong>Motsatt fortegn, høyere og smalere topper</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En magnet svinger i en pendelbevegelse over en spole. Vi måler spenningen over spolen når magneten
+                        svinger fra det ene ytterpunktet til det andre.</p>
+                    <figure>
+                        <img src="indSving.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 42%;">
+                    </figure>
+                    <p>Hvilken av grafene viser best den induserte spenningen som funksjon av tiden?</p>
+                    <figure>
+                        <img src="indSvingGraf.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 67%;">
+                    </figure>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En kvadratisk ledersløyfe befinner seg i et homogent magnetisk felt. Den kan dreies om en akse som
+                        står vinkelrett på feltet. Lengden av sidekantene til sløyfa er \(s\) . Den magnetiske flukstettheten
+                        er \(B\) . Ledersløyfa er i utgangspunktet i papirplanet, slik figuren viser. Ledersløyfa dreies
+                        \(180^{\circ}\) om aksen i løpet av tiden \(t\) .</p>
+                    <figure>
+                        <img src="emsrot.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 21%;">
+                    </figure>
+                    <p><strong>a) </strong>Bestem den gjennomsnittlige emsen i spolen. Uttrykk svaret med størrelsene gitt i
+                        oppgaveteksten.</p>
+                    <p><strong>b) </strong>Hvilken vei går den induserte strømmen?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(|\bar\varepsilon|=\frac{2Bs^2}{t}\) dersom feltet står normalt på sløyfa i
+                        startposisjonen</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure>
+                        <img src="Fluks.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 42%;">
+                    </figure>
+                    <p>En ledersløyfe med areal \(0\text{,}025\,\mathrm{m}^2\) ligger i et magnetfelt på
+                        \(1\text{,}5\,\mathrm{T}\) . Arealvektoren og feltlinjene er parallelle. I løpet av 0,20 sekunder
+                        roteres sløyfa slik at \(\alpha\) = \(55^{\circ}\) .</p>
+                    <div class="subtask"><strong>a) </strong>Hvor stor er den gjennomsnittlige induserte spenningen?</div>
+                    <div class="subtask"><strong>b) </strong>Bestem retningen til den induserte strømmen i kretsen.</div>
+                    <p>Den totale resistansen i kretsen er \(10\,\Omega\).</p>
+                    <div class="subtask"><strong>c) </strong>Bestem den gjennomsnittlige induserte strømmen.</div>
+                    <p>Anta at sløyfa roterer med en jevn rotasjonsfart.</p>
+                    <div class="subtask"><strong>d) </strong>Er da den induserte strømmen konstant mens den roterer?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(|\bar\varepsilon|=\frac{BA(1-\cos55^\circ)}{\Delta t}=0\text{,}080\,\mathrm{V}\)<br>
+                            <strong>c) </strong>\(I=\frac{|\bar\varepsilon|}{R}=8\text{,}0\,\mathrm{mA}\)<br>
+                            <strong>d) </strong>Nei, \(I=\frac{BA\omega\sin(\omega t)}{R}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En kobberring og strømledning ligger i papirplanet. Ledningen fører en strøm mot høyre.</p>
+                    <figure>
+                        <img src="ringLeder.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 21%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Bestem retningen på den induserte strømmen i ringen hvis strømmen i ledningen</div>
+                     <div class="subtask">&emsp; <strong>1) </strong>minker</div>                   
+                    <div class="subtask">&emsp; <strong>2) </strong>øker</div>
+                    <div class="subtask">&emsp; <strong>3) </strong>er konstant.</div>
+                    <p>Vi lar nå strømmen i ledningen være konstant, mot høyre. Vi drar ringen bort fra lederen, langs papirplanet.</p>
+                    <div class="subtask"><strong>b) </strong>Forklar at det da induseres en strøm i ringen. Hvilken retning har den induserte
+                        strømmen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En pendel består av en metallring og ei snor. Ringen har elektrisk resistans. Pendelen slippes med
+                        stram snor og beveger seg i papirplanet mot et magnetfelt som peker inn i papiret. Pendelen
+                        fortsetter ut på den andre siden. Se bort fra friksjon og luftmotstand.</p>
+                    <figure>
+                        <img src="pendelIND.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 21%;">
+                    </figure>
+                    <p>Hvordan påvirker magnetfeltet</p>
+                    <div class="subtask"><strong>a) </strong>farten til metallringen?</div>
+                    <div class="subtask"><strong>b) </strong>snordraget?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>Farten avtar ved inn- og utpassering av feltet.<br>
+                            <strong>b) </strong>Snordraget blir mindre ved samme vinkel fordi farten er mindre.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En sammensatt ledersløyfe består av en rektangeldel og en halvsirkeldel. Ledersløyfen er plassert
+                        vinkelrett på et homogent magnetfelt \(B\) som peker inn i papirplanet. Den halvsirkelformede delen
+                        dreies \(180^{\circ}\) fra posisjonen vist i figuren til venstre til posisjonen vist i figuren til
+                        høyre. Dreiingen tar tiden \(t\) .</p>
+                    <figure>
+                        <img src="induksjonssveiv.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 67%;">
+                    </figure>
+                    <p>Bestem et uttrykk for den gjennomsnittlige induserte spenningen. Uttrykk svaret med størrelser gitt i
+                        oppgaveteksten.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-grafInduksjon">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>En kvadratisk ledersløyfe er i et homogent magnetfelt. Magnetfeltet er vinkelrett på sløyfeplanet.
+                        Resistansen i sløyfa er \(R = 0\text{,}20 \Omega\) . Sidene i sløyfa er 5,0 cm.</p>
+<p>Magnetfeltet endrer seg fra 0,10 T til 0,30 T i løpet av 0,50 s.</p>
+<p><strong>a) </strong>Hva er gjennomsnittlig indusert ems i sløyfa?</p>
+<p>Grafen under viser hvordan magnetfeltet endrer seg i løpet av disse 0,50 sekundene.</p>
+                    <figure>
+                        <img src="GrafInduksjon.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 88%;">
+                    </figure>
+                    <p><strong>b) </strong>Hvor stor er strømmen gjennom sløyfa ved \(t\) = 0,25 s?</p>
+                    <p><strong>c) </strong>Skisser en graf som viser hvordan strømmen i sløyfa endrer seg med tiden.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(|\bar\varepsilon|=\frac{A\Delta B}{\Delta t}=1\text{,}0\,\mathrm{mV}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-12">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Ei sirkulær sløyfe med radius \(r_1\) ligger på et bord. Sløyfa er koblet til en spenningskilde, og
+                        en bryter K er koblet til kretsen. En spole plasseres i sentrum av sløyfa.</p>
+                    <figure>
+                        <img src="sløyfeSpole.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 33%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Forklar at det induseres en strøm i spolen idet bryteren lukkes. Hvilken retning
+                        har strømmen?</div>
+                    <p>Magnetfeltstyrken gjennom spolen kan beregnes ved formelen</p>
+                    <div class="display-math">\[ B = \frac{\pi \cdot k_m \cdot I}{r_1} \]</div>
+                    <p>der \(I\) er strømmen i sløyfa, \(k_m=2\text{,}0\cdot10^{-7}\,\mathrm{Tm/A}\) og \(r_1=30\,\mathrm{cm}\).</p>
+                    <p>Strømmen i lederen endres fra \(0\,\mathrm{A}\) til \(20\,\mathrm{A}\) i løpet av
+                        \(0\text{,}020\,\mathrm{s}\) .</p>
+                    <p>Spolen har radius \(r_2=5\text{,}0\) cm, \(N=600\) vindinger og resistansen \(R=4\text{,}0\,\Omega\).</p>
+                    <div class="subtask"><strong>b) </strong>Bestem absoluttverdien til den gjennomsnittlige induserte strømmen i spolen.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>Fluksen gjennom spolen øker når bryteren lukkes.<br>
+                            <strong>b) </strong>\(I_{\mathrm{ind}}=\frac{N\pi r_2^2\pi k_m\Delta I}{Rr_1\Delta t}=2\text{,}47\,\mathrm{mA}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-2">
+                <h2>Rektangulær ledersløyfe i magnetfelt</h2>
+
+                <article class="exercise" id="oppgave-13">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En rektangulær ledersløyfe med sidekanter \(b=15\,\mathrm{cm}\) og \(L=10\,\mathrm{cm}\) beveger seg
+                        med farten \(v=5\text{,}0\,\mathrm{cm/s}\) gjennom et magnetfelt med flukstetthet
+                        \(B=2\text{,}0\,\mathrm{T}\) . Resistansen i kretsen er \(2\text{,}0\,\Omega\) . Lengden av
+                        magnetfeltet er \(20\,\mathrm{cm}\) .</p>
+                    <figure>
+                        <img src="Sløyfe.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 27%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Bestem størrelsen og retningen til den induserte strømmen når lederen</div>
+                    <div class="subtask">&emsp; <strong>1) </strong>&nbsp; er på vei inn i feltet</div>
+                    <div class="subtask">&emsp; <strong>2) </strong>&nbsp; er på vei ut av feltet.</div>
+                    <p>Vi lar \(t=0\) være tidspunktet for når lederen begynner å bevege seg inn i feltet fra venstre side.</p>
+                    <div class="subtask"><strong>b) </strong>Tegn en graf som viser den induserte strømmen i kretsen fra \(t=0\) til
+                        \(t=7\text{,}0\,\mathrm{s}\) . La positiv retning være mot klokka.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(I=\frac{BvL}{R}=5\text{,}0\,\mathrm{mA}\) dersom \(L\) er siden vinkelrett på farten</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-14">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En rektangulær ledersløyfe går inn i et magnetfelt med farten</p>
+                    <div class="display-math">\[ v = \frac{\Delta s}{\Delta t} \]</div>
+                    <p>Altså flytter lederen seg en strekning \(\Delta s\) i løpet av tiden \(\Delta t\).</p>
+                    <figure>
+                        <img src="Sløyfe.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 27%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Forklar at endringen av arealet i løpet av tiden \(\Delta t\) er \(L\cdot\Delta s\).</div>
+                    <div class="subtask"><strong>b) </strong>Ta utgangspunkt i definisjonen av fluks og Faradays induksjonslov,</div>
+                    <div class="display-math">\[  \varphi = B \cdot A \;\;\; \text{ og } \;\;\; \varepsilon = - \frac{\Delta \varphi}{\Delta t} \]</div>
+                    <div class="subtask">&emsp; til å utlede formelen \(\varepsilon=vBL\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(\Delta A=L\Delta s\)<br>
+                            <strong>b) </strong>\(|\varepsilon|=\frac{B\Delta A}{\Delta t}=BLv\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-15">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>En kvadratisk ledersløyfe med resistans \(1\text{,}0\,\Omega\) faller inn i et magnetfelt, slik
+                        figuren viser. Magnetfeltet er også kvadratisk med sidekanter \(10\,\mathrm{cm}\) .</p>
+                    <figure>
+                        <img src="Lederfall.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 22%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Vis at akselerasjonen til ledersløyfa \(a=9\text{,}81-8\text{,}0v\).</div>
+                    <div class="subtask"><strong>b) </strong>Lag et program som beregner og skriver ut farten ledersløyfen har når den faller
+                        ut av feltet.</div>
+                    <div class="subtask"><strong>c) </strong>Hvor lang tid bruker lederen på å falle gjennom feltet?</div>
+                    <div class="subtask"><strong>d) </strong>Hva måtte startfarten til lederen vært hvis den skulle falt gjennom feltet med en
+                        konstant fart?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>d) </strong>\(v=\frac{9\text{,}81}{8\text{,}0}=1\text{,}23\,\mathrm{m/s}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-15ekstra">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>En kvadratisk ledersløyfe med masse 50 g, resistans 0,041 Ω og sidekanter 20 cm slippes fra ro, slik
+                        figuren viser. Etter 20 cm kommer sløyfa inn i et homogent magnetfelt med magnetisk flukstetthet 0,50
+                        T. Magnetfeltet har retning ut av papiret.</p>
+                    <figure>
+                        <img src="Lederfall.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 24%;">
+                    </figure>
+<p>Når sløyfa kommer inn i magnetfeltet, induseres det en spenning.</p>
+                    <div class="subtask"><strong>a) </strong>Vis at denne spenningen er på 0,20 V.</div>
+                      <div class="subtask"><strong>b) </strong>Tegn kreftene som virker på ledersløyfa idet den kommer inn i magnetfeltet, og
+                        regn ut hvor store kreftene er.</div>            
+ <div class="subtask"><strong>c) </strong>Finn strømmen som induseres, og
+strømretningen</div>   
+ <div class="subtask">&emsp; <strong>1) </strong>idet sløyfa kommer inn i feltet</div>           
+ <div class="subtask">&emsp; <strong>2) </strong>når sløyfa er helt inne i feltet</div>  
+  <div class="subtask">&emsp; <strong>3) </strong>idet sløyfa begynner å gå ut av feltet.</div>  
+   <div class="subtask"><strong>d) </strong>Tegn en skisse som viser farten til sløyfa som funksjon av tiden fra den slippes,
+                        til den er helt ute av magnetfeltet.</div>
+    <div class="subtask"><strong>e) </strong>Skriv en programkode som beregner farten til ledersløyfa idet hele ledersløyfa er
+                        ute av feltet.</div>  
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(v=\sqrt{2gh}=1\text{,}98\,\mathrm{m/s}\), \(\varepsilon=BLv=0\text{,}20\,\mathrm{V}\)<br>
+                            <strong>b) </strong>\(G=mg=0\text{,}491\,\mathrm{N}\) nedover, \(F=\frac{B^2L^2v}{R}=0\text{,}483\,\mathrm{N}\) oppover<br>
+                            <strong>c) </strong>1) \(I=4\text{,}8\,\mathrm{A}\), med klokka; 2) \(I=0\); 3) mot klokka, \(I=\frac{BLv}{R}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-bilMedSløyfe">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>På en vogn er det montert en kvadratisk ledersløyfe med sidekanter på 10 cm. Vogna med ledersløyfa
+                        har masse 0,35 kg, og resistansen til ledersløyfa er 0,00040 \(\Omega\) . Vogna beveger seg
+                        friksjonsfritt på et horisontalt underlag mot et rektangulært magnetfelt. Magnetfeltet er 5,0 cm
+                        bredt og har magnetisk flukstetthet \(B\) = 0,40 T. Se figuren.</p>
+                    <figure>
+                        <img src="sløyfeBil.jpeg"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <p>Idet ledersløyfa kommer inn i magnetfeltet, er farten \(v\) = 2,0 m/s.</p>
+                    <div class="subtask"><strong>a) </strong>Forklar at det blir indusert en strøm i ledersløyfa idet den kommer inn i
+                        magnetfeltet. Finn retningen og størrelsen på strømmen.</div>
+                    <div class="subtask"><strong>b) </strong>Lag en figur som viser kreftene som virker på vogna med ledersløyfa idet den
+                        kommer inn i magnetfeltet. Finn størrelsen på kreftene.</div>
+<p>Grafen under viser akselerasjonen til vogna som funksjon av tid mens sløyfa passerer gjennom
+magnetfeltet.</p>
+                    <figure>
+                        <img src="sløyfeBilGraf.jpeg"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 33%;">
+                    </figure>
+                                        <div class="subtask"><strong>c) </strong>Forklar formen på grafen.</div>
+                      <div class="subtask"><strong>d) </strong>Lag en programkode som beregner akselerasjonen som funksjon av tid for
+                        ledersløyfa mens sløyfa passerer gjennom magnetfeltet. Du kan la programmet skrive ut punkter med
+                        "print(t, a)", istedenfor at det tegner grafen.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>Fluksen endres. \(I=\frac{BLv}{R}=200\,\mathrm{A}\)<br>
+                            <strong>b) </strong>\(G=N=3\text{,}43\,\mathrm{N}\), \(F_B=BIL=8\text{,}0\,\mathrm{N}\) mot farten<br>
+                            <strong>c) </strong>Magnetisk bremsing ved inn- og utpassering; ingen bremsing når fluksen er konstant</p>
+                            <pre><code>x, t, v = 0, 0, 2.0
+dt = 0.0001
+while x &lt; 0.15 and v &gt; 1e-8:
+    a = -0.40**2*0.10**2*v/(0.00040*0.35) if x &lt; 0.05 or x &gt;= 0.10 else 0
+    print(t, a)
+    v += a*dt
+    x += v*dt
+    t += dt</code></pre>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-bilMedSløyfe2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Et lodd er festet til ei vogn med ei masseløs snor. Snora går over ei trinse. Vogna kan bevege seg
+                        uten friksjon på et horisontalt underlag. På en del av strekningen er det et homogent magnetfelt
+                        vinkelrett på papirplanet.</p>
+                    <figure>
+                        <img src="sløyfeBil2.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 77%;">
+                    </figure>
+<p>På vogna er det en rektangelformet leder. Massen til vogna med leder er 60 g, og massen til loddet
+er 20 g.</p>
+<p>Vogna slippes fra ro 16 cm fra magnetfeltet.</p>
+                     <div class="subtask"><strong>a) </strong>Vis at farten til lederen når den kommer inn i feltet, er 0,89 m/s.</div>
+<p>Lederen har lengde 8,0 cm og høyde 4,0 cm. Resistansen til lederen er 7,0 mΩ. Den magnetiske
+                        flukstettheten til magnetfeltet er 0,98 T.</p>
+                     <div class="subtask"><strong>b) </strong>Vis at farten til vogna er konstant på vei inn i magnetfeltet.</div>
+                                          <div class="subtask"><strong>c) </strong>Forklar at bevegelsen til vogna blir den samme uavhengig av om magnetfeltet peker
+                        inn i arket eller ut av arket.</div>
+                                                               <div class="subtask"><strong>d) </strong>Hvor lenge holder vogna konstant fart?</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(v=\sqrt{\frac{2m_lgs}{m_l+m_v}}=0\text{,}89\,\mathrm{m/s}\)<br>
+                            <strong>b) </strong>\(F_B=\frac{B^2L^2v}{R}\approx m_lg\), dermed \(a\approx0\)<br>
+                            <strong>c) </strong>Både strømmen og feltet snur, så kraftretningen er uendret.<br>
+                            <strong>d) </strong>\(t=\frac{0\text{,}080}{0\text{,}89}=0\text{,}090\,\mathrm{s}\) på vei inn</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-16">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En U-formet elektrisk leder ligger horisontalt i et homogent magnetisk felt med retning vertikalt,
+                        oppover. Metallstaven dyttes i gang mot høyre og slippes.</p>
+                    <figure>
+                        <img src="Ustang.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 42%;">
+                    </figure>
+                    <p>Se bort fra friksjon og luftmotstand.</p>
+                    <p>Forklar at det induseres en strøm, og forklar at farten til stanga avtar.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Fluksen endres når stanga beveger seg. Den induserte strømmen gir en magnetisk kraft mot fartsretningen.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-18">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En lukket strømførende krets består av en rett leder med masse \(m = 9\text{,}0\,\mathrm{g}\) som kan
+                        gli friksjonsfritt på to parallelle metallskinner. Metallskinnene har en vinkel \(\alpha=30^{\circ}\)
+                        i forhold til en horisontal bordflate. Avstanden mellom skinnene \(L = 15\,\mathrm{cm}\) .
+                        Resistansen i kretsen er \(R=40\,\mathrm{m}\Omega\) . Kretsen befinner seg i et homogent magnetfelt
+                        med flukstetthet \(B=0\text{,}30\,\mathrm{T}\) . Retningen på magnetfeltet er vertikalt oppover som
+                        vist i figuren.</p>
+                    <figure>
+                        <img src="skråplanUkrets.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 60%;">
+                    </figure>
+                    <p>Vi slipper lederen fra ro, og den begynner å gli nedover metallskinnene. Etter hvert vil lederen
+                        oppnå konstant fart.</p>
+                    <div class="subtask"><strong>a) </strong>Hvilken retning får den induserte strømmen gjennom lederen?</div>
+                    <div class="subtask"><strong>b) </strong>Tegn kreftene som virker på lederen når den glir nedover.</div>
+                    <div class="subtask"><strong>c) </strong>Forklar hvorfor lederen etter hvert vil oppnå konstant fart. Vis at denne farten
+                        er \(1\text{,}2\,\mathrm{m/s}\) .</div>
+                    <div class="subtask"><strong>d) </strong>Hvor stor er den induserte strømmen når lederen har denne konstante farten?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>b) </strong>Tyngde nedover, normalkraft normalt på skinnene og magnetisk kraft horisontalt mot bevegelsens horisontale komponent<br>
+                            <strong>c) </strong>\(mg\sin\alpha=\frac{B^2L^2v\cos^2\alpha}{R}\Rightarrow v=1\text{,}16\,\mathrm{m/s}\)<br>
+                            <strong>d) </strong>\(I=\frac{BLv\cos\alpha}{R}=1\text{,}13\,\mathrm{A}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-18liknende">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En leder med masse \(m = 0\text{,}090 \text{ kg}\) og resistans \(R = 0\text{,}080 \; \Omega\) er
+                        plassert øverst på to parallelle ledende skinner. Avstanden mellom skinnene er
+                        \(L = 0\text{,}15 \text{ m}\) . Skinnene danner vinkelen \(\alpha = 27^\circ\) med horisontalen.
+                        Lederen kan gli på skinnene. Skinnene og lederen danner en lukket krets. Et ytre magnetfelt med
+                        flukstetthet (feltstyrke) \(B = 0\text{,}91 \text{ T}\) , står vinkelrett på skinnene.</p>
+                    <figure>
+                        <img src="skrplanUkrets2.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 77%;">
+                    </figure>
+                    <p>Lederen begynner å gli nedover.</p>
+                    <div class="subtask"><strong>a) </strong>Finn retningen til den induserte strømmen i lederen.</div>
+                    <div class="subtask"><strong>b) </strong>Tegn kreftene som virker på lederen.</div>
+                    <div class="subtask"><strong>c) </strong>Forklar hvorfor bevegelsen til lederen er gitt ved likningen
+                    \[ a = g \sin \alpha - \frac{L^2B^2}{m\cdot R} \cdot v \]</div>
+                    <p>I bunnen av skråplanet er farten nesten konstant.</p>
+                    <div class="subtask"><strong>d) </strong>Hvor stor er da farten?</div>
+                    <div class="subtask"><strong>e) </strong>Skriv en programkode som beregner hvor langt lederen glir i løpet av 3,0 s.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>b) </strong>Tyngde, normalkraft og magnetisk kraft opp langs skinnene<br>
+                            <strong>c) </strong>\(I=\frac{BLv}{R}\), \(ma=mg\sin\alpha-BIL\)<br>
+                            <strong>d) </strong>\(v=\frac{mgR\sin\alpha}{L^2B^2}=1\text{,}72\,\mathrm{m/s}\)<br>
+                            <strong>e) </strong>\(s\approx4\text{,}50\,\mathrm{m}\)</p>
+                            <pre><code>s, v, t = 0, 0, 0
+dt = 0.001
+while t &lt; 3:
+    a = 9.81*__import__(&quot;math&quot;).sin(__import__(&quot;math&quot;).radians(27)) - 0.15**2*0.91**2*v/(0.09*0.08)
+    v += a*dt
+    s += v*dt
+    t += dt
+print(s)</code></pre>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-17">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>En stang med masse \(m=10\,\mathrm{g}\) kan gli friksjonsfritt på to parallelle skinner som ligger i
+                        horisontalplanet. Avstanden mellom skinnene \(d=10\,\mathrm{cm}\) . Gå ut fra at den totale
+                        resistansen i den lukkede kretsen \(R=0\text{,}50\,\Omega\) i hele oppgaven. Et homogent magnetfelt
+                        med flukstetthet \(B=1\text{,}5\,\mathrm{T}\) går vertikalt oppover.</p>
+                    <figure>
+                        <img src="stangMag2.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <p>Når stanga ligger i ro, kobles det til en spenning \(U=1\text{,}0\,\mathrm{V}\).</p>
+                    <div class="subtask"><strong>a) </strong>Tegn kreftene som virker på stanga idet spenningen kobles til.</div>
+                    <div class="subtask">Beregn akselerasjonen til stanga idet spenningen kobles til.</div>
+                    <div class="subtask"><strong>b) </strong>Forklar at det induseres en spenning når stanga begynner å bevege seg.</div>
+                    <div class="subtask"><strong>c) </strong>Vis at akselerasjonen til stanga er</div>
+                    <div class="display-math">\[ a= \frac{UBd - vB^2 d^2}{Rm} \]</div>
+                    <div class="subtask">&emsp; når farten er \(v\).</div>
+                    <div class="subtask"><strong>d) </strong>Lag en programkode som beregner hvor lang tid det tar fra stanga starter i ro,
+                        til farten er \(1\text{,}0\,\mathrm{m/s}\) .</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(G=N=0\text{,}0981\,\mathrm{N}\), \(F_B=\frac{UBd}{R}=0\text{,}30\,\mathrm{N}\), \(a=30\,\mathrm{m/s^2}\)<br>
+                            <strong>b) </strong>Fluksen endres når stanga beveger seg.<br>
+                            <strong>c) </strong>\(I=\frac{U-vBd}{R}\), \(a=\frac{IBd}{m}\)<br>
+                            <strong>d) </strong>\(t\approx0\text{,}0361\,\mathrm{s}\)</p>
+                            <pre><code>v, t = 0, 0
+dt = 0.00001
+while v &lt; 1:
+    a = (1.0*1.5*0.10 - v*1.5**2*0.10**2)/(0.50*0.010)
+    v += a*dt
+    t += dt
+print(t)</code></pre>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-Ustang">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>To parallelle ledere ligger i horisontalplanet. Avstanden mellom lederne er 0,30 m. Det er et
+                        homogent magnetfelt mellom lederne. Magnetfeltet er vertikalt rettet og har flukstetthet 1,50 T.
+                        Mellom lederne er det koblet et amperemeter. En stang med resistans 0,45 Ω kan gli friksjonsløst på
+                        lederne. Massen til stanga er 0,40 kg.</p>
+                                        <figure>
+                        <img src="UstangMedA.jpeg"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <p>Vi drar stanga med en konstant kraft på 0,50 N mot høyre. Stanga er hele tiden vinkelrett på lederne.
+                        Stanga er i ro når vi begynner å dra.</p>
+ <p>Ved tiden \(t\) = 0,50 sekunder viser amperemeteret 0,48 A, og stanga har flyttet seg 13 cm.</p>
+ <p><strong>a) </strong>Hva har den gjennomsnittlige elektromotoriske spenningen vært de første
+0,50 sekundene?</p>
+ <p><strong>b) </strong>Hva er farten til stanga ved \(t\) = 0,50 sekunder?</p>
+ <p><strong>c) </strong>Hva er akselerasjonen til stanga ved \(t\) = 0,50 sekunder?</p>
+ <p><strong>d) </strong>Hva skjer med strømmen etter hvert som stanga blir dratt mot høyre?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(\bar\varepsilon=\frac{BL\Delta x}{\Delta t}=0\text{,}117\,\mathrm{V}\)<br>
+                            <strong>b) </strong>\(v=\frac{IR}{BL}=0\text{,}48\,\mathrm{m/s}\)<br>
+                            <strong>c) </strong>\(a=\frac{F-BIL}{m}=0\text{,}71\,\mathrm{m/s^2}\)<br>
+                            <strong>d) </strong>\(I\to\frac{F}{BL}=1\text{,}11\,\mathrm{A}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-vertikalUstang">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Ei stang med masse \(m = 12 \text{ g}\) kan gli på to lange, vertikale og parallelle skinner. Stanga
+                        holder seg hele tiden horisontal og er hele tiden i kontakt med skinnene.</p>
+<p>Avstanden mellom skinnene \(L = 13 \text{ cm}\) . En spenningskilde er koblet til skinnene og har
+                        spenningen \(U\) . Skinnene, stanga og spenningskilden danner en lukket krets. Resistansen i kretsen
+                        \(R = 1\text{,}3 Ω\) . Et homogent magnetfelt med flukstetthet \(B = 0\text{,}75 \text{ T}\) står
+                        vinkelrett på vertikalplanet og kretsen.</p>
+                    <figure>
+                        <img src="UstangVertikal.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 42%;">
+                    </figure>
+<p>Spenningen justeres slik at stanga er i ro i posisjonen vist på
+figuren.</p>
+<p><strong>a) </strong>Tegn kreftene som virker på stanga, og bestem hvilken vei strømmen går.</p>
+<p><strong>b) </strong>Hvor stor er spenningen \(U\).</p>
+<p>Spenningen \(U\) endres til \(3\text{,}0 \text{ V}\). Stanga beveger seg da oppover.</p>
+<p><strong>c) </strong>Hvor stor kan den maksimale farten til stanga bli? </p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>Tyngde nedover og magnetisk kraft oppover<br>
+                            <strong>b) </strong>\(U=\frac{mgR}{BL}=1\text{,}57\,\mathrm{V}\)<br>
+                            <strong>c) </strong>\(v=\frac{U-mgR/(BL)}{BL}=14\text{,}7\,\mathrm{m/s}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                
+
+            </section>
+
+
+
+
+
+
+            <section id="del-3">
+                <h2>Energiproduksjon</h2>
+
+                                <article class="exercise" id="oppgave-20tranformator">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                        <p>I et forsøk har noen elever koblet sammen to spoler slik figuren viser. Det settes på en
+                        vekselspenning over den ene spolen (primærspolen). En datalogger registrerer spenningen over begge
+                        spolene.</p>
+                    <figure>
+                        <img src="ToSpoler2.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 33%;">
+                    </figure>
+                    <p>Figuren under viser resultatet fra forsøket.</p>                        
+                    <figure>
+                    <img src="primærSekundærMåling.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 67%;">
+                    </figure>
+                    <p>Primærspolen har 600 vindinger.</p>
+                    <div class="subtask"><strong>a) </strong>Hvor mange vindinger har sekundærspolen?</div>
+                    <div class="subtask"><strong>b) </strong>Bestem den maksimale magnetiske fluksen ut av primærspolen.</div>
+                                        <div class="subtask"><strong>c) </strong>Bestem den maksimale magnetiske fluksen inn i sekundærspolen.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(N_2=\frac{600\cdot16}{6\text{,}5}\approx1477\)<br>
+                            <strong>b) </strong>\(\Phi_{\max}=\frac{U_{\max}T}{2\pi N}=3\text{,}45\cdot10^{-5}\,\mathrm{Wb}\) per vinding<br>
+                            <strong>c) </strong>Samme fluks per vinding for ideell transformator</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-20">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I en transformator har primærspolen 4000 vindinger og sekundærspolen 1000 vindinger. Vi kobler en
+                        vekselspenning på \(220\,\mathrm{V}\) og med strømstyrke \(10 \text{ A}\) over primærspolen.</p>
+                    <div class="subtask"><strong>a) </strong>Hva er spenningen over sekundærspolen?</div>
+                    <p>Frekvensen til vekselspenningen i primærspolen er \(100\,\mathrm{Hz}\) , det vil si at spenningen
+                        snur retning 200 ganger per sekund.</p>
+                    <div class="subtask"><strong>b) </strong>Hva er frekvensen til spenningen i sekundærspolen?</div>
+                    <div class="subtask"><strong>c) </strong>Forklar hvorfor vi må ha vekselspenning i en transformator.</div>
+            <div class="subtask"><strong>d) </strong>Hvor stor er strømstyrken i sekundærspolen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(55\,\mathrm{V}\)<br>
+                            <strong>b) </strong>\(100\,\mathrm{Hz}\)<br>
+                            <strong>c) </strong>En varierende magnetisk fluks induserer spenning i sekundærspolen.<br>
+                            <strong>d) </strong>\(40\,\mathrm{A}\) (ideell transformator)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-19">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En enkel vindmølle består av en propell, en aksling og en spole. Når propellen dreies, sørger
+                        akslingen for at spolen dreier like mye.</p>
+                    <figure>
+                        <img src="Vindmølle.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <p>Spolen har areal \(0\text{,}0050\,\mathrm{m}^2\) og har \(N=200\) vindinger. Den roterer med konstant
+                        vinkelfart i et homogent magnetfelt med flukstetthet \(B=0\text{,}10\,\mathrm{T}\) .</p>
+                    <div class="subtask"><strong>a) </strong>Hva er maksimalverdien for fluksen gjennom spolen?</div>
+                    <div class="subtask"><strong>b) </strong>Hvilken strømretning får vi i spolen når den dreies litt videre fra posisjonen
+                        vist i figuren ovenfor? Er det da viktig å vite hvilken vei spolen dreies?</div>
+                    <p>Propellen gjør 5 omdreiinger på ett sekund.</p>
+                    <div class="subtask"><strong>c) </strong>Hva er maksimalverdi for den elektromotoriske spenningen i spolen?</div>
+                    <div class="subtask"><strong>d) </strong>Tegn en graf som viser den induserte spenningen som funksjon av tid.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(\Phi_{\max}=BA=5\text{,}0\cdot10^{-4}\,\mathrm{Wb}\) per vinding<br>
+                            <strong>c) </strong>\(\varepsilon_{\max}=NBA\cdot2\pi f=3\text{,}14\,\mathrm{V}\)<br>
+                            <strong>d) </strong>Sinuskurve med periode \(0\text{,}20\,\mathrm{s}\) og amplitude \(3\text{,}14\,\mathrm{V}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-21">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En spole med 10 vindinger roterer med konstant vinkelfart i et magnetfelt med magnetisk flukstetthet
+                        \(B\) . Spolen har et tverrsnittareal på \(0\text{,}010\,\mathrm{m}^2\) og resistans
+                        \(3\text{,}14\,\Omega\) .</p>
+                    <figure>
+                        <img src="sløyfeRot.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 22%;">
+                    </figure>
+                    <p>Grafen viser den induserte strømmen i spolen som funksjon av tid.</p>
+                    <figure>
+                        <img src="grafRot.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Hvor lang tid bruker sløyfen på en runde? Hva er vinkelfarten?</div>
+                    <div class="subtask"><strong>b) </strong>Hvor stor er den magnetiske flukstettheten?</div>
+                    <div class="subtask"><strong>c) </strong>Gi eksempler på hvordan induksjon kan inngå i bærekraftig produksjon av elektrisk energi.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>c) </strong>Generatorer i vindkraftverk, vannkraftverk og bølgekraftverk</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-21b">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I et forsøk lar vi en motor rotere en sirkulær leder S om en akse som står vinkelrett på feltlinjene
+                        i et homogent magnetfelt. Radien til lederen S er 10 cm.</p>
+                    <figure>
+                        <img src="roterendeforsøk.jpeg"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <p>Grafen viser et bilde av vekselspenningen i lederen under forsøket. En vannrett rute i grafen svarer
+                        til tiden 10 ms, og en loddrett rute svarer til spenningen 2 mV.</p>
+                    <figure>
+                        <img src="singraf.jpeg"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <div class="subtask">Bestem den maksimale induserte spenningen og den magnetiske feltstyrken</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>4 mV og 0,81 mT</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-22">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et enkelt vannkraftverk består av et hjul med vannbegre. En vanntilførsel fyller begrene, noe som får
+                        hjulet til å rotere. Fire magneter er plassert på hjulet, med nord- og sørpolen vendt utover
+                        annenhver gang, som vist i figuren. Magnetene passerer en spole som holdes oppe av et stativ.</p>
+                    <figure>
+                        <img src="vannkraft.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 67%;">
+                    </figure>
+                    <p>Hvordan kan økt vanntilførsel øke den maksimale induserte spenningen i spolen? Begrunn svaret ditt
+                        med Faradays induksjonslov.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Større rotasjonsfart gir større \(\left|\frac{d\Phi}{dt}\right|\) og dermed større maksimal indusert spenning</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-bølge">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Figuren under viser prinsippet til et bølgekraftverk. To sylinderformede magneter ligger med
+                        nordpolene vendt mot hverandre. De beveger seg opp og ned med bølgene, mellom to spoler.</p>
+                    <figure>
+                        <img src="bølgekraftverk..png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 77%;">
+                    </figure>
+                    <p><strong>a) </strong>Tegn det samlede feltet fra de to magnetene i området mellom dem og rundt dem.</p>
+                    <p><strong>b) </strong>Lag en hensiktsmessig figur og gjør rede for strømretningen i spolene når
+                        magnetene beveger seg nedover fra posisjonen vist på bildet over.</p>
+                    <p><strong>c) </strong>Vurder om vi henter ut mer eller mindre energi fra bølgene hvis vi snur den
+                        øverste magneten.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt.</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section class="print-answers" id="fasit">
+                <h2>Fasit</h2>
+            </section>
+        </main>
+        <script>
+            // Nummerer oppgavene og bygg utskriftsfasiten fra samme kilde.
+            // Kjøres ved innlasting, før MathJax behandler formlene.
+            const fasit = document.getElementById('fasit');
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                document.querySelectorAll('[data-oppgave-ref]').forEach(ref => {
+                    if ('oppgave-' + ref.dataset.oppgaveRef === oppgave.id) ref.textContent = index + 1;
+                });
+            });
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                const nummer = index + 1;
+                const overskrift = oppgave.querySelector('header h3');
+                if (overskrift) overskrift.textContent = `Oppgave ${nummer}`;
+                const svar = oppgave.querySelector('.screen-answer .answer');
+                const rad = document.createElement('div');
+                rad.className = 'print-answer';
+                const etikett = document.createElement('strong');
+                etikett.textContent = nummer;
+                const innhold = document.createElement('div');
+                if (svar) innhold.innerHTML = svar.innerHTML;
+                else innhold.textContent = 'Ingen fasit oppgitt.';
+                rad.append(etikett, innhold);
+                fasit.append(rad);
+            });
+        </script>
+    </body>
+</html>

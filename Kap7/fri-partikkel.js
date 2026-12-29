@@ -203,7 +203,7 @@ function tegnSannsynlighet(lambda, alpha) {
 
     const amplitude2 = 85;
 
-    const pxPerNm = 0.12;
+    const pxPerNm = 0.14;
 
     const lambdaPx = lambda * pxPerNm;
     const deltaXPx = Math.sqrt(alpha) * pxPerNm;
@@ -333,7 +333,7 @@ function tegnBølgelengde(lambdaPx) {
 
             const deltaX = Math.sqrt(alpha);
 
-            const pxPerNm = 0.12;
+            const pxPerNm = 0.14;
 
             const lambdaPx = lambda * pxPerNm;
             const deltaXPx = deltaX * pxPerNm;

@@ -1,0 +1,1622 @@
+<!DOCTYPE html>
+<html lang="no">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+        <title>Oppgaver – Gravitasjon</title>
+        <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+        <link href="styleOppgaver.css" rel="stylesheet"/>
+    </head>
+    <body>
+        <nav aria-label="Innholdsfortegnelse" class="side-menu">
+            <a class="back-link" href="../index.html">👈 Tilbake til hovedsiden</a>
+            <a class="back-link" href="Teori.html">🧐 Til teorisiden</a> <strong>Innhold</strong>
+            <a href="#del-1">Newtons gravitasjonslov, gravitasjonsfelt og sirkulære satellittbaner</a>
+            <a href="#del-3">Mekanisk energi</a> <a href="#del-4">Generell relativitetsteori (GRT)</a>
+        </nav>
+        <main>
+            <button class="print-button" onclick="window.print()">🖨️ Skriv til PDF</button>
+            <h1>Oppgaver – Gravitasjon</h1>
+
+            <section id="del-1">
+                <h2>Newtons gravitasjonslov</h2>
+
+                <article class="exercise" id="oppgave-0">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Jorda sin gjennomsnittlige radius er 6371 km og jordas masse er
+                    \(5\text{,}97 \cdot 10^{24} \text{ kg}\).</p>
+                    <div class="subtask">
+                        <strong>a)</strong> Bruk dette til å bestemme gravitasjonsfeltstyrken på overflaten av
+                        jorda.
+                    </div>
+                    Jorda er litt flattrykt ved polene, noe som gjør at polene er nærmere jordas sentrum, enn
+                    ekvator. Avstanden fra polene til senter av jorda er 6356,8 km.
+                    <div class="subtask">
+                        <strong>b)</strong> Bestem tyngdeakselerasjonen ved polene.
+                    </div>
+                    <p>Selv om Mount Everest er det høyeste fjellet i verden, er ikke dette det stedet på
+                    jordoverflaten som er lengst fra jorda sitt senter. El Chimborazo er en fjelltopp nær
+                    ekvator, som er det stedet på jorda som er lengst fra jordas senter. Avstanden fra
+                    fjelltoppen til jordas senter er 6384,4 km.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="Chimborazo.png" style="width: 52%;"/>
+                    </figure>
+                    <div class="subtask">
+                        <strong>c)</strong> Bestem tyngdeakselerasjonen på fjelltoppen.
+                    </div>
+                    I tillegg til at gravitasjonsfeltstyrken er lavere på El Chimborazo enn andre steder på
+                    jorda, blir man i tillegg lettere her fordi jorda roterer. Dette blir som å kjøre over en
+                    bakketopp med bil.
+                    <div class="subtask">
+                        <strong>d)</strong> Ta hensyn til sentripetalakselerasjonen, og beregn den "effektive
+                        tyngdeakselerasjonen" på fjelltoppen.
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong> \(9\text{,}81 \text{ N/kg}\) <strong>b)
+                            \(9\text{,}85 \text{ N/kg}\)</strong> <strong>c) \(9\text{,}77 \text{ N/kg}\)</strong>
+                            <strong>d) \(9\text{,}74 \text{ N/kg}\)</strong></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Bildet er hentet fra ESA (European Space Agency) og viser den internasjonale romstasjonen
+                    (ISS), som går i en sirkelbane 400 km over jordoverflaten.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="ISSesa.jpg" style="width: 42%;"/>
+                    </figure>
+                    <div class="subtask">
+                        <strong>a)</strong> Bestem tyngdeakselerasjonen 400 km over jordoverflaten.
+                    </div>
+                    <div class="subtask">
+                        <strong>b)</strong> Bestem banefarten og omløpstiden til romstasjonen.
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(8\text{,}69\,\mathrm{m/s^2}\)<br/>
+                            b) \(v=\sqrt{\frac{\gamma M}{r}}=7\text{,}67\,\mathrm{km/s}\),
+                            \(T=\frac{2\pi r}{v}=92\,\mathrm{min}\).</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Bruk \(g_0=10\,\mathrm{m/s^2}\) ved jordoverflaten. <br>
+                    Gravitasjonskraften til en asteroide med masse \(100\) kg ved jordoverflaten er da
+                    \(1\,\mathrm{kN}\). Jordas radius er \(R\).</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="astR.png" style="width: 19%;"/>
+                    </figure>
+                    <div class="subtask">
+                        <strong>a)</strong> Hvor stor er gravitasjonskraften på asteroiden hvis den er en høyde
+                        \(R\) over jordoverflaten?
+                    </div>
+                    <div class="subtask">
+                        <strong>b)</strong> Hvor langt fra jordoverflaten må asteroiden være hvis
+                        gravitasjonskraften skal være \(1\text{,}0\,\mathrm{N}\)?
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(G=\frac{1000}{4}=250\,\mathrm{N}\)<br/>
+                            b)
+                            \(G = 1\text{,}0 \text{ kN}\;\; \Rightarrow \; g = \frac{g_0}{10} = \gamma \frac{M}{(\sqrt{10}\,R)^2}\),
+                            altså \(\left(\sqrt{10}-1\right)\, R\).</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-14">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Planeten X har massen \(m\) og radius \(r\). Gravitasjonsfeltstyrken på overflaten er
+                    \(g\). Planeten Y har også massen \(m\), men gravitasjonsfeltstyrken på overflaten av Y er
+                    \(2g\).</p>
+                    <p>Bestem radien til planet Y. Uttrykk svaret med \(r\).</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(r_Y=\frac{r}{\sqrt{2}}\).</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Månen er vist i tre posisjoner i sin bane rundt jorda. Figuren viser ikke riktige
+                    størrelsesforhold.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="soljordmåne.png" style="width: 42%;"/>
+                    </figure>
+                    <p><strong>a)</strong> Bestem et uttrykk for gravitasjonsfeltstyrken fra jorda og sola i
+                    posisjon 1.</p>
+                    <p><strong>b)</strong> Bestem et uttrykk for gravitasjonsfeltstyrken fra jorda og sola i
+                    posisjon 3.</p>
+                    <p><strong>c)</strong> Bestem et uttrykk for gravitasjonsfeltstyrken fra jorda og sola i
+                    posisjon 2.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong> \( g =  \gamma \frac{m}{r^2} + \gamma \frac{M}{R^2}\)
+                            <strong>b) </strong> \(g =  \gamma \frac{m}{r^2} - \gamma \frac{M}{R^2} \)</p>
+                            <p><strong>c) </strong> Pytagoras gir at avstanden fra sola i posisjon 2 er
+                            \(\sqrt{r^2 + R^2}\), slik at feltstyrken fra sola blir
+                            \[ g_{s} = \gamma \frac{M}{r^2+R^2}\]
+                            Denne feltstyrken har en \(x\)- og \(y\)-komponent:
+                            \[ g_{sx} = \gamma \frac{M}{r^2+R^2} \cdot \frac{r}{\sqrt{r^2 + R^2}} \;\;\;,\;\;\; g_{sy} = \gamma \frac{M}{r^2+R^2} \cdot \frac{R}{\sqrt{r^2 + R^2}} \]
+                            Bidraget fra jorda virker bare i \(x\)-retning, slik at det totale feltet blir
+                            \[
+                                \begin{align}  
+                                g &amp;= \sqrt{g_{x}^2 + g_{y}^2} \\
+                                &amp;= \sqrt{\left( \gamma \frac{m}{r^2} + \gamma \frac{M}{r^2+R^2} \cdot \frac{r}{\sqrt{r^2 + R^2}} \right)^2 + \left( \gamma \frac{M}{r^2+R^2} \cdot \frac{R}{\sqrt{r^2 + R^2}}\right)^2} 
+                                \end{align}
+                                \]
+                            </p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>To astronauter, Lars og Herman, befinner seg \(10\,\mathrm{m}\) fra hverandre. <br/>
+                    Inkludert romdrakt har Lars masse \(50\,\mathrm{kg}\) og Herman masse \(100\,\mathrm{kg}\).</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="2astro.png" style="width: 42%;"/>
+                    </figure>
+                    <div class="subtask">
+                        <strong>a)</strong> Bestem gravitasjonskraften som virker på Lars fra Herman.
+                    </div>
+                    <div class="subtask">
+                        <strong>b)</strong> Bestem gravitasjonskraften som virker på Herman fra Lars.
+                    </div>
+                    <div class="subtask">
+                        <strong>c)</strong> Bestem akselerasjonen til hver av astronautene.
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> og <strong>b)</strong> \(3\text{,}3\cdot 10^{-9} \text{ N}\)
+                            <strong>c)</strong> Lars: \(6\text{,}7\cdot 10^{-11} \text{ m/s}^2\) Herman:
+                            \(3\text{,}3\cdot 10^{-11} \text{ m/s}^2\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med PC (programmering)</span>
+                    </header>
+                    <p>Vi ser på astronautene i oppgave <span data-oppgave-ref="3">3</span>.</p>
+                    <p>De starter i ro \(10\,\mathrm{m}\) fra hverandre, og "faller" mot hverandre.</p>
+                    <div class="subtask">
+                        <strong>a)</strong> Ta utgangspunkt i svaret fra oppgave <span data-oppgave-ref="3">3</span>c)
+                        for å bestemme omtrent hvor lang tid det tar før astronautene er
+                        \(1\text{,}0\,\mathrm{m}\) fra hverandre.
+                    </div>
+                    <div class="subtask">
+                        <strong>b)</strong> Bruk programmering for å bestemme et mer nøyaktig svar på hvor lang
+                        tid det tar før de er \(1\text{,}0\,\mathrm{m}\) fra hverandre.
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>
+                            \(10 - \frac{1}{2}\cdot 3\text{,}3\cdot 10^{-11} \cdot t^2 - \frac{1}{2}\cdot 6\text{,}7\cdot 10^{-11} \cdot t^2 = 1 \; \Rightarrow \; t = 424052 \text{ s} 
+                                = 4\text{,}9 \text{ døgn} \)</p>
+                            <p><strong>b) </strong> Programmet nedenfor skriver ut at det tar 346 290 s (4,0
+                            døgn). <br/>
+                            Det er som forventet at tiden blir mindre enn i a), siden akselerasjonen øker når de
+                            kommer nærmere.</p>
+                            <pre class="codebox"><code>v1, v2, s, t = 0, 0, 10, 0 # startverdier
+dt = 10 # tidsintervall i beregningene (10 sek.)
+while s &gt; 1:
+    a1 = 6.67E-11*100/s**2 # Akselerasjonen til Lars
+    a2 = a1/2 # Akselerasjonen til Herman
+    v1 = v1 + a1*dt # Farten til Lars
+    v2 = v2 + a2*dt # Farten til Herman
+    s = s - v1*dt - v2*dt # Avstanden mellom dem reduseres
+    t = t + dt
+print(t)</code></pre>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med PC (programmering)</span>
+                    </header>
+                    <p>Anta at månen kolliderer med en asteroide i et rett, sentralt støt, som gjør at månen
+                    stopper opp, og begynner å falle mot jorda.</p>
+                    <p>Massen til jorda er \(5\text{,}97\cdot10^{24}\,\mathrm{kg}\) og massen til månen er
+                    \(7\text{,}35\cdot10^{22}\,\mathrm{kg}\). Radiene deres er henholdsvis 6371 km og 1737 km.
+                    Avstanden mellom jorda og månen er \(3\text{,}8\cdot10^8\,\mathrm{m}\).</p>
+                    <p>Bruk programmering for å bestemme hvor lang tid det tar før månen og jorda kolliderer.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Programmet nedenfor skriver ut at det tar 409 255 s (4,7 døgn). <br/>
+                            MERK: Dette blir samme situasjon som i forrige oppgave,</p>
+                            <pre class="codebox"><code>v1, v2, d, t = 0, 0, 3.8E8, 0 # startverdier
+dt = 1 # tidsintervall i beregningene (1 sek.)
+while d &gt; 6371E3 + 1737E3:
+    a1 = 6.67E-11*5.97E24/d**2 # Akselerasjonen til månen 
+    a2 = 6.67E-11*7.35E22/d**2 # Akselerasjonen til jorda
+    v1 = v1 + a1*dt # Farten til månen 
+    v2 = v2 + a2*dt # Farten til jorda
+    d = d - v1*dt - v2*dt # Avstanden mellom dem reduseres
+    t = t + dt
+print(t)</code></pre>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-luna">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>I august 2023 kolliderte romsonden Luna-25 med månen. Anta at romsonden hadde en masse på
+                    30,0 kg og en fart på 2000 m/s da den kolliderte, og at den kun var påvirket av
+                    gravitasjonsfeltet fra månen.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="Luna.png" style="width: 42%;"/>
+                    </figure>
+                    <p>Månen har masse \(7\text{,}35 \cdot 10^{22} \text{ kg}\) og radius \(1737 \text{ km}\).</p>
+                    <p><strong>a) </strong> Vis at farten til romsonden var 1,44 km/s da den var 900 km unna
+                    månens overflate.</p>
+                    <p>Vi antar at romsonden falt rettlinjet mot månen.</p>
+                    <p><strong>b) </strong> Skriv en programkode som beregner hvor lang tid det tok fra
+                    romsonden var 900 km fra overflaten, til den traff månen.</p>
+                    <p><strong>c) </strong> Kunne romsonden gått i en sirkelbane da den var 900 km unna månens
+                    overflate, med farten 1,44 km/s, hvis retningen på farten var riktig?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>
+                            \(v=\sqrt{2000^2-2\gamma M\left(\frac{1}{R}-\frac{1}{R+h}\right)}=1\text{,}44\,\mathrm{km/s}\)
+                            &emsp; <strong>b) </strong>se nedenfor 
+                            <br><strong>c) </strong>nei, men nesten (sirklingsfarten er 1,36 km/s)</p>
+                            <pre class="codebox"><code>gamma, M, R = 6.67E-11, 7.35E22, 1737E3 # konstanter
+t, r, v = 0, 900E3+ R, 1440 # startverdier 
+
+dt = 0.10 # tidsintervaller i beregningene
+while r &gt; R:
+    a = gamma*M/r**2
+    v = v + a*dt 
+    r = r - v*dt 
+    t = t + dt
+print(t)</code></pre>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En satellitt går i en sirkulær bane rundt jorda. Avstanden til sentrum av jorda er \(R\)
+                    og omløpstiden er nøyaktig ett døgn.</p>
+                    <p>En annen satellitt går i en sirkelbane med radius \(4R\).</p>
+                    <p>Hva er omløpstiden til denne satellitten?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(T_2=T_1\sqrt{\frac{(4R)^3}{R^3}}=8\,\mathrm{døgn}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+                    <p>Figuren viser en satellitt som går i en sirkelbane rundt jorda.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="sirkelStd.png" style="width: 42%;"/>
+                    </figure>
+                    <p>Bestem banefarten og omløpstiden til satellitten.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>5,76 km/s</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+                    <p>Geostasjonære satellitter er satellitter som går rundt ekvator og bruker
+                    \(24\,\mathrm{timer}\) på et omløp, slik at de står i ro i forhold til jordoverflaten. Disse
+                    brukes blant annet som TV-satellitter.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="geo.png" style="width: 42%;"/>
+                    </figure>
+                    <p>Hvor høyt over jordoverflaten er geostasjonære satellitter?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(h=\sqrt[3]{\frac{\gamma MT^2}{4\pi^2}}-R\approx35\,900\,\mathrm{km}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+                    <p>Bildet viser Jupiter og en av de største månene, Europa.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="Jupiter.jpg" style="width: 42%;"/>
+                    </figure>
+                    <p>Bildet er hentet fra ESA.int (European Space Agency).</p>
+                    <p>De fire største månene, Io, Europa, Ganymedes og Callisto ble oppdaget av Galileo i 1610.
+                    Månene kretser i tilnærmede sirkelbaner rundt Jupiter.</p>
+                    <p>Tabellen viser rundetider og midlere radius for banene månene sirkler i.</p>
+                    <table style="border-collapse: collapse; margin: 15px 0;">
+                        <tr style="background-color: #f0f0f0;">
+                            <th style="border: 1px solid #aaa; padding: 10px 25px;">Måne</th>
+                            <th style="border: 1px solid #aaa; padding: 10px 25px;">Baneradius</th>
+                            <th style="border: 1px solid #aaa; padding: 10px 25px;">Rundetid</th>
+                        </tr>
+                        <tr>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">Io</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(421 800\,\mathrm{km}\)</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(1\text{,}769\,\mathrm{døgn}\)</td>
+                        </tr>
+                        <tr>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">Europa</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(671 100\,\mathrm{km}\)</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(3\text{,}551\,\mathrm{døgn}\)</td>
+                        </tr>
+                        <tr>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">Ganymedes</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(1 070 400\,\mathrm{km}\)</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(7\text{,}155\,\mathrm{døgn}\)</td>
+                        </tr>
+                        <tr>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">Callisto</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(1 882 700\,\mathrm{km}\)</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(16\text{,}69\,\mathrm{døgn}\)</td>
+                        </tr>
+                    </table>
+                    <p>Bruk verdiene i tabellen for å bestemme massen til Jupiter med usikkerhet.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>   \(M=(1\text{,}9002\pm0\text{,}0010)\cdot10^{27}\,\mathrm{kg}\).</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+                    <p>To stjerner, hver med en masse på \(2\text{,}0\cdot 10^{30}\,\mathrm{kg}\), går i en
+                    sirkulær bane rundt et felles massesenter. Massesenteret befinner seg hele tiden midt mellom
+                    stjernene. Radien i sirkelbanen er \(1\text{,}5\cdot 10^{11}\,\mathrm{m}\).</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="binærstjerner.png" style="width: 33%;"/>
+                    </figure>
+                    <p>Bestem banefarten og rundetiden til stjernene.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\frac{mv^2}{r}=\frac{\gamma m^2}{(2r)^2}\;\Rightarrow\;v=\sqrt{\frac{\gamma m}{4r}}=14\text{,}9\,\mathrm{km/s}\),
+                            \(T=\frac{2\pi r}{v}=6\text{,}32\cdot10^7\,\mathrm{s}\approx2\,\mathrm{år}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-12">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En planet har masse \(M\) og radius \(R\). Et legeme med masse \(m\) er i ro på planetens
+                    overflate ved ekvator. Planeten roterer svært fort, slik at normalkraften på legemet er
+                    halvparten av gravitasjonskraften.</p>
+                    <p>Bestem uttrykk for summen av kreftene på legemet. Uttrykk svaret med størrelsene i
+                    oppgaveteksten.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\Sigma F=\frac{\gamma Mm}{2R^2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-16">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+                    <p>25. desember 2021 ble romteleskopet James Webb sendt opp i bane rundt sola. Dette er
+                    arvtakeren til Hubble-teleskopet, som siden 1990 har gitt astrofysikere bilder av
+                    verdensrommet som har ledet til ny kunnskap om universets utvikling.</p>
+                    <p>James Webb plasseres i forlengelsen av linjen gjennom sentrum av sola og jorda, på
+                    motsatt side av jorda fra sola. Avstanden fra sentrum av jorda til James Webb
+                    \(d=1\text{,}51\cdot10^9\,\mathrm{m}\). Denne plasseringen blir kalt Lagrange-punkt 2
+                    (\(L_2\)). Her vil James Webb sirkle rundt sola med samme omløpstid som jorda.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="L2.png" style="width: 67%;"/>
+                    </figure>
+                    <div class="subtask">
+                        <strong>a)</strong> Bestem gravitasjonsfeltstyrken i \(L_2\).
+                    </div>
+                    <div class="subtask">
+                        <strong>b)</strong> Vis at omløpstiden til James Webb er omtrent et år.
+                    </div>
+                    <p>I et punkt på linjen mellom sola og jorda kretser solobservatoriet SOHO rundt sola med
+                    samme omløpstid som jorda. Dette punktet blir kalt Lagrange-punkt 1 (\(L_1\)). Avstanden
+                    mellom \(L_1\) og jorda er \(1\text{,}49\cdot10^9\,\mathrm{m}\).</p>
+                    <div class="subtask">
+                        <strong>c)</strong> Vis at omløpstiden til SOHO om sola også er omtrent ett år.
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a)
+                            \(g=\frac{\gamma M_s}{(R+d)^2}+\frac{\gamma M_j}{d^2}=5\text{,}98\cdot10^{-3}\,\mathrm{N/kg}\)<br/>
+                            b) \(T=2\pi\sqrt{\frac{R+d}{g}}\approx365\,\mathrm{døgn}\)<br/>
+                            c)
+                            \(g=\frac{\gamma M_s}{(R-d)^2}-\frac{\gamma M_j}{d^2}=5\text{,}87\cdot10^{-3}\,\mathrm{N/kg}\),
+                            \(T=2\pi\sqrt{\frac{R-d}{g}}\approx365\,\mathrm{døgn}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-3">
+                <h2>Mekanisk energi</h2>
+
+                <article class="exercise" id="oppgave-asteroidefall">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En asteroide med masse \(m\) faller mot jorda. Asteroiden har farten \(v_0\) når
+                    avstanden fra jordoverflata er \(3R\), og farten \(v\) like før den treffer jordoverflata.
+                    Jorda har radius \(R\) og masse \(M\). Se bort fra luftmotstand.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="asteroidefall.jpeg" style="width: 13%;"/>
+                    </figure>
+                    <div class="subtask">
+                        Bestem et uttrykk for farten \(v\).
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(v=\sqrt{v_0^2+\frac{3\gamma M}{2R}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-17">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En satellitt går i en ellipsebane rundt en planet. X er posisjonen til satellitten når
+                    den er nærmest planeten, og Y er posisjonen når den er lengst unna planeten.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="XY.png" style="width: 33%;"/>
+                    </figure>
+                    <div class="subtask">
+                        <strong>a)</strong> Hvor er den kinetiske energien størst?
+                    </div>
+                    <div class="subtask">
+                        <strong>b)</strong> Hvor er den potensielle energien størst?
+                    </div>
+                    <div class="subtask">
+                        <strong>c)</strong> Hvor er absoluttverdien av den potensielle energien størst?
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) X &emsp;    b) Y &emsp;   c) X</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-18">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+                    <p>Figuren viser en satellitt som går i en sirkelbane rundt jorda.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="sirkelStd.png" style="width: 42%;"/>
+                    </figure>
+                    <div class="subtask">
+                        <strong>a)</strong> Bestem den kinetiske energien til satellitten.
+                    </div>
+                    <div class="subtask">
+                        <strong>b)</strong> Bestem den potensielle energien til satellitten.
+                    </div>
+                    <p>Vi tenker oss at satellitten momentant endrer farten sin til
+                    \(8\text{,}0\,\mathrm{km/s}\). Den går da inn i en ellipsebane, hvor punktet nærmest jorda
+                    er \(12 000\,\mathrm{km}\) fra jordas sentrum og punktet i banen lengst fra jorda er
+                    \(325 000\,\mathrm{km}\) fra sentrum.</p>
+                    <div class="subtask">
+                        <strong>c)</strong> Hvor stor fart har satellitten når den er lengst unna jorda?
+                    </div>
+                    <div class="subtask">
+                        <strong>d)</strong> Hvor mye energi må vi tilføre satellitten når den går i ellipsebanen
+                        hvis den skal slippe fri fra jordas gravitasjonsfelt?
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(E_k = \frac{1}{2}mv^2 = \frac{1}{2} \cdot \gamma \frac{Mm}{r} = 1\text{,}7 \cdot 10^{10} \text{ J}\) &emsp; 
+                                b) \(E_p = -\gamma \frac{Mm}{r} = - 3\text{,}3 \cdot 10^{10} \text{ J}\) <br>
+                            c) \(0\text{,}29\,\mathrm{km/s}\) &emsp; d) \(\Delta E = -E_{\text{mek.}} = 1\text{,}2 \cdot 10^9 \text{ J}\)
+                            </p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-19">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med PC (programmering)</span>
+                    </header>
+                    <p>En satellitt går i en sirkelbane med radius \(12 000\,\mathrm{km}\) rundt jorda.</p>
+                    <div class="subtask">
+                        <strong>a)</strong> Vis at banefarten til satellitten er \(5\text{,}76\,\mathrm{km/s}\).
+                    </div>
+                    <p>Banefarten til satellitten øker momentant til \(6\text{,}74\,\mathrm{km/s}\). Satellitten
+                    går da inn i en ellipsebane. Avstanden fra satellitten til sentrum av jorda er på det meste
+                    \(26 000\,\mathrm{km}\).</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="sirkelEllipse.png" style="width: 33%;"/>
+                    </figure>
+                    <div class="subtask">
+                        <strong>b)</strong> Hva er den minste farten satellitten har i ellipsebanen?
+                    </div>
+                    <p>Satellitten kolliderer med en asteroide når den er \(26 000\,\mathrm{km}\) unna sentrum
+                    av jorda. Dette fører til at satellitten stopper opp og begynner å falle rett mot jorda.</p>
+                    <div class="subtask">
+                        <strong>c)</strong> Bruk bevaring av energi til å bestemme hvor stor fart satellitten
+                        treffer jorda med. Se bort fra luftmotstand.
+                    </div>
+                    <div class="subtask">
+                        <strong>d)</strong> Bruk programmering for å bestemme hvor lang tid satellitten bruker
+                        fra den er \(26 000\,\mathrm{km}\) fra jorda, til den treffer jordas atmosfære, ca.
+                        \(100\,\mathrm{km}\) over jordoverflaten.
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(v=\sqrt{\frac{\gamma M}{r}}=5\text{,}76\,\mathrm{km/s}\) &emsp;   b) bevaring av mek. energi gir \(3\text{,}11\,\mathrm{km/s}\)<br/>
+                            c) \(v=\sqrt{2\gamma M\left(\frac{1}{R}-\frac{1}{r_2}\right)}=9\text{,}71\,\mathrm{km/s}\) &emsp; 
+                            d) \(t\approx6957\,\mathrm{s}\)</p>
+                            <pre><code>r, v, t = 26E6, 0, 0 # startverdier
+dt = 0.1
+while r &gt; 6471E3:
+    a = 6.67E-11*5.97E24/r**2
+    v = v + a*dt
+    r = r - v*dt
+    t = t + dt
+print(t)</code></pre>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-20">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+                    <p>En asteroide har tilnærmet ingen fart og er svært langt fra jorda. På grunn av
+                    gravitasjonskreftene vil den falle mot oss. På sitt nærmeste er den \(5000\,\mathrm{km}\)
+                    over jordoverflata. Etter passeringen vil den forsvinne ut i verdensrommet og aldri komme
+                    tilbake. Se bort fra alle andre masser enn jorda og asteroiden.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="astFall.png" style="width: 33%;"/>
+                    </figure>
+                    <p>Hva blir asteroidens største fart?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(v=\sqrt{\frac{2\gamma M}{R+h}}=8\text{,}37\,\mathrm{km/s}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-21">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Satellitt A går i sirkelbane rundt jorda, og satellitt B går i ellipsebane rundt jorda. A
+                    og B har samme avstand fra jorda når B er nærmest jorda. Satellittene har like stor masse.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="satellittAB.png" style="width: 37%;"/>
+                    </figure>
+                    <p>Vi betrakter satellittene når de er der de er tegnet inn i figuren over.</p>
+                    <div class="subtask">
+                        <strong>a)</strong> Hvilken av satellittene har størst potensiell energi?
+                    </div>
+                    <div class="subtask">
+                        <strong>b)</strong> Hvilken av satellittene har størst mekanisk energi?
+                    </div>
+                    <div class="subtask">
+                        <strong>c)</strong> Har vi nok opplysninger til å avgjøre hvilken av satellittene som
+                        har størst fart?
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) satellitt A &emsp; b) satellitt A &emsp; c) nei</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-22">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En romsonde med masse \(m\) står i ro på jordoverflata. Jordas masse er \(M\) og radiusen
+                    er \(r\). Se bort fra jordas bevegelse, og se bort fra alle andre himmellegemer enn jorda.</p>
+                    <p>Bestem et uttrykk for hvor mye energi vi må tilføre romsonden for at den skal slippe fri
+                    fra jordas gravitasjonsfelt.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\Delta E=\frac{\gamma Mm}{r}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-23">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En planet har masse \(M\) og radius \(R\). En gjenstand med masse \(m\) blir sluppet fra
+                    ro en høyde \(h=R\) over overflata av planeten.</p>
+                    <div class="subtask">
+                        <strong>a)</strong> Bestem et uttrykk for den potensielle energien til gjenstanden.
+                    </div>
+                    <div class="subtask">
+                        <strong>b)</strong> Bestem et uttrykk for farten gjenstanden treffer planeten med.
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(E_p=-\frac{\gamma Mm}{2R}\)<br/>
+                            b) \(v=\sqrt{\frac{\gamma M}{R}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-24">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med PC (programmering)</span>
+                    </header>
+                    <p>I august 2023 kolliderte romsonden Luna-25 med månen. Anta at romsonden hadde en masse på
+                    \(30\text{,}0\,\mathrm{kg}\) og en fart på \(2000\,\mathrm{m/s}\) da den kolliderte, og at
+                    den kun var påvirket av gravitasjonsfeltet fra månen.</p>
+                    <div class="subtask">
+                        <strong>a)</strong> Bruk bevaring av mekanisk energi for å vise at farten til romsonden
+                        var \(1\text{,}44\,\mathrm{km/s}\) da den var \(900\,\mathrm{km}\) unna månens overflate
+                    </div>
+                    <p>Vi antar at romsonden falt rettlinjet mot månen.</p>
+                    <div class="subtask">
+                        <strong>b)</strong> Hvor lang tid tok det fra romsonden var \(900\,\mathrm{km}\) unna
+                        overflata, til den traff månen?
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a)
+                            \(v=\sqrt{2000^2-2\gamma M\left(\frac{1}{R}-\frac{1}{R+h}\right)}=1\text{,}44\,\mathrm{km/s}\) &emsp; 
+                            b) \(t\approx535\,\mathrm{s}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-25">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+                    <p>En gjenstand slippes fra ro en høyde \(h=39\text{,}0\,\mathrm{km}\) over jordoverflata.
+                    Se bort fra luftmotstand.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="ballongSlipp.png" style="width: 42%;"/>
+                    </figure>
+                    <div class="subtask">
+                        <strong>a)</strong> Bruk en konstant gravitasjonsfeltstyrke på
+                        \(9\text{,}81\,\mathrm{m/s^2}\) og bestem hvor stor fart gjenstanden treffer
+                        jordoverflata med.
+                    </div>
+                    <div class="subtask">
+                        <strong>b)</strong> Ta hensyn til at gravitasjonsfeltet er inhomogent, og bestem hvor
+                        stor fart gjenstanden treffer jordoverflata med.
+                    </div>
+                    <div class="subtask">
+                        <strong>c)</strong> Kommenter sammenhengen mellom svarene på oppgave a og b.
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(v=\sqrt{2gh}=875\,\mathrm{m/s}\) &emsp; b) \(v=\sqrt{2\gamma M\left(\frac{1}{R}-\frac{1}{R+h}\right)}=872\,\mathrm{m/s}\)<br/>
+                            c) Litt mindre i b), fordi feltstyrken avtar med høyden.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-26">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+                    <p>En astronomisk enhet, AE, er definert som middelavstanden mellom sola og jorda, som er
+                    \(1\text{,}496\cdot10^{11}\,\mathrm{m}\).</p>
+                    <p>Et romlegeme går rundt sola i en sirkelbane med radius \(76\text{,}4\,\mathrm{AE}\).</p>
+                    <div class="subtask">
+                        <strong>a)</strong> Regn ut romlegemets banefart og omløpstid.
+                    </div>
+                    <div class="subtask">
+                        <strong>b)</strong> Vis at den minste farten som skal til for å slippe fri fra
+                        gravitasjonsfeltet fra sola i denne avstanden er \(4\text{,}82\,\mathrm{km/s}\).
+                    </div>
+                    <p>Dvergplaneten Sedna beveger seg i en ellipseformet bane rundt sola. Den korteste
+                    avstanden mellom Sedna og sola \(r_1=76\text{,}4\,\mathrm{AE}\) og den lengste avstanden
+                    \(r_2=937\,\mathrm{AE}\). Vi regner med at det bare er gravitasjonen fra sola som er viktig
+                    for bevegelsen til Sedna.</p>
+                    <div class="subtask">
+                        <strong>c)</strong> Forklar hvorfor Sedna har størst fart når den er nærmest sola, og
+                        minst fart når den er lengst unna sola.
+                    </div>
+                    <div class="subtask">
+                        <strong>d)</strong> Vis at sammenhengen mellom den største farten \(v_1\) og den minste
+                        farten \(v_2\) til planeten kan uttrykkes ved
+                    </div>
+                    <div class="display-math">
+                        \[v_1^2 - v_2^2 = 2\gamma M \left( \frac{1}{r_1} - \frac{1}{r_2} \right)\]
+                    </div>
+                    <div class="subtask">
+                        der \(M\) er solmassen.
+                    </div>
+                    <p>Ifølge ChatGPT er den minste farten Sedna har i banen \(120\,\mathrm{m/s}\).</p>
+                    <div class="subtask">
+                        <strong>e)</strong> Bruk resultatene fra denne oppgaven til å avgjøre om dette kan være
+                        riktig.
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(v=3\text{,}41\,\mathrm{km/s}\), \(T=668\,\mathrm{år}\) &emsp; 
+                            b) \(v_f=\sqrt{\frac{2\gamma M}{r}}=4\text{,}82\,\mathrm{km/s}\)<br/>
+                            c) Mekanisk energi er bevart; potensiell energi er minst nær sola.<br/>
+                            d)
+                            \(\frac{1}{2}mv_1^2-\frac{\gamma Mm}{r_1}=\frac{1}{2}mv_2^2-\frac{\gamma Mm}{r_2}\) gir uttrykket i oppgaveteksten &emsp; 
+                            e) nei</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-27">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+                    <p>Phobos er en av månene til Mars. Den går i en tilnærmet sirkelbane rundt planeten.
+                    Tabellen viser noen fakta om månen:</p>
+                    <table style="border-collapse: collapse; margin: 15px 0;">
+                        <tr>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">Avstand til sentrum av Mars</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(9400\,\mathrm{km}\)</td>
+                        </tr>
+                        <tr>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">Rundetid rundt Mars</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(7\,\mathrm{timer}\) og
+                            \(39\,\mathrm{min.}\)</td>
+                        </tr>
+                        <tr>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">Masse</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(1\text{,}072\cdot10^{16}\,\mathrm{kg}\)</td>
+                        </tr>
+                        <tr>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">Middelradius</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(11\text{,}1\,\mathrm{km}\)</td>
+                        </tr>
+                    </table>
+                    <div class="subtask">
+                        <strong>a)</strong> Bestem banefarten til Phobos.
+                    </div>
+                    <p>I resten av oppgaven ser vi bort fra gravitasjonsfeltet fra Mars.</p>
+                    <div class="subtask">
+                        <strong>b)</strong> Vis at gravitasjonsfeltstyrken er \(0\text{,}00580\,\mathrm{N/kg}\) ved overflaten.
+                    </div>
+                    <div class="subtask">
+                        <strong>c) </strong> Bestem gravitasjonsfeltstyrken \(5\text{,}0\,\mathrm{km}\) over overflaten.
+                    </div>
+                    <p>På overflaten av Phobos kastes en stein med startfart \(5\text{,}0\,\mathrm{m/s}\) og
+                    utgangsvinkel \(5\text{,}0^{\circ}\) med horisontalen. Steinen starter og lander på samme
+                    høydenivå. I denne lave høyden regner vi gravitasjonsfeltet som homogent.</p>
+                    <div class="subtask">
+                        <strong>d)</strong> Hvor høyt kommer steinen?
+                    </div>
+                    <p>En annen stein kastes vertikalt oppover fra overflaten til Phobos med en startfart
+                    \(10\,\mathrm{m/s}\).</p>
+                    <div class="subtask">
+                        <strong>e)</strong> Hvor høyt kommer steinen?
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(v=\frac{2\pi r}{T}=2\text{,}14\,\mathrm{km/s}\) &emsp;
+                            b) \(g=\frac{\gamma M}{R^2}=0\text{,}00580\,\mathrm{N/kg}\) &emsp; c) \(g=0\text{,}00276\,\mathrm{N/kg}\).<br/>
+                            d) \(h=\frac{(v_0\sin5^\circ)^2}{2g}=16\text{,}4\,\mathrm{m}\) &emsp; 
+                            e) \(h=\frac{1}{\frac{1}{R}-\frac{v_0^2}{2\gamma M}}-R=38\text{,}5\,\mathrm{km}\).</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-28">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+                    <p>En planet har masse \(M=2\text{,}60\cdot10^{26}\,\mathrm{kg}\) og radius
+                    \(R=2\text{,}30\cdot10^7\,\mathrm{m}\). Et punkt P er en avstand
+                    \(d=5\text{,}50\cdot10^7\,\mathrm{m}\) fra overflata til planeten. Se bort fra alle andre
+                    felt enn planeten sitt gravitasjonsfelt i oppgave a og b. Se bort fra luftmotstand i hele
+                    oppgaven.</p>
+                    <div class="subtask">
+                        <strong>a)</strong> Hvor stor er gravitasjonsfeltstyrken i punktet P?
+                    </div>
+                    <p>En gjenstand faller rett mot sentrum av planeten. I fallet passerer den punktet P med
+                    farten \(9\text{,}80\,\mathrm{km/s}\).</p>
+                    <div class="subtask">
+                        <strong>b)</strong> Bestem hvor stor fart gjenstanden treffer overflata på planeten med.
+                    </div>
+                    <p>I et annet tilfelle er det en måne på linja mellom sentrum av planeten og punktet P.
+                    Månen har masse \(m=1\text{,}50\cdot10^{23}\,\mathrm{kg}\) og radius
+                    \(r=1\text{,}20\cdot10^5\,\mathrm{m}\). Avstanden fra punktet P til sentrum av månen
+                    \(s=1\text{,}00\cdot10^7\,\mathrm{m}\). Figuren nedenfor er ikke i riktig størrelsesforhold.
+                    Se bort fra alle andre felt enn planeten og månen sitt gravitasjonsfelt i oppgave c.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="planetMåneFall.png" style="width: 33%;"/>
+                    </figure>
+                    <p>En gjenstand slippes fra ro i punktet P. Se bort fra bevegelsen til planeten og månen.</p>
+                    <div class="subtask">
+                        <strong>c)</strong> Hvor lang tid tar det før gjenstanden treffer månen?
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(g=\frac{\gamma M}{(R+d)^2}=2\text{,}85\,\mathrm{N/kg}\) &emsp;
+                            b) \(v=34\text{,}0\,\mathrm{km/s}\) &emsp;
+                            c) \(t\approx2479\,\mathrm{s}\)</p>
+                            <pre><code>s, v, t = 1E7, 0, 0 # startverdier
+dt = 0.1
+while s &gt; 1.2E5:
+    a = 6.67E-11*(1.50E23/s**2 + 2.60E26/(68E6+s)**2)
+    v = v + a*dt
+    s  = s - v*dt
+    t = t + dt
+print(t)</code></pre>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-29">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+                    <p>Se bort fra luftmotstand og jordrotasjonen i hele oppgaven.</p>
+                    <p>Et prosjektil blir skutt ut vertikalt fra jordoverflaten og når en maksimal høyde på
+                    \(350\,\mathrm{km}\).</p>
+                    <div class="subtask">
+                        <strong>a)</strong> Bestem startfarten.
+                    </div>
+                    <p>Et annet prosjektil blir skutt ut med en startfart og en vinkel i forhold til bakkeplanet
+                    slik at prosjektilbanen blir en del av en ellipseformet satellittbane rundt sentrum av
+                    jorda. Den maksimale høyden er \(260\,\mathrm{km}\) over jordoverflaten, og banefarten i det
+                    høyeste punktet er \(1\text{,}28\,\mathrm{km/s}\).</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="prosjektil.png" style="width: 52%;"/>
+                    </figure>
+                    <div class="subtask">
+                        <strong>b)</strong> Bestem startfarten.
+                    </div>
+                    <p>Når prosjektilet i b) er i sitt høyeste punkt i banen, økes banefarten momentant til
+                    \(10\text{,}0\,\mathrm{km/s}\).</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="fartsøkning.png" style="width: 30%;"/>
+                    </figure>
+                    <div class="subtask">
+                        <strong>c)</strong> Vis at prosjektilet nå verken vil gå i en sirkelbane eller slippe
+                        fri fra gravitasjonsfeltet til jorda.
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(v_0=2\text{,}55\,\mathrm{km/s}\) &emsp;
+                            b) \(v_0=2\text{,}56\,\mathrm{km/s}\)<br/>
+                            c) sirklingsfart: \(v_s=\sqrt{\frac{\gamma M}{r}}=7\text{,}75\,\mathrm{km/s}\),
+                            unnslipningsfart: \(v_f=\sqrt{\frac{2\gamma M}{r}}=11\text{,}0\,\mathrm{km/s}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-30">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+                    <p>Se bort fra luftmotstand i hele oppgaven, og anta at jorda har en homogen massefordeling.</p>
+                    <p>Vi tenker oss at vi graver et hull fra den ene siden av jordkloden til den andre. Vi
+                    slipper deretter ei kule med masse \(10\,\mathrm{kg}\) ned i hullet. Det kan vises at summen
+                    av gravitasjonskreftene som virker på kula når den har en avstand \(x\) fra jordas sentrum,
+                    er gitt ved</p>
+                    <div class="display-math">
+                        \[F = -k\cdot x \;\;\; \text{ hvor } \;\;\; k = \gamma \frac{Mm}{r^3}\]
+                    </div>
+                    <p>\(M\) er massen til jorda, \(m\) er massen til kula, og \(r\) er radien til jorda.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="kuleJord.png" style="width: 33%;"/>
+                    </figure>
+                    <div class="subtask">
+                        <strong>a)</strong> Beskriv hvordan farten til kula endrer seg gjennom jorda.
+                    </div>
+                    <div class="subtask">
+                        <strong>b)</strong> Bruk integrasjon og uttrykket for kraften \(F\) til å finne et
+                        uttrykk for den potensielle energien til kula når den har en avstand \(x\) fra jordas
+                        sentrum.
+                    </div>
+                    <div class="subtask">
+                        <strong>c)</strong> Bruk bevaring av mekanisk energi for å bestemme den maksimale farten
+                        kula får når den faller gjennom jorda.
+                    </div>
+                    <div class="subtask">
+                        <strong>d)</strong> Bruk programmering for å bestemme hvor lang tid kula bruker på å
+                        falle gjennom jorda.
+                    </div>
+                    <p>En annen kule blir skutt ut horisontalt like over jordoverflaten. Farten til kula er
+                    akkurat så stor at den beveger seg i en sirkelbane. Ole påstår at de to kulene bruker like
+                    lang tid på å komme seg fram til den andre siden av jorda.</p>
+                    <div class="subtask">
+                        <strong>e)</strong> Vurder om påstanden stemmer.
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) Farten øker, med avtagende akselerasjon, fram til sentrum og avtar deretter til null.<br/>
+                            b) \(E_p(x)=-\frac{3\gamma Mm}{2r}+\frac{\gamma Mm x^2}{2r^3}\) &emsp; 
+                            c) \(v_{maks}=\sqrt{\frac{\gamma M}{r}}=7\text{,}91\,\mathrm{km/s}\) &emsp; 
+                            d) \(t\approx2531\,\mathrm{s}=42\text{,}2\,\mathrm{min}\) &emsp; 
+                            e) Ja, begge bruker \(\pi\sqrt{\frac{r^3}{\gamma M}}\).</p>
+                            <pre><code>x, v, t = 6371E3, 0, 0 # startverdier
+R = 6371E3
+dt = 0.1
+while x > 0: # beregner tiden til sentrum
+    a = 6.67E-11*5.97e24*x/R**3 # beregner akselerasjonen
+    v = v - a*dt
+    x = x + v*dt
+    t = t + dt
+print(2*t)</code></pre>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-tosvartehull">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>To svarte hull, hvert med en masse på \(5\text{,}0 \cdot 10^{31} \text{ kg}\), går i en
+                    sirkulær bane rundt et felles massesenter. Massesenteret befinner seg midt mellom de to
+                    svarte hullene. Radien i sirkelbanen er \(1\text{,}00\cdot 10^6 \text{ m}\).</p>
+                    <div class="subtask">
+                        <strong>a)</strong> Finn gravitasjonskraften som virker på det ene svarte hullet fra det
+                        andre.
+                    </div>
+                    <p>Vi skal undersøke gravitasjonsfeltet i et punkt P i nærheten av de svarte hullene.
+                    Avstanden fra sentrum i sirkelbanen til P er hele tiden \(3\text{,}10^6 \text{ m}\).</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="svartehullP.png" style="width: 37%;"/>
+                    </figure>
+                    <p>På et tidspunkt er de svarte hullene og punktet P på linje, som vist over.</p>
+                    <div class="subtask">
+                        <strong>b)</strong> Finn gravitasjonsfeltstyrken i P.
+                    </div>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="svartehullP2.png" style="width: 42%;"/>
+                    </figure>
+                    <div class="subtask">
+                        <strong>c)</strong> Finn gravitasjonsfeltstyrken i P en kvart omdreining etter
+                        situasjonen i b).
+                    </div>
+                    <p>Når de to svarte hullene roterer slik, dannes det gravitasjonsbølger. Som en følge av
+                    dette mister systemet med de to roterende svarte hullene energi.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="gravitasjonsbølger.png" style="width: 67%;"/>
+                    </figure>
+                    <p>I løpet av ett sekund har avstanden mellom de svarte hullene minket med
+                    \(0\text{,}0500 \cdot 10^6 \text{ m}\). På samme tid har banefarten til hullene økt fra
+                    \(2\text{,}89 \cdot 10^7 \text{ m/s}\) til \(2\text{,}92 \cdot 10^7 \text{ m/s}\).</p>
+                    <div class="subtask">
+                        <strong>d)</strong> Hvor mye energi har gått med til å lage gravitasjonsbølger i dette
+                        sekundet?
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(4\text{,}17\cdot10^{40}\,\mathrm{N}\) &emsp;
+                            b) \(9\text{,}55\cdot10^8\,\mathrm{N/kg}\) &emsp;
+                            c) \(5\text{,}98\cdot10^8\,\mathrm{N/kg}\) <br>
+                            d)
+                            \(E_{tap}=\gamma m^2\left(\frac{1}{d_2}-\frac{1}{d_1}\right)-m(v_2^2-v_1^2)=1\text{,}27\cdot10^{45}\,\mathrm{J}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-4">
+                <h2>Generell relativitetsteori (GRT)</h2>
+
+                <article class="exercise" id="oppgave-33">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Hva sier ekvivalensprinsippet i generell relativitetsteori?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>På liten skala (lokalt) er gravitasjon og akselerasjon ekvivalent; Du kjenner
+                            ikke forskjell på akselerasjon og gravitasjon, slik illustrasjonen nedenfor viser.
+                            Dette gjør også at fritt fall i et tyngdefelt, er det samme som å sveve vektløs ute
+                            i verdensrommet. </p>
+                            <figure>
+                                <img alt="Illustrasjon til oppgaveteksten." src="Ekvivalens.png" style="width: 67%;"/>
+                            </figure>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-31">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+                    <p>Den internasjonale romstasjonen går i en sirkelbane \(400\,\mathrm{km}\) over
+                    jordoverflaten. Bildet er hentet fra ESA (European Space Agency).</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="ISSesa.jpg" style="width: 42%;"/>
+                    </figure>
+                    <p>Gravitasjonsfeltstyrken i denne høyden er omtrent \(8\text{,}7\,\mathrm{m/s^2}\), altså
+                    ikke så mye mindre enn ved jordoverflaten, hvor den er omtrent
+                    \(9\text{,}8\,\mathrm{m/s^2}\).</p>
+                    <p>Hvorfor er astronauter ombord på romstasjonen vektløse?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Astronautene og romstasjonen er i fritt fall rundt jorda. Normalkraften er null.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-32">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Zelda jobber på en romstasjon. Stasjonen er formet som en sirkulær tunnel der avstanden
+                    fra sentrum til gulvet er \(500\,\mathrm{m}\). Stasjonen befinner seg et sted i universet
+                    der det ikke er gravitasjon. Romstasjonen roterer.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="zelda.png" style="width: 67%;"/>
+                    </figure>
+                    <div class="subtask">
+                        <strong>a)</strong> Finn banefarten som gulvet på stasjonen må ha for at Zelda skal
+                        oppleve at hun blir påvirket av omtrent samme gravitasjon som på jorda.
+                    </div>
+                    <p>Zelda må ut på det som oppleves som taket av stasjonen, 450 m fra sentrum av
+                    romstasjonen, for å reparere en feil. Avstanden mellom tak og gulv er \(50\,\mathrm{m}\).</p>
+                    <div class="subtask">
+                        <strong>b)</strong> Hva er forholdet mellom gravitasjonen hun opplever på taket, og
+                        gravitasjonen ved gulvet?
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(v=\sqrt{gr}=70\,\mathrm{m/s}\) &emsp;
+                            b) \(\frac{g_{tak}}{g_{gulv}}=\frac{450}{500}=0\text{,}90\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-karse">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p> I forbindelse med temaene sirkelbevegelse og gravitasjon blir det gjort et forsøk for å
+                    undersøke hvordan planter oppfører seg i et akselerert referansesystem.</p>
+                    <p>Til forsøket benyttes karse. Karse er en hurtigvoksende plante som spirer uten tilgang på
+                    lys. Karsefrøene sås på fuktig bomull som ligger på en lp-plate. Platen legges på en
+                    platespiller som settes i gang. Forsøket foregår i et mørkt rom med jevn temperatur. Se bort
+                    fra luftmotstanden.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="platespiller.png" style="width: 77%;"/>
+                    </figure>
+                    <p>En vanlig platespiller roterer 33,3 runder per minutt. Platas diameter er 30 cm.</p>
+                    <div class="subtask">
+                        <strong>a)</strong> Hva blir sentripetalakselerasjonen til et frø som ligger helt
+                        ytterst på plata?
+                    </div>
+                    <div class="subtask">
+                        <strong>b)</strong> Tegn kreftene som virker på et frø som ligger helt ytterst på plata.
+                    </div>
+                    <p>En spire vokser mot gravitasjonsretningen i sitt referansesystem. Et frø som ligger i ro
+                    på jordoverflaten, vil derfor vokse rett oppover, vekk fra jordas sentrum.</p>
+                    <div class="subtask">
+                        <strong>c)</strong> I hvilken retning vil planten fra et frø som ligger ytterst på den
+                        roterende plata, spire?
+                    </div>
+                    <div class="subtask">
+                        <strong>d)</strong> Vil rotasjonens påvirkning være større eller mindre på en spire som
+                        er nærmere sentrum av plata?
+                    </div>
+                    <p>Vi ser på en spire ytterst på plata. Spiren kan oppleve denne situasjonen som om den
+                    befant seg i ro på overflaten av en planet X med masse \(m\). Anta at X har samme
+                    massetetthet som jordkloden. </p>
+                    <div class="subtask">
+                        <strong>e)</strong> Bestem \(m\).
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a)
+                            \(a=\left(\frac{2\pi\cdot33\text{,}3}{60}\right)^2r=1\text{,}82\,\mathrm{m/s^2}\)<br/>
+                            b) Tyngde ned, normalkraft opp, statisk friksjon inn mot sentrum.<br/>
+                            c) Oppover og inn mot sentrum, \(\theta=\tan^{-1}\left(\frac{a}{g} \right)=10\text{,}5^\circ\) fra
+                            vertikalen.<br/>
+                            d) mindre<br/>
+                            e) \(g_X=\sqrt{g^2+a^2}\), som gir 
+                            \(m=M_j\left(\frac{g_X}{g}\right)^3=6\text{,}28\cdot10^{24}\,\mathrm{kg}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-34">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Figuren viser en person i fem ulike referansesystemer i et homogent gravitasjonsfelt.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="tregSys.png" style="width: 67%;"/>
+                    </figure>
+                    <p>Hvilke(t) system er treghetssystem ifølge</p>
+                    <p><strong> a)</strong> spesiell relativitetsteori? &emsp; <strong>b)</strong> generell relativitetsteori?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) system 3 &emsp; b) system 4</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-35">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Klokke 1 og klokke 2 er festet til en hurtig roterende skive som ligger horisontalt.
+                    Klokke 1 er festet nær sentrum, og klokke 2 er festet nær kanten av skiva. Klokke 3 ligger i
+                    ro på utsiden av skiva i samme høyde som de andre klokkene.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="klokkeRot.png" style="width: 42%;"/>
+                    </figure>
+                    <p>Avgjør hvilken klokke som går raskest og hvilken som går tregest.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Klokke 3 går raskest, deretter klokke 1. Klokke 2 går tregest.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-36">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Lys med bølgelengde \(\lambda_0\) sendes opp fra bakken på jordoverflaten. Ved høyden
+                    \(h\) over bakken måles bølgelengden til å være \(\lambda_1\).</p>
+                    <p>Lys med bølgelengde \(\lambda_0\) sendes opp fra gulvet i en rakett som akselererer med
+                    akselerasjonen \(a=g\). Raketten befinner seg ikke i et gravitasjonsfelt. Ved høyden \(h\)
+                    over gulvet måles bølgelengden til å være \(\lambda_2\). Se figur.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="ekvi.png" style="width: 52%;"/>
+                    </figure>
+                    <p>John påstår at \(\lambda_1\) &lt; \(\lambda_0\). Egon påstår at \(\lambda_1\) &lt;
+                    \(\lambda_2\).</p>
+                    <p>Vurder påstandene.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Begge tar feil. Lyset mister energi når det beveger seg oppover i tyngdefelt, og
+                            gravitasjonen er ekvivalent med akselerasjonen, slik at
+                            \[  \lambda_0 &lt; \lambda_1 \approx \lambda_2 \]
+                            </p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-bakforaks">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Lars og Johanna sitter i hver sin ende av et romfartøy. Romfartøyet akselererer mot høyre
+                    i tyngdefritt rom. Et lyssignal med en bestemt bølgelengde blir sendt fra midten av fartøyet
+                    mot Lars og Johanna. Se figur.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="NoraAronGrt.png" style="width: 52%;"/>
+                    </figure>
+                    <p><strong>a) </strong>Vil Lars måle kortere eller lenger bølgelengde enn den bølgelengden
+                    som ble sendt ut? </p>
+                    <p><strong>b) </strong>Vil Johanna måle kortere eller lenger bølgelengde enn den
+                    bølgelengden som ble sendt ut?</p>
+                    <p>En klokke er plassert i midten av romskipet.</p>
+                    <p><strong>c) </strong>Går klokka til Lars saktere, like raskt eller raskere enn klokka i
+                    midten? </p>
+                    <p><strong>d) </strong>Går klokka til Johanna saktere, like raskt eller raskere enn klokka i
+                    midten? </p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Akselerasjonen gjør at det er som om Lars er lenger nede i et tyngdefelt enn
+                            Johanna.</p>
+                            <p><strong>a) </strong> kortere  &emsp;<strong>b) </strong> lenger  &emsp;<strong>c) </strong>
+                            saktere  &emsp; <strong>d) </strong> raskere </p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-37">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Lys sendes ut fra overflata på ei stjerne. På jorda mottar vi lyset fra stjerna. Massen
+                    til stjerna er mye større enn massen til jorda. Se bort fra alle andre gravitasjonsfelt enn
+                    feltene til stjerna og jorda. Se også bort fra bevegelsen til jorda og stjerna.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="stjerneJord.png" style="width: 42%;"/>
+                    </figure>
+                    <p>Lag en figur og forklar hva som skjer med lyset fra det forlater stjerna sin overflate,
+                    til det observeres på jorda.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Lyset rødforskyves på vei ut av stjernas gravitasjonsfelt og blåforskyves på vei
+                            inn i jordas felt. Siden stjernen har et sterkere gravitasjonsfelt enn jorda, blir nettoresultatet rødforskyvning.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-38">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+                    <p>Figuren viser NASA sin illustrasjon av nøytronstjerna J0740+6620.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="nøy.jpg" style="width: 42%;"/>
+                    </figure>
+                    <p>Radien til stjerna er \(1\text{,}239\cdot10^4\,\mathrm{m}\), og gravitasjonsfeltstyrken
+                    ved overflaten av stjerna er \(1\text{,}80\cdot10^{12}\,\mathrm{m/s^2}\). Fotoner med
+                    frekvens \(f_e\) sendes ut fra overflaten.</p>
+                    <div class="subtask">
+                        <strong>a)</strong> Bestem massen til stjerna.
+                    </div>
+                    <p>Formelen nedenfor viser sammenhengen mellom frekvensen \(f_e\) til strålingen som sendes
+                    ut fra overflata av stjerna, og frekvensen \(f_r\) som kan observeres på stor avstand fra
+                    stjerna.</p>
+                    <div class="display-math">
+                        \[f_r = f_e \sqrt{1 - \frac{2\gamma M}{Rc^2}}\]
+                    </div>
+                    <div class="subtask">
+                        <strong>b)</strong> Vis at forholdet mellom frekvensen til fotonene som observeres
+                        utenfor gravitasjonsfeltet til stjerna, og frekvensen til fotonene som sendes ut fra
+                        overflata, er \(0\text{,}71\).
+                    </div>
+                    <p>En hendelse på overflata av stjerna varer i ett år.</p>
+                    <div class="subtask">
+                        <strong>c)</strong> Hvor lenge vil en observatør utenfor gravitasjonsfeltet til stjerna
+                        oppleve at den samme hendelsen varer?
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(M=\frac{gR^2}{\gamma}=4\text{,}14\cdot10^{30}\,\mathrm{kg}\) &emsp; 
+                            b) \(\frac{f_r}{f_e}=\sqrt{1-\frac{2gR}{c^2}}=0\text{,}71\) &emsp;
+                            c) \(t=\frac{1}{0\text{,}71}\,\mathrm{år}=1\text{,}41\,\mathrm{år}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-39">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>I Pound–Rebka-eksperimentet gjennomført ved Harvard-universitetet i 1959 ble gammafotoner
+                    med frekvens f_e = \(3\text{,}5\cdot10^{18}\,\mathrm{Hz}\) emittert fra en kilde i toppen av
+                    et tårn med høyde \(h=22\text{,}6\,\mathrm{m}\). Frekvensen til fotonene ble deretter
+                    registrert av en detektor i bunnen av tårnet. Differansen mellom \(f_e\) og frekvensen til
+                    de registrerte fotonene \(f_r\) er gitt ved</p>
+                    <div class="display-math">
+                        \[f_r - f_e = \frac{f_e \cdot gh}{c^2} = 8\text{,}6 \text{ kHz}\]
+                    </div>
+                    <p>der \(g\) er jordas tyngdeakselerasjon.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="PR.png" style="width: 24%;"/>
+                    </figure>
+                    <div class="subtask">
+                        <strong>a)</strong> Forklar hvorfor det blir en differanse i frekvensen.
+                    </div>
+                    <div class="subtask">
+                        <strong>b)</strong> Forklar hvordan et tilsvarende eksperiment kan gjennomføres i et
+                        romskip som beveger seg utenfor jordas og andre himmellegemers gravitasjonsfelt.
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) Lyset blåforskyves når det beveger seg nedover i gravitasjonsfeltet.<br/>
+                            b) La romskipet akselerere i retning fra gulv mot tak med akselerasjon \(g\), og send lys fra tak
+                            til gulv.</p>
+                        </div>
+                    </details>
+                </article>
+
+                '
+
+                <article class="exercise" id="oppgave-40">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Per og Ole er i et romskip uten vinduer. De kjenner en normalkraft fra gulvet i
+                    romskipet.</p>
+                    <p>Per sier at romskipet må ha landet på en planet, og at de kjenner normalkraften på grunn
+                    av gravitasjonskraften på dem fra planeten.</p>
+                    <p>Ole sier at de er langt ute i verdensrommet, og at de kjenner normalkraften fordi
+                    romskipet akselererer.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="PerOle.png" style="width: 17%;"/>
+                    </figure>
+                    <p>For å avgjøre hvem som har rett, gjør de et forsøk. De slipper en gjenstand og ser at den
+                    beveger seg med økende fart mot gulvet.</p>
+                    <div class="subtask">
+                        <strong>a)</strong> Forklar hvorfor dette forsøket ikke kan avgjøre hvem som har rett.
+                    </div>
+                    <p>De gjør et annet forsøk. De sender lys med en gitt frekvens fra gulvet mot taket på
+                    romskipet og bruker en sensor til å måle frekvensen til lyset når det treffer taket.</p>
+                    <div class="subtask">
+                        <strong>b)</strong> Er det ut fra dette forsøket mulig å avgjøre hvem av dem som har
+                        rett?
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) Begge situasjoner gir samme lokale fallakselerasjon.<br/>
+                            b) Nei, begge gir samme lokale rødforskyvning (ekvivalensprinsippet).</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-ballkastGRT">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="Rakettaks.png" style="width: 52%;"/>
+                    </figure>
+                    <p>En rakett står i ro på bakken. I taket på raketten henger ei kule. Kula slippes og bruker
+                    tiden \(t = 1\text{,}00 \text{ s}\) på å nå gulvet. Kula henges opp igjen, og raketten
+                    akselererer oppover med \(a = 3g\), der \(g\) er gravitasjonsfeltstyrken på stedet. Kula
+                    slippes.</p>
+                    <p>Hvor lang tid bruker nå kula på fallet?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(s = \frac{1}{2}gt^2 \;\; \Rightarrow \;\; t = \sqrt{\frac{2s}{g}} \rightarrow \sqrt{\frac{2s}{4g}} = \frac{t}{2} = 0\text{,}500 \text{ s} \)
+                            </p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-ballkastGRT-2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="rakettBallkast.png" style="width: 52%;"/>
+                    </figure>
+                    <p>En ball skytes ut i en rakett, slik figuren viser.</p>
+                    <p>Treffer ballen taket, veggen eller gulvet?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>gulvet </p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-41">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Hendelseshorisonten til et svart hull er der gravitasjonsfeltstyrken akkurat er så stor
+                    at selv ikke lys kan unnslippe. Et romfartøy faller mot et svart hull.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="sortHull.png" style="width: 67%;"/>
+                    </figure>
+                    <p>Forklar hvorfor en observatør på jorda aldri vil se at romskipet passerer
+                    hendelseshorisonten.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Lys fra romskipet blir stadig mer rødforskjøvet og forsinket. Ingen signaler fra
+                            selve passeringen kommer fram til observatører på jorda.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-42">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Et romskip beveger seg med konstant akselerasjon på \(5\text{,}0\,\mathrm{m/s^2}\) i et
+                    homogent gravitasjonsfelt med feltstyrke 10 N/kg.</p>
+                    <p>Tegn en figur, og finn den største og minste gravitasjonsfeltstyrken romfarerne kan
+                    oppleve.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(g_{maks}=15\,\mathrm{N/kg}\), \(g_{min}=5\,\mathrm{N/kg}\). Størst når
+                            akselerasjonen er motsatt feltretningen, minst når den er i feltretningen.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-43">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Et romskip har konstant fart i forhold til jorda slik at lorentzfaktoren er
+                    \(2\text{,}0\). Lars er om bord i romskipet og Johanna står på jorda. Ifølge Lars bruker et
+                    foton \(1\text{,}0\,\mu\mathrm{s}\) fra en lyspære ned til gulvet.</p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="lampeVert.png" style="width: 42%;"/>
+                    </figure>
+                    <div class="subtask">
+                        <strong>a)</strong> Bruk spesiell relativitetsteori for å bestemme hvor lang tid fotonet
+                        bruker ifølge Johanna.
+                    </div>
+                    <div class="subtask">
+                        <strong>b)</strong> Forklar hvordan svaret i oppgave a) vil endres hvis vi også må ta
+                        hensyn til den generelle relativitetsteorien.
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(t=2\text{,}0\,\mu\mathrm{s}\) &emsp; b) tiden går saktere hos Johanna, så tiden blir mindre enn \(2\text{,}0\,\mu\mathrm{s}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-50">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Bildet under viser et utsnitt fra The Illustrated London News fra 22. november 1919. I
+                    artikkelen sammenlignes posisjonene til noen stjerner under og etter en solformørkelse. </p>
+                    <p>Teksten på bildet oversatt til norsk: <em>Dette diagrammet viser stjernenes relative
+                    forskyvning i forhold til avstanden fra solen. Forskyvningens størrelse er overdrevet
+                    omtrent 600 ganger.</em></p>
+                    <figure>
+                        <img alt="Illustrasjon til oppgaveteksten." src="solformørkelse.png" style="width: 42%;"/>
+                    </figure>
+                    <div class="subtask">
+                        Forklar hvorfor posisjonen til stjernene tilsynelatende endrer seg med sola til stede.
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ifølge generell relativitetsteori krummes romtiden, slik at lysbanen blir
+                            påvirket av store masser, som sola. Som skissen nedenfor illustrerer, gjør dette at
+                            stjerner tilsynelatende er lenger fra solskiven. </p>
+                            <figure>
+                                <img alt="Illustrasjon til oppgaveteksten." src="Lysavbøyning.png" style="width: 42%;"/>
+                            </figure>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section class="print-answers" id="fasit">
+                <h2>Fasit</h2>
+            </section>
+        </main>
+        <script>
+            // Nummerer oppgavene og bygg utskriftsfasiten fra samme kilde.
+            // Kjøres ved innlasting, før MathJax behandler formlene.
+            const fasit = document.getElementById('fasit');
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                document.querySelectorAll('[data-oppgave-ref]').forEach(ref => {
+                    if ('oppgave-' + ref.dataset.oppgaveRef === oppgave.id) ref.textContent = index + 1;
+                });
+            });
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                const nummer = index + 1;
+                const overskrift = oppgave.querySelector('header h3');
+                if (overskrift) overskrift.textContent = `Oppgave ${nummer}`;
+                const svar = oppgave.querySelector('.screen-answer .answer');
+                const rad = document.createElement('div');
+                rad.className = 'print-answer';
+                const etikett = document.createElement('strong');
+                etikett.textContent = nummer;
+                const innhold = document.createElement('div');
+                if (svar) innhold.innerHTML = svar.innerHTML;
+                else innhold.textContent = 'Ingen fasit oppgitt.';
+                rad.append(etikett, innhold);
+                fasit.append(rad);
+            });
+        </script>
+    </body>
+</html>

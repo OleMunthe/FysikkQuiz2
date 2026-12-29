@@ -1,0 +1,2264 @@
+<!DOCTYPE html>
+<html lang="no">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Oppgaver – Mekanikk</title>
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+        <link rel="stylesheet" href="styleOppgaver.css">
+    </head>
+    <body>
+        <nav class="side-menu" aria-label="Innholdsfortegnelse">
+            <a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+                  <a href="Teori.html" class="back-link">🧐 Til teorisiden</a>
+<strong>Innhold:</strong>
+<a href="#del-1">Ikke-konstant akselerasjon</a>
+<a href="#del-2">Konstant akselerasjon</a>
+<a href="#del-3">Newtons lover i to dimensjoner</a>
+<a href="#del-4">Når noe henger i ro</a>
+<a href="#del-5">Skråplan</a>
+<a href="#del-6">Skrått kast</a>
+<a href="#del-7">Mekanisk energi</a>
+<a href="#del-8">Horisontal sirkelbevegelse</a>
+<a href="#del-9">Dosserte svinger</a>
+<a href="#del-10">Vertikal sirkelbevegelse</a>
+        </nav>
+        <main>
+            <button class="print-button" onclick="window.print()">🖨️ Skriv til PDF</button>
+            <h1>Oppgaver – Mekanikk</h1>
+
+            <section id="del-1">
+                <h2>Ikke-konstant akselerasjon</h2>
+
+
+                <article class="exercise" id="oppgave-1.0">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+ <img src="snøballfall.png" alt="Graf som viser fart som funksjon av tid" style="width: 80%;">
+                <p>Grafen viser farten til en stein som faller utfor kanten av en klippe.</p>
+                <div class="subtask"><strong>a)</strong> Hva er gjennomsnittsakselerasjonen mellom 0 og 10 s?</div>
+                <div class="subtask"><strong>b)</strong> Hva er momentanakselerasjonen ved 0 s?</div>
+                <div class="subtask"><strong>c)</strong> Hva er momentanakselerasjonen ved 10 s?</div>
+                <div class="subtask"><strong>d)</strong> Hvor langt faller steinen mellom 2 s og 6 s?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(6\text{,}5\,\mathrm{m/s}^2\) &emsp; <strong>b)</strong> ca. \(10\,\mathrm{m/s}^2\) &emsp;
+                            <strong>c)</strong> ca. \(\frac{70 - 60}{13 - 8\text{,}5} \approx 2\text{,}2\,\mathrm{m/s}^2\)
+                        &emsp;
+                            <strong>d)</strong> ca. \(140 \,\mathrm{m}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                         <article class="exercise" id="oppgave-1.1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure><img src="ballslipp.png" alt="Illustrasjon til oppgaveteksten" style="width: 24%;"></figure>
+                    <p>En ball med masse \(0\text{,}500\,\mathrm{kg}\) slippes fra en høy bygning.</p>
+                    <p>Luftmotstanden som virker på ballen er
+                    \(L=0\text{,}0302\cdot v^2\),
+                    hvor farten er gitt i m/s og \(L\) er gitt i newton.</p>
+                    <div class="subtask"><strong>a)</strong> Hva er den maksimale farten ballen kan få?</div>
+                    <p>Bygningen ballen slippes fra er \(100\,\mathrm{meter}\) høy. 
+                    Programmet nedenfor skal beregne hvor lang tid ballen bruker fra den slippes til den treffer bakken.</p>
+                    <pre><code>m, g, k = 0.5, 9.81, 0.0302
+s, v, t = 0, 0, 0
+
+dt = 0.001
+while …:      # MANGLER KODE
+    F = …      # MANGLER KODE
+    a = F/m
+    v = v + a*dt
+    s = s + v*dt
+    t = t + dt
+print(t)</code></pre>
+                    <div class="subtask"><strong>b)</strong> Fyll ut det som mangler i while-løkka.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(12\text{,}7\,\mathrm{m/s}\) &emsp; <strong>b)</strong> <code>while s &lt; 100:</code> og <code>F = m*g - 0.0302*v**2</code></p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+                <article class="exercise" id="oppgave-1.2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure><img src="snøoppkast2.png" alt="Illustrasjon til oppgaveteksten" style="width: 30%;"></figure>
+                    <p>En snøball med masse \(250\,\mathrm{g}\) kastes opp i lufta med startfart \(10\,\mathrm{m/s}\).</p>
+                    <p>Luftmotstanden som virker på den er gitt ved \(L=0\text{,}010v^2\).</p>
+                    <div class="subtask"><strong>a)</strong> Hvor stor er akselerasjonen like etter at den er kastet?</div>
+                    <div class="subtask"><strong>b)</strong> Skriv en programkode som kan beregne hvor lang tid snøballen bruker til det høyeste punktet i banen.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(14\,\mathrm{m/s^2}\) nedover.</p>
+                            <p><strong>b)</strong></p>
+                            <pre><code>m, g, k = 0.25, 9.81, 0.010
+v, t = 10, 0
+dt = 0.0001
+while v &gt; 0:
+    a = -g - k*v**2/m
+    v += a*dt
+    t += dt
+print(t)</code></pre><p>Ca. 0,91 s.</p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+                <article class="exercise" id="oppgave-1.3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure><img src="snøballslipp.jpg" alt="Illustrasjon til oppgaveteksten" style="width: 27%;"></figure>
+                    <p>Tommy slipper en snøball med masse \(20\text{,}0\,\mathrm{kg}\) utfor kanten av en \(600\,\mathrm{meter}\) høy klippe. Den maksimale farten snøballen får, er \(19\text{,}62\,\mathrm{m/s}\).</p>
+                    <p>Luftmotstanden som virker på snøballen er \(L=k\cdot v^2\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(k\).</div>
+                    <div class="subtask"><strong>b)</strong> Skriv en programkode som kan beregne hvor lang tid snøballen bruker.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(k=mg/v_{\text{maks}}^2=0\text{,}510\,\mathrm{kg/m}\).</p>
+                            <p><strong>b)</strong></p>
+                            <pre><code>m, g = 20, 9.81
+k = m*g/19.62**2
+s, v, t = 0, 0, 0
+dt = 0.001
+while s &lt; 600:
+    a = g - k*v**2/m
+    v += a*dt
+    s += v*dt
+    t += dt
+print(t)</code></pre><p>Ca. 32 s.</p>
+                        </div>
+                    </details>
+                </article>
+                </section>
+
+
+                                <article class="exercise" id="oppgave-1.4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+ <img src="KastMedLuftOppgave.png" alt="Skrått kast" style="width: 42%;">
+                <p>En ball kastes på skrått. Figuren viser ballen ved 4 ulike posisjoner i kastbanen.</p>
+                <div class="subtask">Tegn på kreftene som virker på ballen i de 4 posisjonene.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                           <img src="KastMedLuft.png" alt="Fasit" style="width: 42%;">
+                        </div>
+                    </details>
+                </article>
+
+
+
+
+
+
+
+
+
+
+
+             <section id="del-2">
+                <h2>Konstant akselerasjon</h2>
+
+               <p>Bruk \(g \approx 10 \text{ m/s}^2\) i oppgaver hvor det står "Uten hjelpemidler".</p>
+
+                <article class="exercise" id="oppgave-2.1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En ball slippes fra ro, fra en høy bygning. Se bort fra luftmotstand.</p>
+                    <figure><img src="ballslipp.png" alt="Ball slippes fra høy bygning" style="width: 24%;"></figure>
+                    <div class="subtask"><strong>a)</strong> Bestem farten til ballen etter</div>
+                    <p style="margin-left: 2em;">i. 1,0 s &emsp; ii. 2,0 s &emsp; iii. 3,0 s</p>
+                    <div class="subtask"><strong>b)</strong> Bestem strekningen ballen har tilbakelagt etter</div>
+                    <p style="margin-left: 2em;">i. 1,0 s &emsp; ii. 2,0 s &emsp; iii. 3,0 s</p>
+                    <p>En ny ball kastes nedover med startfart 5,0 m/s.</p>
+                    <div class="subtask"><strong>c)</strong> Hvor stor fart har ballen, og hvor langt har ballen falt, etter 2,0 s?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 10 m/s, 20 m/s, 30 m/s &emsp; <strong>b)</strong> 5,0 m, 20 m, 45 m &emsp; <strong>c)</strong> 25 m/s, 30 m</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-2.2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="Fall.png" alt="Figur til oppgave 3" style="width: 52%;"></figure>
+                    <p>En person faller ned 5,0 meter.</p>
+                    <div class="subtask"><strong>a)</strong> Hvor lang tid tar fallet? &emsp;  &emsp;  &emsp; <strong>b)</strong> Hvor stor fart får personen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 1,0 s &emsp; <strong>b)</strong> 10 m/s</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2.3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="snøoppkast2.png" alt="Figur til oppgave 4" style="width: 30%;"></figure>
+                    <p>En snøball kastes vertikalt opp i lufta med startfart 10 m/s, fra en høyde 1,0 m over bakken.</p>
+                    <p>Se bort fra luftmotstand.</p>
+                    <p> Hvor lang tid tar det før snøballen er på sitt høyeste? Hvor høyt er den da?</p>
+                
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>1,0 s, &emsp;   6,0 m </p>
+                        </div>
+                    </details>
+                </article>
+
+
+                 <article class="exercise" id="oppgave-2.4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="puck.png" alt=" " style="width: 42%;"></figure>
+                    <p>En ishockeypuck har en fart 1,0 m/s mot høyre. <br>
+                        På grunn av friksjonen mellom pucken og underlaget stopper den etter 10 m.</p>
+                    <p>Bestem akselerasjonen til pucken.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(a=-0\text{,}050\,\mathrm{m/s^2}\) (mot venstre når høyre er positiv retning).</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2.5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Lars slipper en stein fra en 10 meter høy bygning. Samtidig kaster Herman en stein vertikalt oppover. Steinen til Herman er 2,0 meter over bakken når den forlater hånden.</p>
+                    <p>Steinene treffer bakken samtidig.</p>
+                    <figure><img src="balloppned.png" alt="Figur til oppgave 7" style="width: 37%;"></figure>
+                    <p>Bestem utgangsfarten på steinen Herman kaster. Se bort fra luftmotstand.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>5,6 m/s (Hint: Bruk først Lars sin stein for å bestemme hvor lang tid det tar...)</p>
+                        </div>
+                    </details>
+                </article>
+
+                </section>
+            
+            <section id="del-3">
+                <h2>Newtons lover i to dimensjoner</h2>
+
+              <article class="exercise" id="oppgave-3.1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="bilkrefter.png" alt=" " style="width: 35%;"></figure>
+                    <p>På en bil med masse \(1000\,\mathrm{kg}\) virker det to horisontale krefter: En kraft på \(2000\,\mathrm{N}\) som dytter den framover, og en kraft på \(1500\,\mathrm{N}\) som dytter den bakover.</p>
+                    <p>Bestem akselerasjonen til bilen.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(0\text{,}50\,\mathrm{m/s^2}\) (mot høyre) </p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+              <article class="exercise" id="oppgave-3.2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="svøm2.png" alt=" " style="width: 30%;"></figure>
+                    <p>En mann med masse 100 kg svømmer over en elv. <br><br>
+                        Vannet renner, og dytter mannen med en kraft på 40 N i negativ \(y\)-retning. 
+                        Fordi han svømmer, virker det i tillegg en kraft på 50 N i \(x\)-retning, og en vannmotstand på 20 N i motsatt retning.
+                    </p>
+                    <p>Bestem akselerasjonsvektoren og akselerasjonen til mannen.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\vec{a} = \left[ 0\text{,}30, \; -0\text{,}40 \right] \text{ m/s}^2 \;\;\;,\;\;\; a = 0\text{,}50 \text{ m/s}^2 \) </p>
+                        </div>
+                    </details>
+                </article>
+
+
+                  <article class="exercise" id="oppgave-3.3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Tre krefter virker på en gjenstand slik at den beveger seg mot høyre med konstant fart. 
+                        De tre kraftvektorene er i samme plan som rutenettet. I figuren ser vi to av kreftene.
+                    </p>
+                    <figure><img src="3krefter.png" alt=" " style="width: 67%;"></figure>
+                    <p>Tegn inn den tredje kraften.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                           <figure><img src="3krefterFasit.png" alt=" " style="width: 67%;"></figure>
+                        </div>
+                    </details>
+                </article>
+
+                                  <article class="exercise" id="oppgave-3.4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En påle som står vertikalt, blir dratt opp av jorda ved hjelp av to snorer som vist i figuren. </p>
+                    <figure><img src="påle.png" alt=" " style="width: 22%;"></figure>
+                    <p>    \(S_1\) er
+snorkraften til venstre, og \(S_2\) er snorkraften til høyre. 
+Vinklene mellom snorkreftene \(S_1\) og \(S_2\) og horisontalen er henholdsvis \(\alpha_1\) og \(\alpha_2\), hvor \(\alpha_1 < \alpha_2\). 
+                    </p>
+                    
+                    <p>Pålen blir dratt vertikalt opp av bakken.</p>
+                    <p>Hvilken av snorkreftene, \(S_1\) eller \(S_2\), er størst?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                          <p>Snorkreftene virker langs tauene, og de drar like mye i horisontal retning (hver sin vei). 
+                            Vi ser da at \(S_2\) har en større vertikalkomponent. Dermed er \(S_2\) størst.
+                          </p>
+                        </div>
+                    </details>
+                </article>
+
+
+                     <article class="exercise" id="oppgave-3.7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En kraft \(F\) virker på toppen av en kasse med masse \(m\). Kraften danner vinkelen \(\alpha\) med vertikalen, som figuren viser.
+                        Kraften får kassa til å bevege seg vannrett bortover et horisontalt underlag. Friksjonstallet mellom kassa og underlaget er \(\mu\). 
+                    </p>
+                    <figure><img src="KraftPåSkråNed.png" alt=" " style="width: 27%;"></figure>
+                    <p>Bestem et uttrykk for friksjonskraften.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                           <p>\(R = \mu N = \mu \left(mg + F \cos \alpha \right)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                                  <article class="exercise" id="oppgave-3.6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En kasse med masse \(m\) blir dratt bortover et horisontalt underlag av en kraft \(F\). Kraften danner en vinkel på 30\(^\circ\) med horisontalen.
+                        Friksjonstallet mellom kassa og underlaget er \(\mu\). 
+                    </p>
+                    <figure><img src="KasseDra.png" alt=" " style="width: 37%;"></figure>
+                    <p>Bestem et uttrykk for friksjonskraften.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                           <p>\(R = \mu N = \mu \left(mg - \frac{F}{2}\right)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                
+
+
+                  <article class="exercise" id="oppgave-3.8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En kasse med masse \(m = 400 \text{ g}\) trekkes bortover et horisontalt underlag av en kraft \(F = 1\text{,}2 \text{ N}\).
+Kraften \(F\) danner en vinkel \(\alpha = 30^{\circ}\) med horisontalen som vist i figuren. Friksjonstallet mellom
+kassa og underlaget \(\mu = 0\text{,}25\).
+                    </p>
+                    <figure><img src="KasseDra.png" alt=" " style="width: 37%;"></figure>
+                    <p>Se bort fra luftmotstand, og anta at hele undersiden av kassa er i kontakt med underlaget, i hele
+oppgaven.</p>
+  <div class="subtask"><strong>a)</strong> Bestem akselerasjonen til kassa.</div>
+  <p>Det viser seg at kraften \(F\) ikke er konstant, men gitt ved 
+    \[ F = 1\text{,}2 - 0\text{,}20v \]
+    der \(v\) er farten gitt i m/s, og \(F\) er kraften i newton. Startfarten er null.
+  </p>
+    <div class="subtask"><strong>b)</strong> Skriv en programkode som kan beregne farten til kassa når den er dratt i 3 sekunder.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                           <p><strong>a) </strong> \(a = \frac{\Sigma F}{m} 
+                            = \frac{F \cos 30^\circ - \mu \left(mg - F \sin 30^\circ\right)}{m}
+                            = \frac{1\text{,}2 \cos 30^\circ - 0\text{,}25\left(0\text{,}400\cdot 9\text{,}81 - 1\text{,}2 \sin 30^\circ \right)}{0\text{,}400}
+                            = 0\text{,}52 \text{ m/s}^2\)
+                        <br><strong>b) </strong> bruker uttrykket mitt for \(\Sigma F\) i oppgave a), og uttrykket for \(F\) i oppgaveteksten. </p>
+<pre class="codebox"><code>mu, m, g, sinu, cosu = 0.25, 0.400, 9.81, 0.50, 0.87 # Konstanter
+v, t = 0, 0 # Startverdier
+dt = 0.0001
+while t <= 3:
+     F = 1.2 - 0.20*v # drakraften
+     a = (F*cosu - mu*(m*g - F*sinu))/m # akselerasjonen 
+     v = v + a*dt # farten øker
+     t = t + dt # tiden øker
+print(v)</code></pre>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3.kiter">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En kiter blir dratt bortover snøen av en drage/seil.
+                    </p>
+                    <figure><img src="kiting.png" alt=" " style="width: 77%;"></figure>
+                    <p>I en forenklet modell tenker vi oss at det virker fire krefter på kiteren: tyngde,
+normalkraft fra underlaget, motstand mot bevegelsen (luftmotstand og friksjon) og
+snordrag. Kreftene virker i samme plan.</p>
+  <div class="subtask"><strong>a) </strong> Ta utgangspunkt i figuren, og tegn en figur som viser disse kreftene når kiteren
+har konstant fart.
+  </div>
+  <p>Normalkraften fra underlaget er 500 N, tyngden er 700 N, og vinkelen
+mellom snora og horisontalen er \(30^\circ\).</p>
+    <div class="subtask"><strong>b)</strong> Hva blir vertikalkomponenten til snordraget?</div>
+    <div class="subtask"><strong>c)</strong> Hvor stor blir den samlede verdien av motstandskreftene som virker på kiteren?</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                           <p><strong>a) </strong> se under &emsp; <strong>b) </strong> \(200 \text{ N}\) &emsp; <strong>c) \(400 \cos 30^\circ = 200\sqrt{3} \text{ N}\)</strong> </p>
+                           <figure><img src="kiterLF.png" alt=" " style="width: 33%;"></figure>
+                        </div>
+                    </details>
+                </article>
+
+                                  <article class="exercise" id="oppgave-3.drone">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En drone har masse 2,4 kg. Vi antar at hele massen er plassert i sentrum av dronen.
+                    </p>
+                    <figure><img src="drone.png" alt=" " style="width: 33%;"></figure>
+                    <p>For å akselerere må dronen «lene seg» framover. Ved ett tilfelle er skyvekraften fra
+propellene \(F\) = 26 N. Vinkelen mellom skyvekraften og loddlinja er 25°. Se bort fra
+luftmotstanden på dronen.</p>
+  <div class="subtask"><strong>a)</strong> Vis at akselerasjonen til dronen er horisontal. Finn størrelsen til akselerasjonen.</div>
+  <p>Til en teaterforestilling skal dronen fly ei dokke kledd ut som heks. Dokka er festet til
+dronen med en lang snor. Massen til dokka er 0,50 kg. Det virker luftmotstand på dokka.
+Dronen er mye mindre, derfor kan vi fremdeles se bort fra luftmotstanden på den.
+  </p>
+                    <figure><img src="droneheks.png" alt=" " style="width: 52%;"></figure>
+                    <p>Dronen og dokka beveger seg med en konstant, horisontal fart, og vinkelen mellom
+horisontalen og snora som holder dokka, er 35°.</p>
+    <div class="subtask"><strong>b)</strong> Lag en figur som viser kreftene på dokka. Vis at snordraget er 8,6 N.</div>
+    <div class="subtask"><strong>c)</strong> Hvor stor må skyvekraften til propellene være mens dronen flyr med denne farten?</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(F_y=26\cos25^\circ\approx mg=23\text{,}5\,\mathrm{N}\), slik at akselerasjonen er tilnærmet horisontal. \(a=26\sin25^\circ/2\text{,}4=4\text{,}6\,\mathrm{m/s^2}\).</p>
+                            <p><strong>b)</strong> Tyngden nedover, luftmotstanden bakover og snordraget langs snora mot dronen. \(S=mg/\sin35^\circ=8\text{,}6\,\mathrm{N}\).</p>
+                            <p><strong>c)</strong> \(F_x=S\cos35^\circ\), \(F_y=(2\text{,}4+0\text{,}50)g\). Dermed \(F=\sqrt{F_x^2+F_y^2}\approx29\,\mathrm{N}\).</p>
+                        </div>
+                    </details>
+                </article>
+                </section>
+
+
+
+
+
+
+
+             <section id="del-4">
+                <h2>Når noe henger i ro</h2>
+
+                                 <article class="exercise" id="oppgave-4start">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure><img src="hengoppvarming.jpeg" alt="Illustrasjon til oppgaven" style="width: 24%;"></figure>
+                    <p>Et lodd henger i ro, i to snorer slik figuren viser.</p>
+                    <p>Hvilket snordrag er størst?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Summen av kreftene må være null, og snorkraftene virker langs snorene.</p>
+                            <p>Siden snorene drar like mye (men i motsatt retning) horisontalt, og snordragene virker langs snorene, 
+                                så må snordraget til venstre være størst.
+                            </p>
+                        </div>
+                    </details>
+                </article>
+                
+                                 <article class="exercise" id="oppgave-4.0">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure><img src="LampeNY.png" alt="Illustrasjon til oppgaven" style="width: 37%;"></figure>
+                    <p>En lampe henger i to vaiere, slik figuren viser.</p>
+                    <p>Bestem snordraget i vaieren til høyre.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Summen av kreftene må være null, noe som gir 4,0 N mot høyre og 7,0 N oppover.</p>
+                            \[  F = \sqrt{4^2 + 7^2} = \sqrt{16 + 49} = \sqrt{65} \approx \sqrt{64} = 8\text{,}0 \text{ N} \]
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-4.1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <figure><img src="Lampe.png" alt="Illustrasjon til oppgaven" style="width: 52%;"></figure>
+                    <p>Tegn og beregn snordragene \(S_1\) og \(S_2\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(G = 9\text{,}8 \text{ N}\), \(S_1 = 1\text{,}7 \text{ N}\) og  \(S_2 = 9\text{,}7 \text{ N}\)</p>
+                            <figure><img src="LampeKrefter.png" alt="Illustrasjon til oppgaven" style="width: 52%;"></figure>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-4.00">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Ei kule med masse \(m\) henger i ro mellom to vertikale vegger. Se figur. 
+                        Snor 1 danner en vinkel \(30^\circ\) med veggen, og snor 2 er horisontal, som vist i figuren. Vi har snorkreftene \(S_1\) og \(S_2\) fra henholdsvis snor 1 og snor 2.</p>
+                    <figure><img src="kuleRo.jpeg" alt="Illustrasjon til oppgaven" style="width: 24%;"></figure>
+                    <p>Bestem et uttrykk for \(S_1\) og et uttrykk for \(S_2\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Summen av kreftene må være null, noe som i vertikal retning gir</p>
+                            \[  S_1 \cdot \cos 30^\circ = mg \;\; \Rightarrow \;\; S_1 = \frac{mg}{\cos 30^\circ} = \frac{2mg}{\sqrt{3}} = \frac{2\sqrt{3} mg}{3} \]
+                            <p>Summen av kreftene i horisontal retning er også null, noe som gir </p>
+                            \[ S_2 = S_1 \sin 30^\circ = \frac{\sqrt{3} mg}{3}  \]
+                        </div>
+                    </details>
+                </article>
+
+
+                                <article class="exercise" id="oppgave-4.luftstrøm">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En jevn luftstrøm går forbi en ball som henger i ro i en tynn snor.
+Strømmen er horisontal, og vinkelutslaget mellom snora og vertikalen
+er \(\theta\). Massen til ballen er \(m\).</p>
+                    <figure><img src="BallLuftstrøm.jpeg" alt="Illustrasjon til oppgaven" style="width: 13%;"></figure>
+                    <p>Bestem et uttrykk for kraften fra luftstrømmen på ballen. Oppgi svaret med \(m\), \(\theta\) og \(g\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Summen av kreftene må være null, noe som i vertikal retning gir</p>
+                            \[ S_y = S \cdot \cos \theta = mg \;\; \Rightarrow \;\; S = \frac{mg}{\cos \theta}\]
+                            <p>I horisontal retning får vi da </p>
+                            \[ F_{\text{luft}} = S_x = S \cdot \sin \theta = \frac{mg}{\cos \theta} \cdot \sin \theta = mg \tan \theta \]
+                        </div>
+                    </details>
+                </article>
+
+
+                                                <article class="exercise" id="oppgave-4.vogn">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>I taket i en vogn henger en pendel. Vogna beveger seg rettlinjet mot høyre på et horisontalt
+underlag og akselerer jevnt, slik at pendelen har et konstant utslag med vinkelen
+\(\alpha = 30^\circ\) i forhold til loddlinjen. Se figur.</p>
+                    <figure><img src="vognPendel.jpeg" alt="Illustrasjon til oppgaven" style="width: 52%;"></figure>
+                    <p><strong>a) </strong> Hvilken vei akselerer vogna?</p>
+                        <p><strong>b) </strong> Kan vi vite om vogna bremser eller øker farten?</p>
+               <p><strong>c) </strong> Bestem størrelsen på akselerasjonen.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+ <p><strong>a) </strong> \( \Sigma F \) er mot venstre, dermed akselererer den mot venstre
+    <br> <strong>b) </strong> ja, siden farten er mot høyre og akselerasjonen mot venstre, bremser vogna 
+    <br> <strong>c) </strong> \(a = g \tan \alpha\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+               
+
+
+
+                <article class="exercise" id="oppgave-4.4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <figure><img src="Fjellklatrer.jpeg" alt="Illustrasjon til oppgaven" style="width: 18%;"></figure>
+                    <p>En fjellklatrer står horisontalt inntil en fjellvegg ved hjelp av et tau. Den ene enden av tauet er
+festet til fjellveggen, og den andre enden er festet til klatreren. Massen til klatreren er \(m\).
+\(D\) og \(d\) er avstander som vist i figuren. Se bort fra friksjon.</p>
+                    
+<p>Bestem et uttrykk for normalkraften fra veggen på fjellklatreren.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Hvis vi lar \(\alpha\) være vinkelen mellom fjellveggen og tauet, får vi
+                                \[\tan \alpha = \frac{d}{D} = \frac{N}{mg} \;\; \Rightarrow \;\; N = \frac{mgd}{D}\]</p>
+                        </div>
+                    </details>
+                </article>
+
+<article class="exercise" id="oppgave-4.5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <figure><img src="fjellklatrer.png" alt="Illustrasjon til oppgaven" style="width: 18%;"></figure>
+                    <p>En fjellklatrer står horisontalt inntil en fjellvegg ved hjelp av et tau slik figuren viser.</p>
+<p><strong>a) </strong> Tegn og beregn alle kreftene som virker på fjellklatreren.</p>                    
+<p><strong>b) </strong> Bestem friksjonstallet mellom foten til fjellklatreren og fjellveggen.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>  \(G = 0\text{,}64 \text{ kN}\;,\;S =  0\text{,}64 \text{ kN} \;,\;  F = 0\text{,}44 \text{ kN} \) &emsp; 
+                                <strong>b) </strong> \(\mu = \frac{R}{N} = \frac{F \cos 70^\circ}{F \sin 70^\circ} =  0\text{,}36\)</p>
+                             <figure><img src="fjellklatrerFasit.png" alt="Illustrasjon til oppgaven" style="width: 18%;"></figure>
+                        </div>
+                    </details>
+                </article>
+
+
+
+
+
+                </section>
+            
+             <section id="del-5">
+                <h2>Skråplan</h2>
+
+               <article class="exercise" id="oppgave-5.00">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    En kloss glir nedover et skråplan med helningsvinkel \(\alpha = 30^{\circ}\). Friksjonstallet mellom klossen og
+skråplanet er 0,40.
+                    <figure><img src="skråkloss.png" alt="Illustrasjon til oppgaven" style="width: 24%;"></figure>
+                    <div class="subtask"><strong>a)</strong> Tegn en figur som viser kreftene på klossen.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem akselerasjonen til klossen.</div>
+                    <p>I et annet forsøk sendes klossen oppover skråplanet.</p>
+                    <div class="subtask"><strong>c)</strong> Hva blir nå akselerasjonen til klossen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> se nedenfor &emsp; <strong>b)</strong> 1,5 m/s\(^2\) &emsp; <strong>c)</strong> 8,3 m/s\(^2\)</p>
+                            <figure><img src="skråklossFasit.png" alt="Illustrasjon til oppgaven" style="width: 24%;"></figure>
+                        </div>
+                    </details>
+                </article>
+
+
+                               <article class="exercise" id="oppgave-5.0">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    En kloss glir med konstant fart nedover et skråplan med helningsvinkel \(\alpha\). 
+                    Etter skråplanet glir klossen ut på en horisontal flate. Friksjonstallet mellom klossen og underlaget er det samme på skråplanet som på flaten.
+                    <figure><img src="SkråplanMedFlate.png" alt="Illustrasjon til oppgaven" style="width: 48%;"></figure>
+                    <div class="subtask"><strong>a)</strong> Tegn kreftene som virker på klossen når den glir på skråplanet og når den glir på den horisontale flaten.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem et uttrykk for akselerasjonen til klossen uttrykt ved \(g\) og \(\alpha\) når den glir på den horisontale flaten.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> se nedenfor &emsp; <strong>b)</strong> \(a = \frac{R}{m} = \frac{\mu N}{m} = \frac{\tan \alpha \cdot mg}{m} = g \tan \alpha\) (mot venstre)</p>
+                            <figure><img src="SkråplanMedSletteLøsning.png" alt="Illustrasjon til oppgaven" style="width: 48%;"></figure>
+                        </div>
+                    </details>
+                </article>
+
+                                               <article class="exercise" id="oppgave-5.graf">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                   En kloss sendes oppover et skråplan. Ved tiden \(t = 0 \text{ s}\) er klossen i bunnen av skråplanet.
+Grafen viser farten til klossen i første del av bevegelsen, når den er på vei oppover
+skråplanet. Skråplanvinkelen er 30 grader.
+                    <figure><img src="skråplangraf.jpeg" alt="Illustrasjon til oppgaven" style="width: 33%;"></figure>
+                    <div class="subtask"><strong>a)</strong> Finn akselerasjonen til klossen når den glir oppover skråplanet.</div>
+                    <div class="subtask"><strong>b)</strong> Hvor langt glir klossen oppover skråplanet?</div>
+                    <div class="subtask"><strong>c)</strong> Bestem friksjonstallet mellom klossen og skråplanet.</div>
+                    <p>Klossen glir ned igjen.</p>
+                    <div class="subtask"><strong>d)</strong> Tegn en graf som viser farten til klossen fra den
+starter i bunnen av skråplanet, til den er tilbake i bunnen av skråplanet.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(7\text{,}5 \text{ m/s}^2\) &emsp; <strong>b)</strong> \(4\text{,}8 \text{ m}\) &emsp; <strong>c)</strong> \(0\text{,}31\) &emsp; <strong>d)</strong> se under</p>
+<figure><img src="skråplanklossfasit.png" alt="Illustrasjon til oppgaven" style="width: 42%;"></figure>
+                        </div>
+                    </details>
+                </article>
+               
+
+                               <article class="exercise" id="oppgave-5.2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En kloss med masse \(m\) og ei vogn med masse \(2m\) er forbundet med ei snor som går over ei
+trinse. Gjenstandene er plassert på hvert sitt skråplan der vinkelen \(\alpha < \beta\). Klossen og vogna
+beveger seg med stram snor. Se bort fra friksjon og luftmotstand.</p>
+                    <figure><img src="dobbelSkråplan.png" alt="Illustrasjon til oppgaven" style="width: 42%;"></figure>
+                    <p>Tegn kreftene som virker på hver av gjenstandene, og bestem et uttrykk for absoluttverdien til akselerasjonen til klossen og vogna.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            \[ a = \frac{\Sigma F}{3m} = \frac{2mg \sin \beta - mg \sin \alpha}{3m} = \frac{2g \sin \beta - g \sin \alpha}{3} \]
+                            <figure><img src="dobbelSkråLøsning.png" alt="Illustrasjon til oppgaven" style="width: 42%;"></figure>
+                        </div>
+                    </details>
+                </article>
+                
+
+                 <article class="exercise" id="oppgave-5.4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure><img src="klossOppSkråplan.png" alt="Illustrasjon til oppgaven" style="width: 35%;"></figure>
+                    <p>En kloss med masse 0,42 kg sendes med en startfart 3,13 m/s oppover et skråplan.</p>
+                    <p>Programmet nedenfor skal
+beregne hvor stor fart klossen har når den er tilbake til utgangspunktet. Luftmotstanden er gitt
+ved \(L = kv^2\). Se bort fra friksjon.</p>
+<pre class="codebox"><code>k, m, g, sinu = 0.07, 0.42, 9.81, 0.20 # Konstanter
+v, s = 3.13, 0 # Startverdier
+
+dt = 0.0001
+while s >= 0:
+    if v > 0:
+         a = # MANGLER KODE
+    else:
+         a = # MANGLER KODE
+     v = v + a*dt
+     s = s + v*dt
+print(v)</code></pre>
+<p>Forklar hva som skal stå på linjene som mangler kode.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Luftmotstanden virker mot fartsretningen. Kodene er <code>a = -g*sinu - k*v**2/m</code> når v &gt; 0, og <code>a = -g*sinu + k*v**2/m</code> ellers.</p>
+                        </div>
+                    </details>
+                </article>
+            
+             <article class="exercise" id="oppgave-5.6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Et skråplan har helningsvinkel 30°. 
+                        En kasse med masse \(3m\) er festet til ei snor. Den andre enden av snora er festet til et lodd med masse \(2m\). 
+                        Snora går over ei trinse. Se bort fra friksjon og luftmotstand.</p>
+                    <figure><img src="KasseTrinse.png" alt="Illustrasjon til oppgaven" style="width: 30%;"></figure>
+   <div class="subtask"><strong>a)</strong> Tegn og beregn kreftene som virker på kassa.</div>
+   <div class="subtask"><strong>b)</strong> Bestem akselerasjonen til kassa.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> Tyngde \(3mg\), normalkraft \(N=3mg\cos30^\circ=3\sqrt{3}mg/2\) og snordrag \(S=9mg/5\) opp langs skråplanet.</p>
+                            <p><strong>b)</strong> \(a=(2mg-3mg\sin30^\circ)/(5m)=g/10\), oppover skråplanet.</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                             <article class="exercise" id="oppgave-5.6holde">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Et system består av en kloss og et lodd med ei snor mellom. Klossen ligger på et skråplan
+og loddet henger vertikalt. Snora går over ei trinse. Se figuren.</p>
+                    <figure><img src="skråplanHold.png" alt="Illustrasjon til oppgaven" style="width: 42%;"></figure>
+<p>Skråplanvinkelen er \(\alpha = 23\text{,}6^\circ\). Massen til klossen er 0,40 kg. Massen til loddet er 0,10 kg.
+Vi ser bort fra massen til snora og massen til trinsa. Trinsa kan rotere friksjonsfritt. Vi ser
+til å begynne med bort fra friksjonen mellom klossen og skråplanet.</p>
+<p>Vi holder systemet i ro ved å trykke loddet ned.</p>
+   <div class="subtask"><strong>a)</strong> Tegn kreftene som virker på klossen og loddet.</div>
+      <div class="subtask"><strong>b)</strong> Hvor stor kraft holder vi loddet med?</div>
+    <p>Vi slipper loddet, og klossen begynner å gli.</p>
+     <div class="subtask"><strong>c)</strong> Hva blir akselerasjonen til klossen?</div>
+<p>0,50 sekunder etter at vi slapp loddet, er det blitt hevet 10 cm.</p>
+     <div class="subtask"><strong>d)</strong> Vis at det må være friksjon mellom klossen og underlaget.</div>
+     <div class="subtask"><strong>e)</strong> Regn ut friksjonskraften.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+<p><strong>a) </strong> se under &emsp; <strong>b) </strong> \(0\text{,}58 \text{ N}\) &emsp; <strong>c) </strong> \(1\text{,}15 \text{ m/s}^2\) 
+    &emsp; <strong>d) </strong> \(s=\frac{1}{2}at^2 = 0\text{,}14 \text{ m} >  0\text{,}10 \text{ m}\)
+&emsp;  <strong>e) </strong> \(0\text{,}18 \text{ N}\)</p>
+<figure><img src="skråplanHoldLf.png" alt="Illustrasjon til oppgaven" style="width: 42%;"></figure>
+                        </div>
+                    </details>
+                </article>
+
+
+                               <article class="exercise" id="oppgave-5.7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En kasse glir friksjonsfritt ned et skråplan med helningsvinkel 30°. I tillegg til tyngdekraften \(G\) og normalkraften \(N\) virker det en horisontal kraft \(F\) på kassa som vist på figuren.</p>
+                    <figure><img src="SkråplanDytt.png" alt="Illustrasjon til oppgaven" style="width: 20%;"></figure>
+                    <p>Bestem et uttrykk for normalkraften på kassa. Uttrykk svaret med \(F\) og \(G\).</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\frac{\sqrt{3}G + F}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                    <article class="exercise" id="oppgave-5.treningsmann">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Kristian har lagd seg et treningsapparat hvor han sitter i en slede og trekker sleden opp et skråplan ved hjelp av et tau. Tauet blir hele tiden holdt 
+parallelt med skråplanet. Massen til sleden er 60 kg, og massen til Kristian er 75 kg. 
+Skråplanvinkelen er 15°. Se bort fra friksjon og luftmotstand.</p>
+                    <figure><img src="treningsmann.png" alt="Illustrasjon til oppgaven" style="width: 42%;"></figure>
+                    <div class="subtask"><strong>a) </strong> Hvor stor kraft må Kristian trekke med for å få en akselerasjon på 2,0 m/s\(^2\)?</strong> </div>
+Kristian starter i bunnen av skråplanet og akselererer med 2,0 m/s\(^2\) i 1,0 s, før han slipper tauet. 
+ <div class="subtask"><strong>b) </strong> Hvor langt opp skråplanet kommer han før han stopper?</strong> </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong> \(a = \frac{F - mg \sin 15^\circ}{m} \;\; \Rightarrow \;\; F = ma + mg \sin 15^\circ = 0\text{,}61 \text{ kN}\)<br> 
+                            <strong>b) </strong> \(v^2 - v_0^2 = 2as \;\; \Rightarrow \;\; s_1 = \frac{v^2}{2a} = \frac{2^2}{2\cdot 2} = 1\text{,}0 \text{ m} 
+                            \;,\; s_2 = \frac{v^2}{2a} = \frac{2^2}{2 \cdot 9\text{,}81 \sin 15^\circ} = 0\text{,}79 \text{ m}\;\; \Rightarrow \; s = 1\text{,}8 \text{ m}\)</p>
+                        </div>
+                    </details>
+                </article>
+               
+
+
+                               <article class="exercise" id="oppgave-5.3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En person på sykkel triller ned en bakke. Den samlede massen til syklisten og sykkelen \(m = 80 \text{ kg}\). 
+                        Bakken har helningsvinkel α = 4,0°. Luftmotstanden er gitt ved uttrykket \(L = kv^2\), hvor \(k\) er en faktor som er avhengig av den utvendige formen på syklisten og sykkelen.</p>
+                    <figure><img src="syklist1.png" alt="Illustrasjon til oppgaven" style="width: 24%;"></figure>
+                    <p>I et forsøk utforskes det hvordan luftmotstanden påvirker farten til syklisten, og vi måler verdier for tid og fart. Nedenfor ser du måleresultatene.</p>
+                    <figure><img src="syklisteMålinger.jpeg" alt="Illustrasjon til oppgaven" style="width: 42%;"></figure>
+                    <div class="subtask"><strong>a)</strong> Tegn en figur med kreftene på syklisten, og vis at \(k \approx 0\text{,}53 \text{ kg/m}\).</div>
+                        <div class="subtask"><strong>b)</strong> Bruk blant annet \(L=kv^2\) for å beregne akselerasjonen til syklisten når farten er 6,0 m/s.</div>
+                        <div class="subtask"><strong>c)</strong> Bruk blant annet målingene ovenfor for å beregne akselerasjonen til syklisten når farten er 6,0 m/s.</div>
+                        <p>I et annet forsøk i den samme bakken lener syklisten seg framover. </p>
+                         <figure><img src="syklist2.png" alt="Illustrasjon til oppgaven" style="width: 24%;"></figure>
+                <div class="subtask"><strong>d)</strong> Skisser en graf som viser farten til syklisten som funksjon av tid.
+                <br>&emsp;  Forklar hvordan denne grafen avviker fra målingene gjort i det første forsøket.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong> \(\Sigma F = mg \sin 4^\circ - kv_{\text{maks}}^2 = 0 \; \Rightarrow \; k = \frac{mg \sin 4^\circ}{v_{\text{maks}}^2} = 0\text{,}53 \text{ kg/m}\) (med \(v_{\text{maks}} \approx 10\text{,}2 \text{ m/s} \))
+                            <br><strong>b) </strong> \( a = \frac{\Sigma F}{m} = \frac{mg \sin 4^\circ - kv^2}{m} = 0\text{,}45 \text{ m/s}^2\)
+                        <br><strong>c) </strong> \(a = \frac{\Delta v}{\Delta t} \approx \frac{7\text{,}75 - 4\text{,}25}{16\text{,}5- 8\text{,}5} = \frac{3\text{,}5}{8} = 0\text{,}44 \text{ m/s}^2 (stemmer ganske bra med svaret i oppgave b)\)
+                     <br><strong>d) </strong> samme startstigning fra ro, men deretter brattere, og flater ut mot en større terminalfart</p>
+                        </div>
+                    </details>
+                </article>
+             
+
+
+             <article class="exercise" id="oppgave-5.8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Johanna gjør et forsøk der hun måler hvor lang tid en fotball bruker på å rulle ned et skråplan. 
+Hun gjentar forsøket 5 ganger. Resultatet av målingene er vist i tabellen nedenfor.</p>
+                    <figure><img src="JohannaForsøk.png" alt="Illustrasjon til oppgaven" style="width: 77%;"></figure>
+    <p>Ballen starter fra ro. Lengden av skråplanet er 100 cm ± 2 cm. Gå ut ifra at ballen har konstant 
+akselerasjon nedover skråplanet.</p>
+   <div class="subtask"><strong>a)</strong> Bestem, med usikkerhet, hvor stor akselerasjon ballen har nedover skråplanet.</div>
+   <p>Johanna leser i en fysikkbok at en hul ball som har massen \(m\), og som ruller med farten \(v\), har 
+kinetisk energi lik
+\[ E_k = \frac{1}{2}mv^2 + \frac{1}{3}mv^2 , \text{ der det siste leddet kommer av rotasjonsenergi.} \]
+Helningsvinkelen til skråplanet er 21,0°. Se bort fra luftmotstand, usikkerhet i helningsvinkelen 
+og rullemotstand i oppgave b og oppgave c. 
+</p>
+   <div class="subtask"><strong>b)</strong>  Bestem den teoretiske akselerasjonen til ballen når vi tar hensyn til rotasjonsenergien.</div>
+   <div class="subtask"><strong>c)</strong>   Bestem den teoretiske akselerasjonen til ballen når vi ikke tar hensyn til
+rotasjonsenergien.</div>
+   <div class="subtask"><strong>d)</strong>  Sammenlign svarene i oppgave b og c med svaret i oppgave a.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+<p><strong>a)</strong>   \( s = \frac{1}{2}at^2 \;\; \Rightarrow \;\; a = \frac{2s}{t^2} = \frac{2 \cdot 1\text{,}0}{0\text{,}96^2} = 2\text{,}2 \text{ m/s}^2 \;\;,\;\; \Delta a = \frac{a_{\text{maks}} - a_{\text{min}}}{2} = 0\text{,}4 \text{ m/s}^2\)
+<br><strong>b)</strong> \( E_k = mgh \;\;\Rightarrow\;\; v = \sqrt{\frac{6gh}{5}} = 2\text{,}0539 \text{ m/s} \;\;\Rightarrow\;\; a = \frac{v^2}{2s} = \frac{2\text{,}0539^2}{2\cdot 1\text{,}0} = 2\text{,}1 \text{ m/s}^2 \)
+<br><strong>c)</strong> \( E_k = mgh \;\;\Rightarrow\;\; v = \sqrt{2gh} = 2\text{,}6516 \text{ m/s} \;\;\Rightarrow\;\; a = \frac{v^2}{2s} = \frac{2\text{,}6516^2}{2\cdot 1\text{,}0} = 3\text{,}5 \text{ m/s}^2 \)
+<br><strong>d)</strong> svaret i b), hvor vi tar hensyn til rotasjonsenergien, er innenfor verdien med usikkerhet i oppgave a)</p>
+                        </div>
+                    </details>
+                </article>
+
+                </section>
+        
+                
+
+
+
+            <section id="del-6">
+                <h2>Skrått kast</h2>
+
+                  <article class="exercise" id="oppgave-6.1ekstra">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                                        <figure><img src="elevkast.png" alt="Illustrasjon til oppgaven" style="width: 24%;"></figure>
+                    <p>En elev kaster en ball fra en høyde \(h\) over et horisontalt underlag. Startfarten i horisontal
+retning er 8,0 m/s, og startfarten i vertikal retning er 4,0 m/s oppover. Ballen lander
+etter 1,0 s. 
+Se bort fra luftmotstand.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem høyden \(h\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem lengden på kastet.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong> \(h_0 + 4\text{,}0 \cdot 1 - \frac{1}{2} \cdot 10 \cdot 1^2 = 0 \;\; \Rightarrow \) 1,0 m &emsp; <strong>b) </strong> \(x = 8\text{,}0 \cdot 1\text{,}0 = \) 8,0 m</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                               <article class="exercise" id="oppgave-6.1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <figure><img src="Kast.png" alt="Illustrasjon til oppgaven" style="width: 17%;"></figure>
+                    <p>Trond kaster en ball på skrått med startfart \(v_ 0= 5\text{,}0 \text{ m/s}\). Startfarten danner utgangsvinkelen
+\(\alpha = 30^{\circ}\) med horisontalen. Starthøyden \(h_0 = 1\text{,}50 \text{ m}\) over gulvet. Se bort fra luftmotstand.</p>
+                    <div class="subtask"><strong>a)</strong> Hvor høyt over gulvet kommer ballen?</div>
+                    <div class="subtask"><strong>b)</strong> Hvor langt har ballen bevegd seg horisontalt når den lander?</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong> Tid til toppen: \(v_y = 5\text{,}0 \sin 30^\circ - 9\text{,}81 \cdot t = 0 \; \; \Rightarrow \;\; t = \frac{5\text{,}0 \sin 30^\circ}{9\text{,}81} = 0\text{,}25 \text{ s}\) <br>
+                                &emsp; \(\Rightarrow \;\; y = 1\text{,}5 + 5\text{,}0 \sin 30^\circ \cdot 0\text{,}25 - \frac{1}{2}\cdot 9\text{,}81 \cdot 0\text{,}25^2 = 1\text{,}8 \text{ m} \) 
+                            <br><strong>b) </strong> Tid til landing: \(y = 1\text{,}5 + 5\text{,}0 \sin 30^\circ \cdot t - \frac{1}{2}\cdot 9\text{,}81 \cdot t^2 = 0 \)<br>
+                                &emsp; \(\Rightarrow \;\; t = \frac{-5\text{,}0 \sin 30^\circ - \sqrt{(5\text{,}0 \sin 30^\circ)^2 + 2 \cdot 9\text{,}81 \cdot 1\text{,}5}}{-9\text{,}81} = 0\text{,}8637 \text{ s} \) <br> 
+                            &emsp; \(\Rightarrow \;\; x = v_0 \cos 30^\circ \cdot t = 5\text{,}0 \cos 30^\circ \cdot 0\text{,}8637 = 3\text{,}7 \text{ m} \)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+
+               <article class="exercise" id="oppgave-6.2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure><img src="SkråttSpark30.png" alt="Illustrasjon til oppgaven" style="width: 33%;"></figure>
+                    <p>En ball sparkes med startfart 10 m/s opp fra et horisontalt underlag. 
+                        Startfarten danner en vinkel på 30° med horisontalen. Se bort fra luftmotstand.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem farten til ballen i det høyeste punktet i banen.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem den største høyden \(y\) ballen får.</div>
+                    <div class="subtask"><strong>c)</strong> Bestem hvor langt \(x\) ballen går i horisontal retning.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(5\sqrt{3}\) m/s &emsp; <strong>b)</strong> \(1\text{,}25\) m &emsp; <strong>c)</strong> \(5\sqrt{3}\) m</p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+                               <article class="exercise" id="oppgave-6.3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure><img src="SkråttSpark.png" alt="Illustrasjon til oppgaven" style="width: 33%;"></figure>
+                    <p>En ball sparkes med startfart \(v_0\) opp fra et horisontalt underlag, som vist i figuren. Se bort fra luftmotstand.</p>
+                    <div class="subtask"><strong>a)</strong> Vis at ballen bruker tiden \(t = \frac{\sqrt{2} \cdot v_0}{g}\) fra den sparkes til den treffer bakken.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem forholdet \(\frac{x}{y}\).</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(y = v_0 \sin 45^\circ \cdot t - \frac{1}{2} gt^2 = 0 \; \Rightarrow \; t = \frac{2v_0\sin 45^\circ}{g} = \frac{\sqrt{2} v_0}{g} \) <br>
+                                <strong>b)</strong> \(x = v_0 \cos 45^\circ \cdot t = \frac{v_0^2}{g}\)  og 
+                                 \(y = v_0 \sin 45^\circ \cdot \frac{t}{2} - \frac{1}{2} g\cdot \left( \frac{t}{2} \right)^2  = \frac{v_0^2}{2g} - \frac{v_0^2}{4g} = \frac{v_0^2}{4g} \; \)
+                               \( \Rightarrow \;\; \frac{x}{y} = 4\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-6.4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure><img src="SlippOgKast.png" alt="Illustrasjon til oppgaven" style="width: 35%;"></figure>
+                    <p>To like kuler A og B har samme høyde over et horisontalt underlag. 
+                        A kastes vertikalt rett nedover. B kastes på skrå nedover med startfarten \(v = 10 \text{ m/s}\) og danner vinkelen 30° med horisontalen. Begge kulene kastes samtidig. Se bort fra luftmotstand.</p>
+                    <div class="subtask">Hvor stor må startfarten til A være for at kulene skal lande samtidig?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>5,0 m/s</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-6.5oppvarming">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure><img src="lekebilBord.jpeg" alt="Illustrasjon til oppgaven" style="width: 37%;"></figure>
+                    <p>En lekebil med fart \(v\) triller først utfor enden av et bord og treffer gulvet 1,0 m fra bordet målt
+horisontalt. Lekebilen triller på nytt utfor enden av bordet, denne gangen med farten \(2v\).
+Se bort fra luftmotstand.</p>
+                    <div class="subtask">Hvor langt fra bordkanten lander nå bilen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>2,0 m</p>
+                        </div>
+                    </details>
+                </article>
+
+                                <article class="exercise" id="oppgave-6.5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure><img src="golf.png" alt="Illustrasjon til oppgaven" style="width: 52%;"></figure>
+                    <p>En golfball blir slått med horisontal startfart \(v_0\) mot hullet i en golfbane. Se figur. Se bort fra luftmotstand.</p>
+                    <div class="subtask">Bestem \(v_0\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>20 m/s</p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+                                                <article class="exercise" id="oppgave-6amerikanskFotball">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>I amerikansk fotball kan et lag få poeng ved at en spiller
+sparker ballen i mål, se figuren. Overliggeren er 3,1 meter over
+bakken. Ballen skal skytes over overliggeren og mellom de to
+vertikale stengene.</p>
+                    <figure><img src="soccer.png" alt="Illustrasjon til oppgaven" style="width: 52%;"></figure>
+                    <p>En spiller gir ballen en startfart på 23 m/s fra bakkenivå.
+Startfarten danner vinkelen 31º med horisontalen, og
+avstanden til målet er 40 m.</p>
+                    <div class="subtask"><strong>a) </strong> Vis at ballen bruker 2,0 s på å bevege seg 40 m i horisontal retning.</div>
+                   <div class="subtask"><strong>b) </strong> Hvor høyt over overliggeren er ballen når den passerer målet?</div>
+                   <div class="subtask"><strong>c) </strong> Hva er den største horisontale avstanden mellom målet og avsparket dersom ballen skal gå i
+mål? Både startfarten og vinkelen er de samme som før.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong> \(x = 23 \cdot \cos 31^\circ \cdot t = 40 \;\; \Rightarrow \;\; t = \frac{40}{23 \cdot \cos 31^\circ} = 2\text{,}03 \text{ s} \)
+                            <br><strong>b) </strong> \(y = 23 \cdot \sin 31^\circ \cdot 2\text{,}03 - \frac{1}{2}\cdot 9\text{,}81 \cdot 2\text{,}03^2 = 3\text{,}84 \text{ m} \), altså 74 cm over
+                        <br><strong>c) </strong> \(y = 23 \cdot \sin 31^\circ \cdot t - \frac{1}{2}\cdot 9\text{,}81 \cdot t^2 = 3\text{,}1 \) og \(abc\)-formelen gir \(t=2\text{,}12 \text{ s}\), <br>
+                        &emsp; som gir \(x = 23 \cdot \cos 31^\circ \cdot 2\text{,}12 = 42 \text{ m}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+  <article class="exercise" id="oppgave-6.6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Se bort fra luftmotstand i hele oppgaven.</p>
+                    <figure><img src="BryggeSpark.png" alt="Illustrasjon til oppgaven" style="width: 62%;"></figure>
+                    <p>En ball sparkes på skrå ut fra kanten av ei brygge. Brygga har en høyde \(h = 2\text{,}0 \text{ m}\) over vannflata.
+Startfarten til ballen er \(15 \text{ m/s}\) og utgangsvinkelen er 30\(^\circ\).</p>
+                    <div class="subtask"><strong>a) </strong> Vis at det tar 1,8 s fra ballen sparkes til den treffer vannet.</div>
+                    <div class="subtask"><strong>b) </strong> Bestem hvor langt ballen går i horisontal retning før den lander.</div>
+                    <p>Uti vannet ligger en flåte. Flåten har høyde 0,50 m over vannoverflata. Lengden av flåten er 3,0 m.
+Flåten ligger 20 m fra bryggekanten. Ballen sparkes på nytt med samme utgangsvinkel fra
+bryggekanten.</p>
+                    <figure><img src="BryggeSparkMedFlåte.png" alt="Illustrasjon til oppgaven" style="width: 67%;"></figure>
+                <div class="subtask"><strong>c) </strong> Bestem farten ballen må ha for å treffe midt på flåten.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(0=2+7\text{,}5t-5t^2\) gir \(t\approx1\text{,}73\,\mathrm{s}\) med \(g=10\,\mathrm{m/s^2}\) (ca. 1,8 s med \(g=9\text{,}81\,\mathrm{m/s^2}\)).</p>
+                            <p><strong>b)</strong> \(x=15\cos30^\circ\cdot t\approx23\,\mathrm{m}\).</p>
+                            <p><strong>c)</strong> Med \(x=21\text{,}5\,\mathrm{m}\) får vi \(0\text{,}50=2+x\tan30^\circ-gx^2/(2v_0^2\cos^230^\circ)\), som gir \(v_0\approx15\,\mathrm{m/s}\).</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                                                <article class="exercise" id="oppgave-6.5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>I et forsøk med skrått kast blir ei stålkule skutt ut fra røret på et kasteapparat.
+Kasteapparatet er stilt inn slik at kula får en startvinkel med horisontalen på \(45^\circ\).
+Fabrikanten av kasteapparatet oppgir at utgangsfarten fra munningen er 3,8 m/s.
+Munningen på røret og landingsstedet er plassert i samme høyde.</p>
+<p><strong>a) </strong> Beregn hvor kula lander, ut fra opplysningene over.</p>
+                    <figure><img src="kastoppbord2.png" alt="Illustrasjon til oppgaven" style="width: 42%;"></figure>
+                    <p>En lysport er plassert helt inntil munningen på kasteapparatet. Kastetiden \(t\) er tiden som
+registreres fra der kula passerer lysporten, til den treffer en trykkfølsom plate.
+Kastelengden \(d\) mellom lysporten og der kula treffer den trykkfølsomme plata, blir målt
+med linjal.</p>
+<p>I forsøket ble det gjort sju målinger, som ga følgende lengder:</p>
+<p>1,444 m &emsp; 1,408 m &emsp; 1,489 m &emsp; 1,432 m &emsp; 1,397 m &emsp; 1,407 m &emsp; 1,457 m &emsp; </p>
+<p><strong>b) </strong> Bestem \(d\) med usikkerhet.</p>
+<p>Kastetiden ble målt til \(0\text{,}545 \text{ s} \pm 0\text{,}003 \text{ s}\).</p>
+<p><strong>c) </strong> Vurder om det er riktig å se bort fra luftmotstand.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(d=v_0^2/g\approx1\text{,}44\,\mathrm{m}\) med \(g=10\,\mathrm{m/s^2}\).</p>
+                            <p><strong>b)</strong> Gjennomsnittet er \(1\text{,}4334\,\mathrm{m}\), og halve variasjonsbredden er \(0\text{,}046\,\mathrm{m}\). Altså \(d=(1\text{,}43\pm0\text{,}05)\,\mathrm{m}\).</p>
+                            <p><strong>c)</strong> Uten luftmotstand og med \(g=9\text{,}81\,\mathrm{m/s^2}\) er kastetiden 0,548 s og kastelengden 1,47 m. Begge er omtrent forenlige med målingene og usikkerhetene. Det er derfor rimelig å se bort fra luftmotstand.</p>
+                        </div>
+                    </details>
+                </article>
+
+
+ <article class="exercise" id="oppgave-6bakkekast">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+<p>Per står i bunnen av en bratt bakke og kaster en ball. Bakken danner 30 grader med
+horisontalplanet. Ballen forlater hånden 2,0 m over
+underlaget. Utgangsfarten til ballen er 20 m/s, og vinkelen med horisontalplanet er
+30 grader.</p>
+                    <figure>
+                        <img src="bakkeKast.jpeg" alt="Illustrasjon til oppgaveteksten." style="width: 52%;">
+                    </figure>
+                    <div class="subtask">Når lander ballen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Høyden til ballen er \(h = h_0 + v_0 \sin \alpha \cdot t - \frac{1}{2}gt^2\) og høyde til bakken er \(h = x \cdot \tan \alpha\).</p>
+                            <p>Strekningen er \(x = v_0 \cos \alpha \cdot t\), som gir  \(h = v_0 \sin \alpha \cdot t\).</p>
+                            <p>Når vi kombinerer likningene over får vi at ballen lander når
+                            \[  
+                            \begin{align}
+                            h_0 + v_0 \sin \alpha \cdot t - \frac{1}{2}gt^2 &=  v_0 \sin \alpha \cdot t \\
+                            t &= \sqrt{\frac{2h_0}{g}} = \sqrt{\frac{2\cdot 2\text{,}00}{9\text{,}81}} = 0\text{,}63855
+                            \end{align}
+                            \]
+                            </p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+                </section>
+        
+
+
+
+            <section id="del-7">
+                <h2>Mekanisk energi</h2>
+
+               <p>Bruk \(g \approx 10 \text{ m/s}^2\) i oppgaver hvor det står "Uten hjelpemidler".</p>
+                <article class="exercise" id="oppgave-7.1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="Fall.png" alt="Illustrasjon til oppgaveteksten." style="width: 52%;">
+                    </figure>
+                    <p>En person faller ned \(5\text{,}0\,\mathrm{m}\).</p>
+                    <div class="subtask"><strong>a)</strong> Bruk bevaring av mekanisk energi for å bestemme hvor stor fart personen får.</div>
+                    <div class="subtask"><strong>b)</strong> Bruk den tidløse bevegelseslikningen for å bestemme hvor stor fart personen får.</div>
+                    <div class="subtask"><strong>c)</strong> Bruk definisjonen av akselerasjon, \(a=\frac{\Delta v}{\Delta t}\), for å bestemme hvor lang tid det tar.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong>   \(10\,\mathrm{m/s}\)  &emsp;   <strong>b)</strong>   \(10\,\mathrm{m/s}\)&emsp;     <strong>c)</strong>   \(1\text{,}0\,\mathrm{s}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-7.2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure>
+                        <img src="ake.jpg" alt="Illustrasjon til oppgaveteksten." style="width: 33%;">
+                    </figure>
+                    <p>Tommy starter i ro, og aker ned en \(50\,\mathrm{m}\) lang bakke. Høydeforskjellen mellom toppen og bunnen av bakken er \(10\,\mathrm{m}\). Tommy og akebrettet har til sammen en masse \(60\,\mathrm{kg}\).</p>
+                    <div class="subtask"><strong>a)</strong> Hvor stor fart får Tommy hvis vi kan se bort fra friksjon og luftmotstand?</div>
+                    <div class="subtask"><strong>b)</strong> Hvor stor akselerasjon har Tommy hvis svaret i a) er riktig?</div>
+                    <p>I virkeligheten virker det både friksjon og luftmotstand på Tommy. Farten i bunnen av bakken blir derfor bare halvparten av farten du beregnet i a). </p>
+                    <div class="subtask"><strong>c)</strong> Hvor stort arbeid gjør friksjonen og luftmotstanden (til sammen) på Tommy og akebrettet?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong>   \(14\,\mathrm{m/s}\) &emsp;    <strong>b)</strong>   \(2\text{,}0\,\mathrm{m/s^2}\) &emsp;    <strong>c)</strong>   \(-4\text{,}4\,\mathrm{kJ}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-7.3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure>
+                        <img src="snøoppkast2.png" alt="Illustrasjon til oppgaveteksten." style="width: 30%;">
+                    </figure>
+                    <p>En snøball med masse \(2\text{,}0\,\mathrm{kg}\) kastes vertikalt opp i lufta med startfart \(10\,\mathrm{m/s}\), fra en høyde \(1\text{,}0\,\mathrm{m}\) over bakken. 
+                        Se bort fra luftmotstand i oppgave a) og b).</p>
+                    <div class="subtask"><strong>a)</strong> Bruk bevaring av mekanisk energi for å bestemme hvor høyt snøballen kommer.</div>
+                    <div class="subtask"><strong>b)</strong> Bruk bevaring av mekanisk energi for å bestemme hvor stor fart snøballen treffer bakken med.</div>
+                    <p>På grunn av luftmotstand treffer snøballen bakken med farten \(9\text{,}7\,\mathrm{m/s}\).</p>
+                    <div class="subtask"><strong>c)</strong> Hvor stort arbeid gjør luftmotstanden på snøballen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong>   \(6\text{,}1\,\mathrm{m}\)     &emsp;
+                                <strong>b)</strong>   \(11\,\mathrm{m/s}\) (\(10\text{,}9\,\mathrm{m/s}\))&emsp;     <strong>c)</strong>   \(-26\,\mathrm{J}\) </p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-7.4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure>
+                        <img src="astro2.png" alt="Illustrasjon til oppgaveteksten." style="width: 33%;">
+                    </figure>
+                    <p>En astronaut kaster en stein med masse \(2\text{,}0\,\mathrm{kg}\) vertikalt oppover på månen. Steinen har farten \(10\,\mathrm{m/s}\) og er \(1\text{,}0\,\mathrm{m}\) over overflaten når den forlater hånda til astronauten.</p>
+                    <p>Tyngdeakselerasjonen på månen er \(1\text{,}62\,\mathrm{m/s^2}\).</p>
+                    <div class="subtask"><strong>a)</strong> Bruk bevaring av mekanisk energi for å bestemme hvor høyt steinen kommer.</div>
+                    <div class="subtask"><strong>b)</strong> Bruk bevaring av mekanisk energi for å bestemme hvor stor fart steinen treffer bakken med.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong>   \(32\,\mathrm{m}\) (\(31\text{,}9\,\mathrm{m}\))   &emsp;  <strong>b)</strong>   \(10\,\mathrm{m/s}\) (\(10\text{,}2\,\mathrm{m/s}\))</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-7.5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure>
+                        <img src="klippe2.png" alt="Illustrasjon til oppgaveteksten." style="width: 52%;">
+                    </figure>
+                    <p>Ellen og Ivar hopper fra hver sin klippe og ned i vannet. Ellen hopper fra \(3\text{,}0\,\mathrm{m}\). Ivar hopper fra \(5\text{,}0\,\mathrm{m}\) og har tilnærmet ingen startfart.</p>
+                    <p>Bruk bevaring av mekanisk energi for å bestemme hvor stor startfart Ellen må ha hvis hun skal treffe vannet med like stor fart som Ivar treffer vannet med.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(6\text{,}3\,\mathrm{m/s}\) (\(23\,\mathrm{km/h}\))</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-7.6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure>
+                        <img src="SkråplanMek.png" alt="Illustrasjon til oppgaveteksten." style="width: 24%;">
+                    </figure>
+                    <p>En kasse med masse \(50\,\mathrm{kg}\) starter i ro, og glir ned et skråplan med lengde \(13\text{,}0\,\mathrm{m}\), høyde \(5\text{,}0\,\mathrm{m}\) og bredde \(12\text{,}0\,\mathrm{m}\). 
+                        Se bort fra friksjon og luftmotstand.</p>
+                    <div class="subtask"><strong>a)</strong> Bruk bevaring av mekanisk energi for å bestemme hvor stor fart kassa får.</div>
+                    <div class="subtask"><strong>b)</strong> Hvor stor er akselerasjonen nedover skråplanet?</div>
+                    <div class="subtask"><strong>c)</strong> Bestem hvor stor fart kassa får uten å bruke bevaring av mekanisk energi.</div>
+                    
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong>  \(9\text{,}9\,\mathrm{m/s}\) &emsp;<strong>b)</strong>  \(a = g \sin \alpha = g \cdot \frac{5}{13} = 3\text{,}8\,\mathrm{m/s^2}\) &emsp; 
+                                <strong>c)</strong> \(v^2 - v_0^2 = 2as\) gir \(9\text{,}9\,\mathrm{m/s}\)   
+                                 </p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-7.7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure>
+                        <img src="Maja.png" alt="Illustrasjon til oppgaveteksten." style="width: 69%;">
+                    </figure>
+                    <p>En skater beveger seg i en bane som vist ovenfor. Se bort fra friksjon og luftmotstand.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem farten i det nederste punktet i banen.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem farten på toppen av skråplanet.</div>
+                    <p>Etter skråplanet beveger skateren seg i en parabelbane og lander på bakken et stykke unna.</p>
+                    <div class="subtask"><strong>c)</strong> Hvor stor fart har hun like før hun lander?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong>   \(14\,\mathrm{m/s}\)   &emsp;  <strong>b)</strong>   \(11\,\mathrm{m/s}\) &emsp;   
+                                      \(c\))   \(14\,\mathrm{m/s}\) (samme som bunnen i oppgave a)</p>
+                        </div>
+                    </details>
+                </article>
+                </section>
+            
+
+
+
+
+
+            <section id="del-8">
+                <h2>Horisontal sirkelbevegelse</h2>
+
+                 <article class="exercise" id="oppgave-8.0">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En bil med masse 2000 kg kjører med konstant banefart 20 m/s gjennom en horisontal sving. 
+                        Svingen er en del av en sirkelbane med radius \(r\) = 100 m. Se bort fra luftmotstand.</p>
+                    <figure><img src="horSving.jpeg" alt="Illustrasjon til oppgaven" style="width: 52%;"></figure>
+                    <div class="subtask"><strong>a)</strong> Hvor stor er summen av kreftene som virker på bilen?</div>
+<div class="subtask"><strong>b)</strong> Hvor stort må friksjonstallet mellom dekkene og veien være for at bilen ikke glir?</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\Sigma F=mv^2/r=8000\,\mathrm{N}\), inn mot sentrum.</p>
+                            <p><strong>b)</strong> \(\mu\ge v^2/(rg)=0\text{,}408\), altså minst ca. 0,41.</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-8.4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure><img src="KuleBuss.png" alt="Illustrasjon til oppgaven" style="width: 60%;"></figure>
+                    <p>En buss kjører med konstant banefart \(v\) i en horisontal sirkelbane. Ei kule med masse \(m\)
+henger i ei snor som er festet i taket i bussen. Opphengingspunktet til snora har en horisontal
+avstand \(R\) til sentrum av sirkelbanen. Kula har en horisontal avstand \(r\) fra opphengingspunktet.</p>
+                    <div class="subtask">Bestem summen av kreftene som virker på kula.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\( \Sigma F = \frac{mv^2}{R+r}\)
+                            </p>
+                        </div>
+                    </details>
+                </article>
+
+                                                <article class="exercise" id="oppgave-8.plateboks">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure><img src="plateMedBoks.png" alt="Illustrasjon til oppgaven" style="width: 52%;"></figure>
+                    <p>Ei plate roterer i horisontalplanet med omløpstiden \(T\). På
+plata ligger en boks i en avstand \(r\) fra sentrum av plata.
+Friksjonstallet mellom plata og boksen er \(\mu\).</p>
+                    <div class="subtask">Bestem et uttrykk for den minste omløpstiden \(T\) plata kan ha uten at boksen glir av.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\( R = \mu N = \mu mg = \frac{mv^2}{r} = \frac{m4\pi^2 r}{T^2} \;\; \Rightarrow \;\; T = 2\pi \sqrt{\frac{r}{\mu g}}\)
+                            </p>
+                        </div>
+                    </details>
+                </article>
+
+                                <article class="exercise" id="oppgave-8.lekefly">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure><img src="Lekefly.png" alt="Illustrasjon til oppgaven" style="width: 37%;"></figure>
+                    <p>Et lekefly med masse 200 g henger i en 30 cm lang snor. 
+                        En propell på flyet får det til å kjøre i en horisontal sirkel, slik at vinkelen mellom snora og vertikalen er 27\(^\circ\).</p>
+                    <div class="subtask"><strong>a) </strong> Bestem snordraget.</div>
+                    <div class="subtask"><strong>b) </strong> Bestem banefarten og rundetiden.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\( S \cos 27^\circ = mg \; \Rightarrow \; S = \frac{mg}{\cos 27^\circ} = 2\text{,}2 \text{ N}\)
+                                <br><strong>b) </strong> \(\Sigma F = \frac{mv^2}{r} = S \sin 27^\circ \; \Rightarrow \; v = \sqrt{\frac{r \cdot S \sin 27^\circ}{m}} = 0\text{,}83 \text{ m/s} \; \Rightarrow \; T = \frac{2\pi r}{v} = 1\text{,}0 \text{ s}\)
+                            </p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+                 <article class="exercise" id="oppgave-8.5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <figure><img src="Kjeglependel.png" alt="Illustrasjon til oppgaven" style="width: 27%;"></figure>
+                    <p>En kjeglependel består av ei kule med masse \(m\) og ei snor med lengde \(L\). 
+                        Kula beveger seg med konstant banefart i en horisontal sirkel med radius \(r\) og rundetid \(T\). Se bort fra luftmotstand.</p>
+                    <div class="subtask"><strong>a) </strong> Tegn en figur som viser kreftene som virker på kula.</div>
+<div class="subtask"><strong>b) </strong> Vis at akselerasjonen til kula er \(a = g \tan \theta \).</div>
+<div class="subtask"><strong>c) </strong> Vis at akselerasjonen til kula også kan skrives som \(a = \frac{4\pi^2 L \sin \theta}{T^2}\).</div>
+<p>En gruppe elever skal bruke en kjeglependel til å bestemme tyngdeakselerasjonen \(g\).</p>
+<div class="subtask"><strong>d) </strong> Vis at \(g = \frac{4\pi^2 L \cos \theta}{T^2} \).</div>
+<p>Kula har masse \(m = 10\text{,}0 \text{ g}\), og snora har lengde \(L = 0\text{,}15 \text{ m}\). Elevene varierer farten på kula og gjør
+målinger med resultat som vist under.</p>
+<style>
+    table {
+        border-collapse: collapse;
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+    }
+
+    td {
+        border: 1px solid black;
+        padding: 2px 10px;
+        text-align: right;
+    }
+
+    td:first-child {
+        text-align: left;
+    }
+</style>
+
+<table>
+    <tr>
+        <td>\(\theta\) / grader</td>
+        <td>30</td>
+        <td>40</td>
+        <td>50</td>
+        <td>60</td>
+    </tr>
+    <tr>
+        <td><i>T</i> / s</td>
+        <td>0,72</td>
+        <td>0,68</td>
+        <td>0,63</td>
+        <td>0,56</td>
+    </tr>
+</table>
+<div class="subtask"><strong>e) </strong> Bruk målingene for å bestemme \(g\) med usikkerhet.</div>
+<p>Elevene øker farten helt til snordraget blir 3,0 N.</p>
+<div class="subtask"><strong>f) </strong> Bestem farten til kula. Bruk \(g=9\text{,}81 \text{ m/s}^2\).</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> Tyngden \(mg\) nedover og snordraget \(S\) langs snora mot opphenget.</p>
+                            <p><strong>b)</strong> \(S\cos\theta=mg\), \(S\sin\theta=ma\), dermed \(a=g\tan\theta\).</p>
+                            <p><strong>c)</strong> \(r=L\sin\theta\) og \(a=4\pi^2r/T^2=4\pi^2L\sin\theta/T^2\).</p>
+                            <p><strong>d)</strong> Ved å kombinere b) og c) får vi \(g=4\pi^2L\cos\theta/T^2\).</p>
+                            <p><strong>e)</strong> Målingene gir omtrent 9,89, 9,81, 9,59 og 9,44 m/s². Gjennomsnitt og halv variasjonsbredde gir \(g=(9\text{,}7\pm0\text{,}2)\,\mathrm{m/s^2}\).</p>
+                            <p><strong>f)</strong> \(\cos\theta=mg/S\), \(r=L\sin\theta\) og \(v=\sqrt{rS\sin\theta/m}\approx6\text{,}7\,\mathrm{m/s}\).</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-8.6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure><img src="kulesnurr2.png" alt="Illustrasjon til oppgaven" style="width: 30%;"></figure>
+                    <p>Ei kule med masse \(m\) går med konstant banefart i en
+horisontal sirkelbane. Kula er festet til to like lange snorer. Snorene er festet i et
+tak og et gulv, og festepunktene er loddrett ovenfor
+hverandre. Snorene danner like store vinkler \(\alpha\) med
+vertikalen. Begge snorene er stramme.</p>
+                    <div class="subtask">Argumenter for om snorkreftene er like store, eller om en av snorkreftene er større enn den andre.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Siden kula ikke beveger seg i vertikal retning, må vi ha 
+                                \[  S_1 \cos \alpha = S_2 \cos \alpha + mg \]
+                                som gir at \(S_1 > S_2\).
+                            </p>
+                        </div>
+                    </details>
+                </article>
+                </section>
+
+
+
+
+            
+             <section id="del-9">
+                <h2>Dosserte svinger</h2>
+
+                  <article class="exercise" id="oppgave-9.0">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En bil med masse 2000 kg kjører med konstant banefart 20 m/s gjennom en dossert sving. Svingen er en del av en horisontal sirkelbane med radius \(r\) = 100 m. 
+                        Dosseringsvinkelen \(\alpha = 15^{\circ}\).</p>
+                    <figure><img src="dosSving.jpeg" alt="Illustrasjon til oppgaven" style="width: 52%;"></figure>
+                      <div class="subtask"><strong>a)</strong> Hvor stor er farten til bilen hvis ikke det virker sideveis friksjon mellom bilen og underlaget?</div>
+                      <div class="subtask"><strong>b)</strong> Bestem normalkraften som virker på bilen med farten i a).</div>
+                      <p>Vi tenker oss nå at bilen kjører gjennom svingen med større fart enn farten du fant i oppgave a).</p>
+                        <div class="subtask"><strong>c)</strong> Hvilken vei virker friksjonskraften mellom dekkene og underlaget?</div>
+                        <div class="subtask"><strong>d)</strong> Er normalkraften nå større, like stor eller mindre enn normalkraften du fant i oppgave b)?</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong> \(\tan \alpha = \frac{\Sigma F}{mg} = \frac{mv^2}{mgr} \; \Rightarrow \; v = \sqrt{gr \tan \alpha} = 16 \text{ m/s} = 58 \text{ km/h}\)
+                            <br><strong>b) </strong> \(N = \frac{mg}{\cos 15^\circ} = 20 \text{ kN}\) &emsp; <strong>c) </strong> nedover, langs skråplanet &emsp; <strong>d) </strong> større </p>
+                        </div>
+                    </details>
+                </article>
+
+
+               <article class="exercise" id="oppgave-9.1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure><img src="dosVSskrå.png" alt="Illustrasjon til oppgaven" style="width: 67%;"></figure>
+                    <p>En bil med masse 2000 kg kjører gjennom en dossert sving med helningsvinkel 30\(^\circ\) og radius 10 m.
+                        Farten er så stor at ikke det virker sideveis friksjon. 
+                    En identisk bil glir ned en bakke med helningsvinkel 30\(^\circ\).</p>
+                    <p>Se bort fra friksjon og luftmotstand.</p>
+                    <div class="subtask">Tegn og beregn kreftene som virker på bilene.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>på begge: \(G = mg = 2000 \cdot 10 = 20 \text{ kN}\)
+                                <br>på bilen i dossert sving: \(  N = \frac{mg}{\cos 30^\circ} = \frac{40}{\sqrt{3}} \text{ kN} \)
+                                <br>på bilen på skråplan: \(  N = mg \cos 30^\circ = 10\sqrt{3} \text{ kN} \)
+                    <figure><img src="skråVSdossertLF.png" alt="Illustrasjon til oppgaven" style="width: 67%;"></figure>
+                    MERK: Det viktigste med denne oppgaven er å skjønne tegningen (bokstavelig talt).
+                            </p>
+                        </div>
+                    </details>
+                </article>
+                </section>
+
+
+                               <article class="exercise" id="oppgave-9.2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <figure><img src="PendelVindu.png" alt="Illustrasjon til oppgaven" style="width: 52%;"></figure>
+                    <p>En bil kjører gjennom en udossert sving med radius 10 m. 
+                        Det henger en kule med masse 200 g i speilet i bilen. Kula henger i ro slik at snora danner en vinkel 30\(^\circ\) med vertikalen.</p>
+                    <div class="subtask"><strong>a) </strong> Tegn og beregn kreftene som virker på kula.</div>
+                    <div class="subtask"><strong>b) </strong> Bestem farten til bilen.</div>
+                    <div class="subtask"><strong>c) </strong> Hvor stor måtte dosseringsvinkelen vært i svingen hvis ikke det skulle virket sideveis friksjon mellom dekkene på bilen og veien?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> Tyngden \(G=1\text{,}96\,\mathrm{N}\) nedover og snordraget \(S=G/\cos30^\circ=2\text{,}27\,\mathrm{N}\) langs snora mot opphenget.</p>
+                            <p><strong>b)</strong> \(v=\sqrt{rg\tan30^\circ}=7\text{,}5\,\mathrm{m/s}\).</p>
+                            <p><strong>c)</strong> \(30^\circ\).</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                                               <article class="exercise" id="oppgave-9.3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <figure><img src="Sykkel.png" alt="Illustrasjon til oppgaven" style="width: 45%;"></figure>
+                    <p>En syklist sykler gjennom en sving med radius 75 meter. Syklisten svinger ikke med styret, men lener seg til siden slik at hun følger svingen. 
+                        Vinkelen mellom horisontalen og syklisten er 70°. Den samlede massen til syklisten og sykkelen er 68 kg.</p>
+                    <div class="subtask"><strong>a) </strong> Bestem farten hennes.</div>
+                    <div class="subtask"><strong>b) </strong> Bestem friksjonskraften mellom dekkene og veien.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 16 m/s &emsp; <strong>b)</strong> 0,24 kN</p>
+                        </div>
+                    </details>
+                </article>
+
+                                                               <article class="exercise" id="oppgave-9.4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <figure><img src="Skøyte.png" alt="Illustrasjon til oppgaven" style="width: 50%;"></figure>
+                    <p>En skøyteløper går gjennom en sving med radius 50 meter. Han lener seg til siden for å følge svingen. 
+                        Vinkelen mellom horisontalen og skøyteløperen er 60°. Massen til skøyteløperen er 80 kg.</p>
+                    <div class="subtask"><strong>a) </strong> Bestem banefarten til skøyteløperen.</div>
+                    <div class="subtask"><strong>b) </strong> Bestem normalkraften som virker på ham.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 17 m/s (61 km/h) &emsp; <strong>b)</strong> \(N = mg = 0\text{,}78 \text{ kN}\)</p>
+                        </div>
+                    </details>
+                </article>
+                </section>
+
+
+
+
+            <section id="del-10">
+                <h2>Vertikal sirkelbevegelse</h2>
+
+                 <article class="exercise" id="oppgave-10.0">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En motorsyklist kjører med konstant banefart inni en vertikal loop. Figuren viser motorsykkelen i fire ulike posisjoner.
+                    </p>
+                    <figure><img src="ssirkel.jpeg" alt="Illustrasjon til oppgaven" style="width: 20%;"></figure>
+                    <p>Ranger størrelsen på normalkraften fra underlaget på motorsykkelen i de fire ulike posisjonene
+fra minst til størst. Husk begrunnelse.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Siden farten er konstant, må summen av kreftene inn mot sentrum \(F=\frac{mv^2}{r}\) være konstant.</p>
+                            <p>Dermed er normalkraften mindre jo mer tyngdekraften trekker motorsykkelen mot sentrum.</p>
+                            <p>Dette gir: Posisjon 1 (minst), posisjon 2 (nest minst), posisjon 4 (nest størst) og posisjon 3 (størst)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                   <article class="exercise" id="oppgave-10.2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure><img src="klossHalvsirkel.png" alt="Illustrasjon til oppgaven" style="width: 17%;"></figure>
+                    <p>En kloss med masse \(m\) slippes fra ro fra kanten av en vertikal halvsirkel med radius \(r\). Se bort fra friksjon og luftmotstand.</p>
+                    <div class="subtask">Bestem et uttrykk for normalkraften på klossen i det laveste punktet i banen.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(3mg\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                                               <article class="exercise" id="oppgave-10.5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En kloss med masse \(m\) glir i en vertikal halvsirkel med radius \(R\). 
+                        Når klossen er i posisjonen vist i figuren, er farten til klossen \(v\), og vinkelen mellom horisontalen og linjestykket fra sentrum av halvsirkelen til klossen sin posisjon er 30°. 
+                        Se bort fra all friksjon og luftmotstand.</p>
+                    <figure><img src="VertikalHalvsirkel.png" alt="Illustrasjon til oppgaven" style="width: 20%;"></figure>
+                    <p>Bestem et uttrykk for normalkraften på klossen.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\frac{mv^2}{R} + \frac{mg}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                                 <article class="exercise" id="oppgave-10.sykkelloop">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En syklist kjører med en konstant fart gjennom en vertikal sirkel med radius 5,0 m. 
+                        Farten er så stor at hun såvidt ikke mister kontakten med underlaget i det øvertste punktet.
+                        Den samlede massen til personen og sykkelen er 100 kg.
+                    </p>
+                    <figure><img src="SykkelLoop2.png" alt="Illustrasjon til oppgaven" style="width: 55%;"></figure>
+                     <div class="subtask"><strong>a)</strong> Bestem farten.</div>
+                     <div class="subtask"><strong>b)</strong> Tegn og beregn kreftene nederst, i starten av loopen.</div>
+                     <div class="subtask"><strong>c)</strong> Tegn og beregn kreftene 2,0 m opp i loopen.</div>
+                     <div class="subtask"><strong>d)</strong> Tegn og beregn kreftene 8,0 m opp i loopen.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong> I toppen: \(\Sigma F = \frac{mv^2}{r} = mg \; \Rightarrow \; v = \sqrt{gr}= \sqrt{9\text{,}81 \cdot 5} = 7\text{,}0 \text{ m/s}\)<br>
+                            <strong>b) </strong> \(G = mg = 0\text{,}98 \text{ kN} \;\;,\;\; N = \frac{mv^2}{r} + mg = 2\text{,}0 \text{ kN}\)<br>
+                        <strong>c) </strong> \(G = mg = 0\text{,}98 \text{ kN} \;\;,\;\; N = \frac{mv^2}{r} + mg \cdot \frac{3}{5} = 1\text{,}6 \text{ kN}\)<br>
+                        <strong>d) </strong> \(G = mg = 0\text{,}98 \text{ kN} \;\;,\;\; N = \frac{mv^2}{r} - mg \cdot \frac{3}{5} = 0\text{,}39 \text{ kN}\)</p>
+                        <figure><img src="sykkelLoopLøsning.png" alt="Illustrasjon til oppgaven" style="width: 52%;"></figure>
+                        </div>
+                    </details>
+                </article>
+
+
+                           <article class="exercise" id="oppgave-10.lekebilloop">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En lekebil med masse 50 g slippes fra en høyde 125 cm over det laveste punktet i en bane.
+                        Banen har en vertikal loop med radius 50 cm.
+                    </p>
+                    <figure><img src="lekebilLoop.png" alt="Illustrasjon til oppgaven" style="width: 52%;"></figure>
+                    <p>Se bort fra friksjon og luftmotstand.</p>
+                     <div class="subtask"><strong>a)</strong> Bestem farten i bunnen av loopen.</div>
+                     <div class="subtask"><strong>b)</strong> Tegn og beregn kreftene på bilen i bunnen av loopen.</div>
+                      <div class="subtask"><strong>c)</strong> Tegn og beregn kreftene på bilen halvveis opp i loopen.</div>
+                     <div class="subtask"><strong>d)</strong> Finn ut om bilen mister kontakt med underlaget i loopen.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(\frac{1}{2}mv^2 = mgh \;\Rightarrow \; v = \sqrt{2gh} = 5\text{,}0 \text{ m/s}\) 
+                                &emsp; <strong>b) </strong> \(G = mg =0\text{,}49 \text{ N}\;,\;N=\frac{mv^2}{r}+mg=2\text{,}9 \text{ N}\)<br>
+                                <strong>c) </strong> \(G = mg =0\text{,}49 \text{ N}\;,\;N=\frac{mv^2}{r}=2\text{,}5 \text{ N}\)<br>
+                                <strong>d) </strong> \(N=\frac{mv^2}{r}-mg=\frac{m\cdot 2gh}{r}-mg
+                                =\frac{0\text{,}050 \cdot 2\cdot 9\text{,}81 \cdot 0\text{,}25}{0\text{,}50} - 0\text{,}05\cdot 9\text{,}81 = 0\); mister (såvidt) ikke kontakt</p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+               <article class="exercise" id="oppgave-10.1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En bil med masse 2000 kg kjører med konstant banefart 20 m/s over en bakke. 
+                        Den øverste delen av bakken er en del av en vertikal sirkelbane med radius \(R = 150 \text{ m}\).
+                    </p>
+                    <figure><img src="overBakke.jpeg" alt="Illustrasjon til oppgaven" style="width: 60%;"></figure>
+                    <div class="subtask"><strong>a)</strong> Bestem normalkraften som virker fra underlaget på bilen når bilen er på bakketoppen.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem normalkraften som virker fra underlaget på bilen når bilen er \(h = 10 \text{ m}\) underbakketoppen.</div>
+
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\Sigma F = \frac{mv^2}{r} = mg - N \; \Rightarrow \; N = mg - \frac{mv^2}{r} = 2000 \cdot 9\text{,}81 - \frac{2000 \cdot 20^2}{150} = 14 \text{ kN}\)
+                                <br><strong>b)</strong> \(N = mg - \frac{mv^2}{r}\cdot \frac{140}{150} = 2000 \cdot 9\text{,}81 - \frac{2000 \cdot 20^2}{150}\cdot \frac{140}{150} = 13 \text{ kN}\) </p>
+                        </div>
+                    </details>
+                </article>
+
+                                                
+
+                 <article class="exercise" id="oppgave-10.2forsøk">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Ei kule med masse \(m = 1\text{,}00 \text{ kg}\) er festet i ei snor med lengde \(L = 2\text{,}00 \text{ m}\). Snora er festet i en 
+kraftmåler som igjen er festet i et stativ. Kula trekkes ut til siden og slippes. Kraftmåleren måler 
+snordraget når kula er på det laveste punktet. Dette gjentas for flere ulike høyder \(h\) over det laveste
+punktet i pendelbevegelsen.</p>
+                    <figure><img src="pendelforsøk.png" alt="Illustrasjon til oppgaven" style="width: 75%;"></figure>
+                    <p>Se bort fra luftmotstand i oppgave a).</p>
+                    <div class="subtask"><strong>a) </strong> Vis at snordraget i det laveste punktet er \(S = mg\left( 1 + \frac{2h}{L} \right)\).</div>
+<p>Nedenfor ser du resultatet av forsøket.</p>
+<style>
+    table {
+        border-collapse: collapse;
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+    }
+
+    td {
+        border: 1px solid black;
+        padding: 2px 10px;
+        text-align: right;
+    }
+
+    td:first-child {
+        text-align: left;
+    }
+</style>
+
+<table>
+    <tr>
+        <td><i>h</i> / m</td>
+        <td>0,10</td>
+        <td>0,30</td>
+        <td>0,50</td>
+        <td>0,70</td>
+        <td>0,90</td>
+        <td>1,00</td>
+    </tr>
+    <tr>
+        <td><i>S</i> / N</td>
+        <td>10,8</td>
+        <td>12,8</td>
+        <td>14,6</td>
+        <td>16,2</td>
+        <td>18,0</td>
+        <td>18,7</td>
+    </tr>
+</table>
+<div class="subtask"><strong>b) </strong> Utforsk og vurder om formelen i a gjelder for alle verdier av \(h\) i tabellen.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong> \(\Sigma F = \frac{mv^2}{r} = S - mg \;\Rightarrow \; S = mg + \frac{mv^2}{r} = mg + \frac{m \cdot 2gh}{L} = mg\left( 1 + \frac{2h}{L}\right)\) <br>
+                            <strong>b) </strong> Forslag til løsning; Regn ut \(S\) for \(h\)-verdiene og sammenlign med målingene.</p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+                               <article class="exercise" id="oppgave-10.3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En halvsirkelformet bane med radius \(R\) står på et gulv. En kloss sendes oppover banen med
+startfarten \(v_0\), slik at den akkurat mister kontakt med underlaget på toppen av banen.</p>
+<p>Startposisjonen til klossen har en høyde \(\frac{3R}{4}\) over gulvet. 
+<p>Se bort fra friksjon og luftmotstand i hele oppgaven.</p>
+                    <figure><img src="OverTopp1.jpeg" alt="Illustrasjon til oppgaven" style="width: 42%;"></figure>
+                    <div class="subtask"><strong>a)</strong> Bestem et uttrykk for startfarten \(v_0\).</div>
+<p>En annen kloss mister kontakt med underlaget når den er en høyde  \(\frac{3R}{4}\) over gulvet.</p>
+                    <figure><img src="OverTopp2.jpeg" alt="Illustrasjon til oppgaven" style="width: 42%;"></figure>
+                    <div class="subtask"><strong>b)</strong> Hvor stor er farten \(v\) der den mister kontakt med banen?</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong> \(\Sigma F = \frac{mv_{\text{topp}^2}}{R} = mg \; \Rightarrow \; v_{\text{topp}} = \sqrt{gR} \;\Rightarrow 
+                                \; \frac{1}{2}mv_0^2 = \frac{1}{2}mv_{\text{topp}}^2 + mg\cdot \frac{R}{4} \)<br> 
+                            &emsp; \(\; \; \Rightarrow \; v_0 = \sqrt{gR + \frac{gR}{2}} = \sqrt{\frac{3gR}{2}} \) <br> 
+                        <strong>b) </strong> \(\Sigma F_{\text{sentrum}} = \frac{mv^2}{R} = mg \cdot \frac{3}{4} \; \Rightarrow \; v = \sqrt{\frac{3gR}{4}} \)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+                               <article class="exercise" id="oppgave-10.4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <figure><img src="vertikalSnurr.png" alt="Illustrasjon til oppgaven" style="width: 24%;"></figure>
+                    <p>En pendel består av ei kule med masse 2,0 kg festet til ei snor. Kula beveger seg i en 
+vertikal sirkelbane. Lengden på snora er 1,0 m. Når kula er i toppen av 
+banen, har den en fart \(v_1\) som er slik at snordraget er like stort som 
+tyngdekraften til kula. Når snora er horisontal er farten \(v_2\).</p>
+<p>Se bort fra luftmotstand. </p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(v_1\).</div>
+                     <div class="subtask"><strong>b)</strong> Bestem \(v_2\).</div>
+                        <div class="subtask"><strong>c)</strong> Bestem snordraget når snora er horisontal.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(2mg=mv_1^2/r\), så \(v_1=\sqrt{2gr}=4\text{,}4\,\mathrm{m/s}\).</p>
+                            <p><strong>b)</strong> Energibevaring gir \(v_2=\sqrt{v_1^2+2gr}=6\text{,}3\,\mathrm{m/s}\).</p>
+                            <p><strong>c)</strong> \(S=mv_2^2/r=4mg =78 \text{ N}\).</p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+
+                                               <article class="exercise" id="oppgave-10.5loopkast">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Ei kule beveger seg på innsiden av en bane. Øverste del av banen er en del av en vertikalsirkel med radius \(r\). 
+                        Normalkraften fra banen på kula er akkurat null idet kula forlater banen i øverste punkt. Da er farten horisontal. Høyden fra øverste punkt i banen og ned til et horisontalt underlag er lik \(r\).</p>
+                    <figure><img src="sirkelKast.png" alt="Illustrasjon til oppgaven" style="width: 33%;"></figure>
+                    <p>Finn en formel for den horisontale lengden \(L\) på kastet uttrykt ved \(r\).</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(L = v \cdot t = \sqrt{gr} \cdot \sqrt{2r/g} = \sqrt{2}r\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-10.Maja">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En skater med masse 60 kg ruller i en bane som vist nedenfor. 
+                        Hun har en fart 10 m/s over det høyeste punktet i banen, som er en del av en vertikal sirkel med radius 5,0 m.
+                        Det laveste punktet er 5,0 m lavere, og er også en del av en vertikal sirkel. Etter bunnen ruller hun opp et skråplan med helningsvinkel 30\(^\circ\).
+                        Toppen av skråplanet er 4,0 m over bunnen av banen. 
+                    </p>
+                    <figure><img src="Maja.png" alt="Illustrasjon til oppgaven" style="width: 67%;"></figure>
+                    <p>Se bort fra friksjon og luftmotstand i hele oppgaven.</p>
+                    <div class="subtask"><strong>a) </strong> Vis at hun har farten 14 m/s i bunnen av banen, og 11 m/s på toppen av skråplanet.</div>
+                    <div class="subtask"><strong>b)</strong> Tegn og beregn kreftene som virker på henne i det laveste punktet.</div>
+                    <div class="subtask"><strong>c)</strong> Tegn og beregn kreftene som virker på henne på skråplanet.</div>
+<p>Etter skråplanet går hun over i en skrå-kast-bevegelse. Underlaget etter skråplanet er horisontalt, og 4,0 m lavere enn toppen av skråplanet.</p>
+<div class="subtask"><strong>d)</strong> Hvor langt beveger hun seg i horisontal retning før hun lander?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(v_{\text{bunn}}=\sqrt{10^2+2g\cdot5}=14\,\mathrm{m/s}\), \(v_{\text{skråplan}}=\sqrt{10^2+2g\cdot1}=11\,\mathrm{m/s}\).</p>
+                            <p><strong>b)</strong> \(N=mg+mv_{\text{bunn}}^2/r_{\text{bunn}} = 2\text{,}9 \text{ kN}\). </p>
+                            <p><strong>c)</strong> \(G=589\,\mathrm{N}\), \(N=mg\cos30^\circ=510\,\mathrm{N}\).</p>
+                            <p><strong>d)</strong> \(0=4+v\sin30^\circ  \cdot t-gt^2/2\) og \(x=v\cos30^\circ \cdot t\) gir omtrent 15 m.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-10.julius">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En ape med masse 42 kg slenger seg i en liane med lengde 5,0 m. 
+                        Han starter i ro 6,0 m over bakken, når lianen danner en vinkel 60\(^\circ\) med vertikalen.
+                        Etter det laveste punktet, når vinkelen mellom lianen og vertikalen er 30\(^\circ\), ryker lianen.
+                    </p>
+                    <figure><img src="julius.png" alt="Illustrasjon til oppgaven" style="width: 55%;"></figure>
+                    <p>Se bort fra luftmotstand i hele oppgaven.</p>
+                    <div class="subtask"><strong>a) </strong> Tegn og beregn kreftene som virker på apen i det laveste punktet i banen.</div>
+                     <div class="subtask"><strong>b) </strong> Tegn og beregn kreftene som virker på apen like før lianen ryker.</div>
+                      <div class="subtask"><strong>c) </strong> Bestem hvor høyt \(h\) apen kommer over bakken etter at lianen ryker.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(G=mg=412\,\mathrm{N}\) nedover. \(v^2=2gL(1-\cos60^\circ)\), slik at \(S=mg+mv^2/L=824\,\mathrm{N}\) oppover.</p>
+                            <p><strong>b)</strong> Tyngden er uendret. \(v^2=2gL(\cos30^\circ-\cos60^\circ)\), og \(S=mg\cos30^\circ+mv^2/L\approx659\,\mathrm{N}\) langs lianen.</p>
+                            <p><strong>c)</strong> Høyden ved bruddet er \(6-L(\cos30^\circ-\cos60^\circ)\). Deretter stiger apen ytterligere \((v\sin30^\circ)^2/(2g)\). Maksimal høyde er ca. 4,6 m.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-10.sirkus">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Sirkusartisten Mia svinger i en trapes (huske).
+                    </p>
+                    <p>Vi lager en forenklet modell av situasjonen der vi tenker oss at Mia er
+punktformet og har masse 60 kg.</p>
+<p>Trapesen er 9,0 m lang, og er festet
+10 m over gulvet. Regn trapesen som masseløs. Mia starter
+bevegelsen på et punkt som ligger 8,0 m over gulvet.</p>
+                    <figure><img src="MiaSirkus.png" alt="Illustrasjon til oppgaven" style="width: 52%;"></figure>
+                    <p>Se bort fra luftmotstand i hele oppgaven.</p>
+                    <div class="subtask"><strong>a) </strong> Vis at farten i bunnpunktet er 12 m/s.</div>
+                    <div class="subtask"><strong>b) </strong> Tegn kreftene som virker på Mia i bunnen, og regn ut hvor store de er.</div>        
+<p>Noe går galt, og Mia mister taket i stanga idet hun har kommet 1,0 m høyere enn bunnpunktet.        </p>
+                    <div class="subtask"><strong>c) </strong> Hvor lander hun?</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> Bunnpunktet er 1 m over gulvet. \(v=\sqrt{2g(8-1)}=11\text{,}7\,\mathrm{m/s}\).</p>
+                            <p><strong>b)</strong> Tyngden er 589 N nedover, og kraften fra trapesen er \(mg+mv^2/9\approx1\text{,}50\,\mathrm{kN}\) oppover.</p>
+                            <p><strong>c)</strong> Ved slippet er høyden 2 m, \(v=\sqrt{2g(8-2)}\), og \(\cos\theta=8/9\). Med bevegelse oppover får vi \(v_x=v\cos\theta\), \(v_y=v\sin\theta\). Kastetiden er ca. 1,33 s, og hun lander ca. 12,8 m horisontalt fra slippunktet (ca. 16,9 m fra loddlinja gjennom opphenget).</p>
+                        </div>
+                    </details>
+                </article>
+        
+                     <article class="exercise" id="oppgave-10.slyng">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Slynge har vært brukt som våpen siden
+steinalderen. Bildet viser en romersk soldat som
+bruker ei slynge. Denne slynga består av to snorer
+som er festet til ei lomme. I lomma legges en stein med masse 110 g.
+Slynga roteres i en vertikal sirkel. Så er det om å
+gjøre å slippe den ene snora i riktig øyeblikk, slik at
+steinen treffer målet.</p>
+                    <figure><img src="slynge.jpeg" alt="Illustrasjon til oppgaven" style="width: 33%;"></figure>
+                    <p>Før snora slippes, følger steinen en sirkelbane med radius 80 cm. Slynga roterer tre
+runder per sekund. Vi regner med at banefarten er konstant.</p>
+                    <p>Se bort fra luftmotstand i hele oppgaven.</p>
+                    <div class="subtask"><strong>a) </strong> Vis at banefarten er 15 m/s.</div>
+<div class="subtask"><strong>b) </strong> Bestem det største og minste snordraget i løpet av en runde.</div>
+<div class="subtask"><strong>c) </strong> Hvor er steinen når snordraget er midt mellom svarene i b)?</div>
+                    <p>Vi antar at underlaget er horisontalt. I det laveste
+punktet av banen er steinen 30 cm over underlaget.</p>
+                    <figure><img src="slyngekast.jpeg" alt="Illustrasjon til oppgaven" style="width: 24%;"></figure>
+<div class="subtask"><strong>d) </strong> Hvor lander steinen dersom den slippes når den
+er 50 cm over underlaget?</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(v=2\pi rf=15\text{,}1\,\mathrm{m/s}\).</p>
+                            <p><strong>b)</strong> Samlet radialt snordrag: størst i bunnen, \(mv^2/r+mg\approx32\,\mathrm{N}\), og minst i toppen, \(mv^2/r-mg\approx30\,\mathrm{N}\).</p>
+                            <p><strong>c)</strong> Når steinen er i samme høyde som sirkelens sentrum.</p>
+                            <p><strong>d)</strong> Avhenger av rotasjonsretningen og hvilken side av banen steinen slippes fra; figuren må kontrolleres.</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                                               <article class="exercise" id="oppgave-10.pinneslyng">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En planpendel består av en stålkule med masse 200 g og en pendelsnor med
+lengde 80 cm.</p>
+<p>Stålkula holdes i ro med stram snor og slippes. Vinkelen mellom pendelsnora og
+loddlinja i slippøyeblikket er 60° .</p>
+                    <div class="subtask"><strong>a)</strong> Hvor stort er snordraget på pendelkula i bunnen av banen?</div>
+                    <p>På loddlinja, 18 cm over det laveste punktet, settes det inn en pinne. Når pendelsnora
+treffer denne pinnen, vil pendelkula begynne å snurre rundt pinnen.</p>
+                    <figure><img src="slyngepinne.png" alt="Illustrasjon til oppgaven" style="width: 52%;"></figure>
+                    <div class="subtask"><strong>b)</strong> Vil pendelkula fullføre den vertikale sirkelen rundt pinnen? Hvor høyt kommer den evt. hvis ikke den klarer å fullføre en runde?</div>
+                    <p>Pinnen kan plasseres hvor som helst på loddlinja. Avstanden fra det laveste punktet i
+banen til pinnen er \(r\).</p>
+<div class="subtask"><strong>c)</strong> Vis at snordraget på pendelkula i det øverste punktet i sirkelbanen rundt pinnen
+kan uttrykkes
+\[ S = mg\left( \frac{2h}{r}- 5\right)\]
+der \(h\) er høyden pendelkula ble sluppet fra i forhold til det laveste punktet i banen.</div>
+<div class="subtask"><strong>d)</strong> Hvor må pinnen plasseres dersom kula akkurat skal fullføre den vertikale sirkelen
+med stram snor?</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(h=0\text{,}40\,\mathrm{m}\), \(v^2=2gh\), og \(S=mg+mv^2/L=3\text{,}92\,\mathrm{N}\).</p>
+                            <p><strong>b)</strong> Nei. Kravet er \(h\ge 5r/2=0\text{,}45\,\mathrm{m}\). Snora blir slakk ved høyden \(y=(2h+r)/3\approx0\text{,}327\,\mathrm{m}\). Kula fortsetter i et skrått kast og når ca. 0,35 m over bunnpunktet.</p>
+                            <p><strong>c)</strong> Energibevaring gir \(v^2=2g(h-2r)\). I toppen er \(S+mg=mv^2/r\), som gir det oppgitte uttrykket.</p>
+                            <p><strong>d)</strong> Sett \(S=0\): \(r=2h/5=0\text{,}16\,\mathrm{m}\) over bunnpunktet.</p>
+                        </div>
+                    </details>
+                </article>
+
+                               <article class="exercise" id="oppgave-10.6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En bane består av et skråplan som går over i en loop. Skråplanvinkelen er 28° og radien til loopen er 9,3 cm.</p>
+                    <figure><img src="Loopbane.jpeg" alt="Illustrasjon til oppgaven" style="width: 52%;"></figure>
+                    <p>En kloss med masse \(m = 15 \text{ g}\) slippes fra ro i en høyde på 45 cm over bunnen av skråplanet. Etter skråplanet beveger klossen seg videre gjennom loopen.</p>
+                    <p>Det virker friksjon mellom skråplanet og klossen, slik at farten til klossen når den er i bunnen av skråplanet, er 2,5 m/s. Se bort fra luftmotstand.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem størrelsene på kreftene som virker på klossen når den glir nedover skråplanet.</div>
+                    <p>Se bort fra alle andre krefter enn normalkraften og gravitasjonskraften når klossen er i loopen.</p>
+<div class="subtask"><strong>b)</strong> Bestem normalkraften som virker på klossen når den er i bunnen av loopen.</div>
+<div class="subtask"><strong>c)</strong> Bestem normalkraften som virker på klossen når den er halvveis oppe i loopen.</div>
+<div class="subtask"><strong>d)</strong> Bestem normalkraften som virker på klossen når den er i toppen av loopen.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(G=0\text{,}147\,\mathrm{N}\), \(N=mg\cos28^\circ=0\text{,}130\,\mathrm{N}\). Friksjonen er \(R=(mgh-mv^2/2)/(h/\sin28^\circ)\approx0\text{,}020\,\mathrm{N}\).</p>
+                            <p><strong>b)</strong> \(N=mg+mv^2/r\approx1\text{,}16\,\mathrm{N}\).</p>
+                            <p><strong>c)</strong> Ved siden av loopen: \(N=m(v^2-2gr)/r\approx0\text{,}71\,\mathrm{N}\).</p>
+                            <p><strong>d)</strong> \(N=m(v^2-4gr)/r-mg\approx0\text{,}27\,\mathrm{N}\).</p>
+                        </div>
+                    </details>
+                </article>
+                </section>
+
+
+
+                                               <article class="exercise" id="oppgave-10.7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En kloss med masse 0,10 kg sendes nedover et skråplan med skråplanvinkel \(\alpha = 28^\circ\). Startfarten til 
+klossen er \(v_0\). Etter skråplanet beveger den seg videre over i en halvsirkelformet vertikal bane med 
+radius \(r = 0\text{,}12 \text{ m}\). Toppen av skråplanet har en høyde på \(2r\). Friksjonstallet mellom skråplanet og
+klossen er 0,27. Se bort fra friksjon mellom klossen og den halvsirkelformede banen. Se bort fra luftmotstand i hele oppgaven.</p>
+                    <figure><img src="SkråplanMedLoop.png" alt="Illustrasjon til oppgaven" style="width: 52%;"></figure>
+<div class="subtask"><strong>a)</strong> Vis at farten i bunnen av skråplanet er 1,5 m/s dersom startfarten \(v_0\) er 0,20 m/s.</div>
+<div class="subtask"><strong>b)</strong> Bestem normalkraften som virker på klossen når den er nederst i loopen.</div>
+<p>Klossen sendes på nytt nedover fra toppen av skråplanet. Like før klossen forlater halvsirkelen i det
+øverste punktet, mister den kontakten med banen.</p>
+<div class="subtask"><strong>c)</strong> Hvilken startfart \(v_0\) må klossen ha på toppen av skråplanet for at dette skal skje?</div>
+<p>Klossen sendes enda en gang nedover fra toppen av skråplanet. Farten til klossen er nå 1,8 m/s i
+det laveste punktet i halvsirkelen. I et punkt P som vist på figuren vil klossen miste kontakt med
+banen.</p>
+<div class="subtask"><strong>d)</strong> Bestem hvor høyt over det laveste punktet i halvsirkelen punktet P er.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(v^2=v_0^2+4gr(1-\mu/\tan\alpha)\), som gir \(v\approx1\text{,}5\,\mathrm{m/s}\).</p>
+                            <p><strong>b)</strong> \(N=mg+mv^2/r\approx2\text{,}9\,\mathrm{N}\).</p>
+                            <p><strong>c)</strong> I toppen er \(v_{\text{topp}}^2=gr\), så farten i bunnen må oppfylle \(v_{\text{bunn}}^2=5gr\). Dermed \(v_0=\sqrt{gr(1+4\mu/\tan\alpha)}\approx1\text{,}9\,\mathrm{m/s}\).</p>
+                            <p><strong>d)</strong> Ved kontaktbrudd gir radiallikningen \(v^2=g(y-r)\). Energibevaring gir \(v^2=1\text{,}8^2-2gy\). Dermed \(y=(1\text{,}8^2/g+r)/3\approx0\text{,}15\,\mathrm{m}\).</p>
+                        </div>
+                    </details>
+                </article>
+                </section>
+
+                                               <article class="exercise" id="oppgave-10.8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En kloss sendes med en startfart \(v_0\) opp et skråplan fra en startposisjon. 
+                        Skråplanet har helningsvinkel 30° og toppen av skråplanet er \(h\) over startposisjonen. 
+                        Etter skråplanet glir klossen videre over en bakketopp. Bakketoppen har høyden \(2h\) over startposisjonen og er en del av en vertikal sirkel med radius \(2h\).</p>
+                    <figure><img src="klossBane.png" alt="Illustrasjon til oppgaven" style="width: 55%;"></figure>
+                                         <p>  Friksjonstallet mellom klossen og skråplanet \(\mu = \frac{1}{2\sqrt{3}}\). 
+                        Se bort fra luftmotstand i hele oppgaven.</p>
+<div class="subtask"><strong>a)</strong> Tegn en figur som viser kreftene på klossen når den glir opp skråplanet.</div>
+<div class="subtask"><strong>b)</strong> Vis at akselerasjonen til klossen opp skråplanet er \(a = -\frac{3}{4}g\).</div>
+<p>Etter skråplanet virker det ikke friksjon. Klossen greier akkurat å passere toppunktet uten å miste kontakt med underlaget.</p>
+<div class="subtask"><strong>c)</strong> Vis at farten i toppunktet \(v = \sqrt{2gh}\).</div>
+<div class="subtask"><strong>d)</strong> Bestem et uttrykk for startfarten \(v_0\).</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> Tyngden nedover, normalkraften vinkelrett på skråplanet og friksjonen ned langs skråplanet.</p>
+                            <p><strong>b)</strong> \(a=-g(\sin30^\circ+\mu\cos30^\circ)=-3g/4\).</p>
+                            <p><strong>c)</strong> I toppen er \(N=0\), så \(mg=mv^2/(2h)\), dvs. \(v=\sqrt{2gh}\).</p>
+                            <p><strong>d)</strong> Friksjonsarbeidet på skråplanet er \(-\mu mg\cos30^\circ\cdot2h=-mgh/2\). Energilikningen gir \(mv_0^2/2=mv^2/2+2mgh+mgh/2\), altså \(v_0=\sqrt{7gh}\).</p>
+                        </div>
+                    </details>
+                </article>
+                            
+
+            <section class="print-answers" id="fasit">
+                <h2>Fasit</h2>
+            </section>
+        </main>
+        <script>
+            // Nummerer oppgavene og bygg utskriftsfasiten fra samme kilde.
+            // Kjøres ved innlasting, før MathJax behandler formlene.
+            const fasit = document.getElementById('fasit');
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                document.querySelectorAll('[data-oppgave-ref]').forEach(ref => {
+                    if ('oppgave-' + ref.dataset.oppgaveRef === oppgave.id) ref.textContent = index + 1;
+                });
+            });
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                const nummer = index + 1;
+                const overskrift = oppgave.querySelector('header h3');
+                if (overskrift) overskrift.textContent = `Oppgave ${nummer}`;
+                const svar = oppgave.querySelector('.screen-answer .answer');
+                const rad = document.createElement('div');
+                rad.className = 'print-answer';
+                const etikett = document.createElement('strong');
+                etikett.textContent = nummer;
+                const innhold = document.createElement('div');
+                if (svar) innhold.innerHTML = svar.innerHTML;
+                else innhold.textContent = 'Ingen fasit oppgitt.';
+                rad.append(etikett, innhold);
+                fasit.append(rad);
+            });
+        </script>
+    </body>
+</html>

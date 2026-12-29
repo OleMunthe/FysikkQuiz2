@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="no">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Oppgaver – Elektriske felt</title>
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+        <link rel="stylesheet" href="styleOppgaver.css">
+    </head>
+    <body>
+        <nav class="side-menu" aria-label="Innholdsfortegnelse">
+            <a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+            <a href="Teori.html" class="back-link">🧐 Til teorisiden</a>
+            <br>
+            <strong>Innhold</strong>
+            <a href="#del-1">Coulombs lov</a>
+            <a href="#del-2">Sentralfelt</a>
+            <a href="#del-3">Platekondensator</a>
+        </nav>
+        <main>
+            <button class="print-button" onclick="window.print()">🖨️ Skriv til PDF</button>
+            <h1>Oppgaver – Elektriske felt</h1>
+            <section id="del-1">
+                <h2>Coulombs lov</h2>
+
+
+                <article class="exercise" id="oppgave-5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Avstanden mellom protonet og elektronet i et hydrogenatom er \(1\text{,}0\cdot10^{-10}\,\mathrm{m}\).
+                        Protonet har masse \(1\text{,}67 \cdot 10^{-27} \text{ kg}\) og ladning \(1\text{,}60 \cdot 10^{-19} \text{ C}\).
+                        Elektronet har masse \(9\text{,}11 \cdot 10^{-31} \text{ kg}\) og ladning \(-1\text{,}60 \cdot 10^{-19} \text{ C}\).</p>
+                    <div class="subtask"><strong>a) </strong>Bestem den elektriske kraften mellom elektronet
+                        og protonet.</div>
+                    <div class="subtask"><strong>b) </strong>Bestem akselerasjonen til elektronet og akselerasjonen
+                        til protonet.</div>
+                    <figure>
+                    <img src="Elektronsky.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 33%;">
+                    </figure>
+                    <p>I en forenklet modell av hydrogenatomet tenker vi oss at protonet ligger i ro, og at
+                        elektronet går i en sirkelbane rundt protonet.</p>
+                    <div class="subtask"><strong>c) </strong>Bruk uttrykket for sentripetalakselerasjon for
+                        å bestemme farten til elektronet.</div>
+                    <div class="subtask"><strong>d) </strong>Bestem omløpstiden til elektronet.</div>
+                    <p><strong>NB:</strong> Egentlig må vi bruke kvantefysikk for å beskrive posisjonen til
+                        elektronet rundt protonet. Det går ikke i en sirkelbane, slik klassisk fysikk sier.
+                        Elektronet er mer som en diffus sky rundt atomkjernen.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(F=k_e\frac{e^2}{r^2}=2\text{,}3\cdot10^{-8}\,\mathrm{N}\)</p>
+                            <p><strong>b) </strong>\(a_e=2\text{,}5\cdot10^{22}\,\mathrm{m/s^2}\), \(a_p=1\text{,}4\cdot10^{19}\,\mathrm{m/s^2}\)</p>
+                            <p><strong>c) </strong>\(v=\sqrt{a_er}=1\text{,}6\cdot10^6\,\mathrm{m/s}\)</p>
+                            <p><strong>d) </strong>\(T=\frac{2\pi r}{v}=4\text{,}0\cdot10^{-16}\,\mathrm{s}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Tre ladninger ligger etter hverandre på en linje slik figuren viser. Summen av kreftene
+                        som virker på den midterste ladningen er null.</p>
+                    <figure>
+                        <img src="3ladningerq.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 33%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Bestem størrelsen på ladningen til høyre.</div>
+                    <p>Tre ladninger ligger etter hverandre på en linje slik figuren viser. Summen av kreftene
+                        som virker på den midterste ladningen er null.</p>
+                    <figure>
+                        <img src="3ladningers.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 33%;">
+                    </figure>
+                    <div class="subtask"><strong>b) </strong>Bestem avstanden mellom den midterste ladningen
+                        og ladningen til høyre.</div>
+                    <p>To like store positive ladninger ligger i en avstand \(s\) fra hverandre. Vi skal plassere
+                        en tredje ladning i nærheten av de to første ladningene. Plasseringen skal være slik
+                        at summen av kreftene som virker på den tredje ladningen blir null.</p>
+                    <div class="subtask"><strong>c) </strong>Hvor kan ladningen plasseres? Avhenger svaret
+                        av størrelsen eller fortegnet til ladningen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>og b) Krever figur</p>
+                            <p><strong>c) </strong>Midt mellom ladningene, uavhengig av størrelse og fortegn
+                                (for en ladning ulik null)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>To Na\(^+\)- og to Cl\(^-\)-ioner er plassert i hjørnene av et kvadrat. Se figur.</p>
+                    <figure>
+                        <img src="NaCl.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 27%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Bestem den elektriske kraften som virker på Na\(^+\)-ionet
+                        nederst til venstre fra hver av de andre ladningene.</div>
+                    <div class="subtask"><strong>b) </strong>Bestem summen av de elektriske kreftene på Na\(^+\)-ionet
+                        nederst til venstre.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt.</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-kuleheng">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Ei kule med masse \(m\) henger i ro i ei snor i det elektriske feltet fra ei annen kule.
+                        Den andre kula er festet til ei stang vertikalt nedenfor opphengingspunktet. Begge
+                        kulene har ladning \(q\). Opphengingspunktet og kulene danner en rettvinklet trekant,
+                        hvor begge katetene har lengde \(d\).</p>
+                    <figure>
+                        <img src="kuleHeng2.jpeg"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 21%;">
+                    </figure>
+                    <div class="subtask">Bestem et uttrykk for ladningen til kula. Oppgi svaret med \(m\),
+                        \(d\), \(g\) og \(k_e\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\[|q|=d\sqrt{\frac{mg}{k_e}}\]</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-kuleheng3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>To identiske kuler med lik ladning henger i ro i like lange tråder slik figuren viser.</p>
+                    <figure>
+                        <img src="kuleHeng3.jpeg"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 13%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Tegn en figur som viser kreftene som virker på
+                        kulene.</div>
+                    <p>Kulene har masse \(m\), og vinkelen mellom hver av trådene og loddlinjen er \(\alpha\).
+                        Avstanden mellom kulesentrene er \(r\). Vi regner trådene som masseløse.</p>
+                    <div class="subtask"><strong>b) </strong>Finn et uttrykk for ladningen til kulene. Uttrykk
+                        svaret med \(r\), \(m\), \(\alpha\), \(k_e\) og \(g\).</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>Tyngdekraft nedover, snorkraft langs tråden og elektrisk
+                                kraft horisontalt utover</p>
+                            <p><strong>b) </strong>\(k_e\frac{q^2}{r^2}=mg\tan\alpha\;\Rightarrow\; |q|=r\sqrt{\frac{mg\tan\alpha}{k_e}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>En ballong med masse \(78\,\mathrm{g}\) henger i en tilnærmet masseløs snor med lengde
+                        \(50\,\mathrm{cm}\). Charles gnir ballongen i håret. Det hopper da elektroner fra hodet
+                        hans over til ballongen. Etterpå henger ballongen \(30\,\mathrm{cm}\) ut til siden
+                        når Charles står \(40\,\mathrm{cm}\) til høyre for ballongen. Se figur.</p>
+                    <figure>
+                        <img src="Ballongmannen.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 60%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Tegn en figur som viser kreftene som virker på
+                        ballongen.</div>
+                    <div class="subtask"><strong>b) </strong>Beregn hvor store hver av kreftene er.</div>
+                    <div class="subtask"><strong>c) </strong>Hvor mange elektroner hoppet over fra hodet til
+                        Charles til ballongen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt.</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>To ballonger henger i ro i hver sin snor. Den ene ballongen har masse \(m\) og ladning
+                        \(q\), den andre har masse \(M\) og ladning \(Q\). Figurene viser tre ulike scenarioer
+                        for hvordan ballongene kan henge.</p>
+                    <figure>
+                        <img src="BallongerMQ.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 67%;">
+                    </figure>
+                    <p>I hvilken/hvilke figur/figurer er helt sikkert</p>
+                    <div class="subtask"><strong>a) </strong>\(M>m\)?</div>
+                    <div class="subtask"><strong>b) </strong>\(M=m\)?</div>
+                    <div class="subtask"><strong>c) </strong>\(Q>q\)?</div>
+                    <div class="subtask"><strong>d) </strong>\(Q=q\)?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt.</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>En liten isoporbit med ladning \(q=6\text{,}0\cdot10^{-6}\,\mathrm{C}\) og masse \(10\,\mathrm{g}\)
+                        ligger på gulvet. Vi holder en ballong med en like stor, men motsatt ladning \(50\,\mathrm{cm}\)
+                        over isoporbiten.</p>
+                    <figure>
+                        <img src="ballongiso.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 24%;">
+                    </figure>
+                    <p>Ladningene på ballongen er fordelt over overflaten slik at det tilsvarer at all ladningen
+                        er sentrert i sentrum av ballongen \(60\,\mathrm{cm}\) over isoporbiten.</p>
+                    <div class="subtask"><strong>a) </strong>Bestem den elektriske kraften som virker på isoporbiten.</div>
+                    <div class="subtask"><strong>b) </strong>Bestem gravitasjonskraften som virker på isoporbiten.</div>
+                    <p>For å beregne omtrent hvor lang tid isoporbiten bruker på å "fly" opp til ballongen,
+                        antar vi at kreftene i oppgave a og b ikke endrer seg.</p>
+                    <div class="subtask"><strong>c) </strong>Hvor lang tid bruker isoporbiten opp til ballongen
+                        med denne antagelsen?</div>
+                    <p>For å gjøre en mer nøyaktig beregning for hvor lang tid isoporbiten bruker opp til ballongen,
+                        må vi programmere. Se bort fra luftmotstand.</p>
+                    <div class="subtask"><strong>d) </strong>Hvor lang tid bruker isoporbiten?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(F=k_e\frac{q^2}{r^2}=0\text{,}90\,\mathrm{N}\)</p>
+                            <p><strong>b) </strong>\(G=mg=0\text{,}098\,\mathrm{N}\)</p>
+                            <p><strong>c) </strong>\(t=\sqrt{\frac{2h}{F/m-g}}=0\text{,}11\,\mathrm{s}\)</p>
+                            <p><strong>d) </strong>\(t\approx0\text{,}092\,\mathrm{s}\)</p>
+                            <pre><code>x = v = t = 0
+dt = 0.00001
+while x &lt; 0.50:
+    a = 8.99e9*(6e-6)**2/(0.60-x)**2/0.010 - 9.81
+    v += a*dt
+    x += v*dt
+    t += dt
+print(t)</code></pre>
+                        </div>
+                    </details>
+                </article>
+            </section>
+
+            <section id="del-2">
+                <h2>Sentralfelt</h2>
+
+
+                <article class="exercise" id="oppgave-7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>To ladninger har samme absoluttverdi, men motsatt fortegn.</p>
+                    <figure>
+                        <img src="2felt.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 42%;">
+                    </figure>
+                    <p>Feltet fra hver av ladningene (stiplede piler) og det totale feltet er tegnet inn i
+                        et punkt over ladningen til venstre.</p>
+                    <div class="subtask"><strong>a) </strong>Hvilken av ladningene er positiv og hvilken er
+                        negativ?</div>
+                    <div class="subtask"><strong>b) </strong>Tegn inn feltet i de tre andre punktene i figuren.</div>
+                    <div class="subtask"><strong>c) </strong>Tegn en skisse av hele feltet rundt ladningene.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt.</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>To Na\(^+\) og to Cl\(^-\)-ioner er plassert i hjørnene av et kvadrat. Se figur.</p>
+                    <figure>
+                        <img src="NaClFelt.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 21%;">
+                    </figure>
+                    <p>Punktet 1 ligger midt mellom ladningene til venstre, punktet 2 ligger midt i kvadratet
+                        og punktet 3 ligger midt mellom ladningene til høyre.</p>
+                    <div class="subtask"><strong>a) </strong>Bestem størrelsen og retningen til den elektriske
+                        feltstyrken i</div>
+                    <div class="subtask">&emsp; <strong>1)</strong> &emsp; punkt 1</div>
+                    <div class="subtask">&emsp; <strong>2)</strong> &emsp; punkt 2</div>
+                    <div class="subtask">&emsp; <strong>3)</strong> &emsp; punkt 3</div>
+                    <p>Et elektron plasseres i punkt 3.</p>
+                    <div class="subtask"><strong>b) </strong>Hvor stor er den elektriske kraften som virker
+                        på elektronet?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt.</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>To ladninger ligger en avstand \(s\) fra hverandre.</p>
+                    <figure>
+                        <img src="2ladningerFelt.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 33%;">
+                    </figure>
+                    <p>I et punkt P på forlengelseslinjen gjennom ladningene, i en avstand \(2s\) fra ladningen
+                        til høyre, er den elektriske feltstyrken null. Ladningen til venstre er positiv og
+                        har størrelse \(q\).</p>
+                    <div class="subtask"><strong>a) </strong>Bestem størrelsen og fortegnet på ladningen til
+                        høyre.</div>
+                    <div class="subtask"><strong>b) </strong>Er det andre punkter enn i P hvor feltet kan være
+                        null når ladningen til høyre er den du fant i oppgave a?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(Q=-\frac{4q}{9}\)</p>
+                            <p><strong>b) </strong>Nei, P er det eneste nullpunktet</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Et elektron og proton er \(1\text{,}0\cdot10^{-10}\,\mathrm{m}\) fra hverandre.</p>
+                    <figure>
+                        <img src="epf.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 42%;">
+                    </figure>
+                    <p>Bestem størrelsen og retningen til det elektriske feltet \(1\text{,}0\cdot10^{-10}\,\mathrm{m}\)
+                        over elektronet.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt.</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-kvadrat">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Ladninger er plassert i tre av hjørnene i et kvadrat, slik figuren viser. Sidekantene
+                        har lengde \(d\), og størrelsene på ladningene er \(q\).</p>
+                    <figure>
+                        <img src="kvadratLadninger.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 24%;">
+                    </figure>
+                    <p><strong>a) </strong>Bestem et uttrykk for feltstyrken i P.</p>
+                    <p><strong>b) </strong>Bestem et uttrykk for feltstyrken i Q.</p>
+                    <p>Et sted på linje gjennom P og Q er feltstyrken null.</p>
+                    <p><strong>c) </strong>Ligger dette punktet over P, mellom P og Q, eller nedenfor Q.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(k_e\frac{2q}{d^2}\) (oppover) &emsp; <strong>b) </strong>\(k_e\frac{q(2\sqrt{2}-1)}{2d^2}\)
+                                (nedover) &emsp; <strong>c) </strong>mellom P og Q</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Et proton beveger seg rett mot en Fe\(^{2+}\)-ion som ligger i ro. Når avstanden mellom
+                        dem er \(1\text{,}0\,\mathrm{m}\) er farten til protonet \(2\text{,}0\,\mathrm{m/s}\).
+                        Jernionet er så mye tyngre enn protonet at vi med god tilnærming kan anta at jernionet
+                        blir liggende i ro.</p>
+                    <figure>
+                        <img src="pJern.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Bestem det elektriske feltet fra jernionet \(1\text{,}0\,\mathrm{m}\)
+                        fra den.</div>
+                    <div class="subtask"><strong>b) </strong>Bestem akselerasjonen til protonet når det er
+                        \(1\text{,}0\,\mathrm{m}\) fra jernionet.</div>
+                    <div class="subtask"><strong>c) </strong>Forklar at protonet kommer til å stoppe opp og
+                        snu.</div>
+                    <div class="subtask"><strong>d) </strong>Bruk programmering for å bestemme hvor lang tid
+                        det tar før protonet stopper opp.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(E=k_e\frac{2e}{r^2}=2\text{,}9\cdot10^{-9}\,\mathrm{N/C}\)</p>
+                            <p><strong>b) </strong>\(a=\frac{eE}{m_p}=0\text{,}28\,\mathrm{m/s^2}\), bort fra
+                                ionet</p>
+                            <p><strong>c) </strong>Den elektriske kraften bremser protonet, og den potensielle
+                                energien øker uten grense når avstanden nærmer seg null.</p>
+                            <p><strong>d) </strong>\(t\approx0\text{,}537\,\mathrm{s}\)</p>
+                            <pre><code>r, v, t = 1.0, -2.0, 0
+dt = 0.0001
+while v &lt; 0:
+    v += 8.99e9*2*(1.60e-19)**2/(1.67e-27*r**2)*dt
+    r += v*dt
+    t += dt
+print(t)</code></pre>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-12">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>To små positivt ladede kuler er i en avstand \(2d\) fra hverandre, der \(d=4\text{,}0\,\mathrm{cm}\).
+                        Kulene er på \(x\)-aksen, og origo er midt mellom dem. Kulene holdes hele tiden i ro.
+                        Et punkt P på \(y\)-aksen har en avstand \(R=2\text{,}0\,\mathrm{cm}\) fra origo. Ladningen
+                        til hver av kulene \(Q=7\text{,}0\cdot10^{-9}\,\mathrm{C}\).</p>
+                    <figure>
+                        <img src="Lxy.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 37%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Hvor stor er den elektriske feltstyrken i origo?</div>
+                    <div class="subtask"><strong>b) </strong>Vis at feltet fra hver av ladningene i punktet
+                        P er</div>
+                    <div class="display-math">\[  E = k_e \frac{Q}{ d^2 + R^2 } \]</div>
+                    <div class="subtask">&emsp; og vis at det totale feltet i punktet er</div>
+                    <div class="display-math">\[ E_{\text{total}} = \frac{2k_eRQ}{\left( d^2 + R^2 \right)^{3/2}} \]</div>
+                    <p>En partikkel med ladning \(-5\text{,}0\cdot10^{-9}\,\mathrm{C}\) og masse \(1\text{,}0\,\mathrm{g}\)
+                        slippes fra ro i punktet P.</p>
+                    <div class="subtask"><strong>c) </strong>Vis at absoluttverdien til akselerasjonen til
+                        partikkelen er gitt ved</div>
+                    <div class="display-math">\[ a = \frac{2k_e|y|Q \cdot |q|}{m\left( d^2 + y^2 \right)^{3/2}} \]</div>
+                    <div class="subtask">&emsp; når den er en avstand \(y\) fra origo.</div>
+                    <div class="subtask"><strong>d) </strong>Forklar at ladningen først vil bevege seg bort
+                        fra punktet P, før den snur og kommer tilbake.</div>
+                    <div class="subtask"><strong>e) </strong>Bruk programmering for å bestemme hvor lang tid
+                        det tar før den kommer tilbake.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(E=0\)</p>
+                            <p><strong>b) </strong>\(r=\sqrt{d^2+R^2}\), \(E=k_e\frac{Q}{r^2}\), \(E_{\mathrm{total}}=2E\frac{R}{r}\)</p>
+                            <p><strong>c) </strong>\(|a|=\frac{|q|E_{\mathrm{total}}}{m}=\frac{2k_e|y|Q|q|}{m(d^2+y^2)^{3/2}}\)</p>
+                            <p><strong>d) </strong>Kraften er alltid rettet mot origo. Partikkelen svinger
+                                derfor fram og tilbake.</p>
+                            <p><strong>e) </strong>\(T\approx2\text{,}28\,\mathrm{s}\)</p>
+                            <pre><code>y, v, t = 0.02, 0, 0
+dt = 0.001
+crossed = False
+while True:
+    a = -2*8.99e9*7e-9*5e-9*y/(0.001*(0.04**2+y**2)**1.5)
+    v += a*dt
+    y += v*dt
+    t += dt
+    if y &lt; 0:
+        crossed = True
+    if crossed and y &gt; 0 and v &lt;= 0:
+        break
+print(t)</code></pre>
+                        </div>
+                    </details>
+                </article>
+            </section>
+
+            <section id="del-3">
+                <h2>Platekondensator</h2>
+
+
+                <article class="exercise" id="oppgave-13">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En partikkel med masse \(m\) og ladning \(Q\) akselereres fra ro av en spenning \(U\)
+                        over en avstand \(d\).</p>
+                    <figure>
+                        <img src="Qkanon.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 27%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Vis at farten partikkelen får er \(v=\sqrt{\frac{2QU}{m}}\).</div>
+                    <div class="subtask"><strong>b) </strong>Bestem et uttrykk for akselerasjonen til partikkelen.</div>
+                    <p>En identisk partikkel har en startfart \(v_0\) mot høyre.</p>
+                    <div class="subtask"><strong>c) </strong>Bestem et uttrykk for farten denne partikkelen
+                        får.</div>
+                    <p>En identisk partikkel starter fra ro midt mellom platene.</p>
+                    <div class="subtask"><strong>d) </strong>Bestem et uttrykk for farten denne partikkelen
+                        får.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(QU=\frac{1}{2}mv^2\;\Rightarrow\;v=\sqrt{\frac{2QU}{m}}\)</p>
+                            <p><strong>b) </strong>\(a=\frac{QU}{md}\)</p>
+                            <p><strong>c) </strong>\(v=\sqrt{v_0^2+\frac{2QU}{m}}\)</p>
+                            <p><strong>d) </strong>\(v=\sqrt{\frac{QU}{m}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-14">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Et proton akselereres fra ro av en spenning \(U\). Se figur i forrige oppgave.</p>
+                    <div class="subtask"><strong>a) </strong>Bestem \(U\) slik at protonet får farten \(2\text{,}0\cdot10^{6}\,\mathrm{m/s}\).</div>
+                    <div class="subtask"><strong>b) </strong>Bestem \(U\) slik at protonet får farten \(2\text{,}0\cdot10^{8}\,\mathrm{m/s}\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(U=\frac{m_pv^2}{2e}=21\,\mathrm{kV}\)</p>
+                            <p><strong>b) </strong>\(U=\frac{m_pc^2}{e}\left(\frac{1}{\sqrt{1-v^2/c^2}}-1\right)=3\text{,}2\cdot10^8\,\mathrm{V}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-15">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>En oljedråpe svever i ro midt mellom to horisontale plater. Se figur.</p>
+                    <figure>
+                        <img src="milli.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 55%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Forklar at den elektriske kraften er like stor
+                        som gravitasjonskraften.</div>
+                    <div class="subtask"><strong>b) </strong>Bestem ladningen til oljedråpa.</div>
+                    <div class="subtask"><strong>c) </strong>Hva skjer med oljedråpa hvis den plasseres nærmere
+                        den øverste plata?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>Dråpa er i ro, så summen av kreftene er null.</p>
+                            <p><strong>b) </strong>Krever figur</p>
+                            <p><strong>c) </strong>Den svever fortsatt i ro dersom feltet er homogent.</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-16">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Et elektron kommer horisontalt inn midt mellom to kondensatorplater, slik figuren viser.</p>
+                    <figure>
+                        <img src="protonkond.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 67%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Hvor stor er akselerasjonen til elektronet mellom
+                        platene?</div>
+                    <div class="subtask"><strong>b) </strong>Hvor stor fart hadde elektronet før det kom inn
+                        mellom platene?</div>
+                    <div class="subtask"><strong>c) </strong>Hvor stor fart har elektronet like før det treffer
+                        den øverste plata?</div>
+                    <p>Et proton sendes inn mellom platene med samme fart.</p>
+                    <div class="subtask"><strong>d) </strong>Hva skjer med protonet?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt.</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-17">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Et proton kommer på skrå inn i et område mellom to horisontale plater som vist i figuren.
+                        Se bort fra alle andre krefter enn de elektriske.</p>
+                    <figure>
+                        <img src="skråelektron.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 55%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Bestem \(x\).</div>
+                    <div class="subtask"><strong>b) </strong>Hvor stor fart måtte protonet hatt hvis det skulle
+                        truffet den øverste plata?</div>
+                    <p>Et elektron kommer inn med samme vinkel og med samme fart som protonet i figuren ovenfor.</p>
+                    <div class="subtask"><strong>c) </strong>Hvor treffer elektronet den øverste plata?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt.</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-18">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>I et flygetids-massespektrometer blir én-verdige ioner akselerert fra ro av en spenning
+                        \(15\text{,}0\,\mathrm{kV}\). Deretter måles <em>flygetiden</em> ionene bruker på å
+                        tilbakelegge en strekning \(1\text{,}50\,\mathrm{m}\).</p>
+                    <figure>
+                        <img src="tidkammer.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 33%;">
+                    </figure>
+                    <p>Et bestemt ion har flygetid \(8\text{,}14\cdot10^{-5}\,\mathrm{s}\).</p>
+                    <div class="subtask"><strong>a) </strong>Hva er massen til ionet?</div>
+                    <div class="subtask"><strong>b) </strong>Hvor små masser kan vi måle i flygetids-massespektrometeret
+                        uten å ta hensyn til relativistiske effekter?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(m=\frac{2eUt^2}{s^2}=1\text{,}41\cdot10^{-23}\,\mathrm{kg}\)</p>
+                            <p><strong>b) </strong>Med grensen \(v=0\text{,}10c\): \(m_{\mathrm{min}}=\frac{2eU}{(0\text{,}10c)^2}=5\text{,}3\cdot10^{-30}\,\mathrm{kg}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-19">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Figuren viser en type protonakselerator. Et proton starter i ro og akselereres av en
+                        spenning på \(25\,\mathrm{kV}\) mot en sylinder. Inne i sylinderen er det ikke noe
+                        elektrisk felt, så her flyr protonet med konstant fart. Etter sylinderen akselereres
+                        protonet på nytt, mot en ny sylinder.</p>
+                    <figure>
+                        <img src="ProtonAks.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 55%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Vis at protonet bruker \(2\text{,}0\cdot10^{-7}\,\mathrm{s}\)
+                        på å fly gjennom den første sylinderen, som har lengde \(44\,\mathrm{cm}\).</div>
+                    <div class="subtask"><strong>b) </strong>Bestem lengden av den neste sylinderen hvis protonet
+                        skal bruke like lang tid på å fly gjennom denne.</div>
+                    <p>Lengden av alle sylindrene er slik at protonet bruker \(2\text{,}0\cdot10^{-7}\,\mathrm{s}\)
+                        på å fly gjennom hver av dem. Avstanden mellom sylindrene er mye mindre enn lengdene
+                        av sylindrene, så vi kan se bort fra avstanden mellom dem.</p>
+                    <div class="subtask"><strong>c) </strong>Forklar at spenningskilden må være en vekselspenning
+                        som skifter \(5\text{,}0\cdot10^{6}\) ganger hvert sekund.</div>
+                    <div class="subtask"><strong>d) </strong>Hvor mange sylindere kan vi ha før vi må ta hensyn
+                        til relativitetsteori?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(v=\sqrt{\frac{2eU}{m_p}}=2\text{,}19\cdot10^6\,\mathrm{m/s}\),
+                                \(t=\frac{L}{v}=2\text{,}0\cdot10^{-7}\,\mathrm{s}\)</p>
+                            <p><strong>b) </strong>\(L_2=\sqrt{2}L_1=62\,\mathrm{cm}\)</p>
+                            <p><strong>c) </strong>\(\frac{1}{t}=5\text{,}0\cdot10^6\,\mathrm{s^{-1}}\), tilsvarende
+                                \(f=2\text{,}5\,\mathrm{MHz}\)</p>
+                            <p><strong>d) </strong>Med grensen \(v=0\text{,}10c\): \(n=\frac{m_p(0\text{,}10c)^2}{2eU}\approx188\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-hengMellomPlater">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Mellom to parallelle ladede plater henger det en kule i en masseløs snor. Kula har ladning
+                        \(q\) og masse \(m\), og den henger i ro. Spenningen over platene er \(U\), og avstanden
+                        mellom dem er \(d\). Vinkelen mellom snora og loddlinjen er \(\alpha\).</p>
+                    <figure>
+                        <img src="hengMellomPlater.jpeg"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 13%;">
+                    </figure>
+                    <p>Bestem et uttrykk for ladningen \(q\). Uttrykk svaret med størrelsene i oppgaveteksten
+                        og \(g\).</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\[|q|=\frac{mgd\tan\alpha}{U}\]</p>
+                        </div>
+                    </details>
+                </article>
+            </section>
+
+            <section class="print-answers" id="fasit">
+                <h2>Fasit</h2>
+            </section>
+        </main>
+        <script>
+            // Nummerer oppgavene og bygg utskriftsfasiten fra samme kilde.
+            // Kjøres ved innlasting, før MathJax behandler formlene.
+            const fasit = document.getElementById('fasit');
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                document.querySelectorAll('[data-oppgave-ref]').forEach(ref => {
+                    if ('oppgave-' + ref.dataset.oppgaveRef === oppgave.id) ref.textContent = index + 1;
+                });
+            });
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                const nummer = index + 1;
+                const overskrift = oppgave.querySelector('header h3');
+                if (overskrift) overskrift.textContent = `Oppgave ${nummer}`;
+                const svar = oppgave.querySelector('.screen-answer .answer');
+                const rad = document.createElement('div');
+                rad.className = 'print-answer';
+                const etikett = document.createElement('strong');
+                etikett.textContent = nummer;
+                const innhold = document.createElement('div');
+                if (svar) innhold.innerHTML = svar.innerHTML;
+                else innhold.textContent = 'Ingen fasit oppgitt.';
+                rad.append(etikett, innhold);
+                fasit.append(rad);
+            });
+        </script>
+    </body>
+</html>

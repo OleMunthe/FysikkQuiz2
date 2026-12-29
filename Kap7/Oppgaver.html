@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="no">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Oppgaver – Kvantefysikk</title>
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+        <link rel="stylesheet" href="styleOppgaver.css">
+    </head>
+    <body>
+        <nav class="side-menu" aria-label="Innholdsfortegnelse">
+            <a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+                  <a href="Teori.html" class="back-link">🧐 Til teorisiden</a>
+                  <br>
+                  <strong>Innhold</strong>
+            <a href="#del-1">Fotoner</a>
+            <a href="#del-2">Bølgeegenskaper</a>
+            <a href="#del-3">Bølgefunksjonen</a>
+            <a href="#del-4">Kvantisering og tunnelering</a>
+        </nav>
+        <main>
+            <button class="print-button" onclick="window.print()">🖨️ Skriv til PDF</button>
+            <h1>Oppgaver – Kvantefysikk</h1>
+            <section id="del-1">
+                <h2>Fotoner</h2>
+
+                <article class="exercise" id="oppgave-1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Synlig lys har bølgelengde mellom \(380\,\mathrm{nm}\) og \(750\,\mathrm{nm}\).</p>
+                    <div class="subtask"><strong>a) </strong>Hva er den største og hva er den minste frekvensen
+                        et synlig foton kan ha?</div>
+                    <div class="subtask"><strong>b) </strong>Hva er den største og hva er den minste energien
+                        et synlig foton kan ha?</div>
+                    <p>En bestemt LED-lyspære sender ut lys med bølgelengde \(700\,\mathrm{nm}\). Den utstrålte
+                        effekten til pæra er \(5\text{,}0\,\mathrm{W}\).</p>
+                    <div class="subtask"><strong>c) </strong>Hvor mange fotoner sendes ut hvert sekund?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(7\text{,}89 \cdot 10^{14} \text{ Hz}\) og \(4\text{,}00 \cdot 10^{14} \text{ Hz}\)
+                                &emsp;
+                                <strong>b) </strong>\(5\text{,}23 \cdot 10^{-19} \text{ J}\) og \( 2\text{,}65 \cdot 10^{-19} \text{ J}\)
+                                &emsp; <strong>c) </strong>\(1\text{,}8\cdot 10^{19} \) stk</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure>
+                        <img src="foto1000.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <p>Fotoner med energi \(8\text{,}92\cdot10^{-19}\,\mathrm{J}\) treffer en aluminiumsplate
+                        slik at elektroner frigjøres. Løsrivningsarbeidet til aluminium er \(6\text{,}54\cdot10^{-19}\,\mathrm{J}\).</p>
+                    <div class="subtask"><strong>a) </strong>Hvor stor kinetisk energi kan elektronene få?</div>
+                    <div class="subtask"><strong>b) </strong>Hvor stor frekvens har fotoner med energien \(8\text{,}92\cdot10^{-19}\,\mathrm{J}\)?</div>
+                    <p>Istedenfor å oppgi energien til fotoner oppgis ofte frekvensen \(f\). Den minste frekvensen
+                        som kreves for å frigjøre elektroner fra et metall kalles grensefrekvensen \(f_g\)
+                        til metallet.</p>
+                    <div class="subtask"><strong>c) </strong>Bestem \(f_g\) for aluminium.</div>
+                    <p>Fotoner med ulik frekvens \(f\) sendes inn mot en aluminiumsplate.</p>
+                    <div class="subtask"><strong>d) </strong>Tegn en graf som viser sammenhengen mellom frekvensen
+                        \(f\) (på \(x\)-aksen) og den maksimale mulige kinetiske energien \(E_k\) til de frigjorte
+                        elektronene (på \(y\)-aksen).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(2\text{,}38 \cdot 10^{-19} \text{ J}\) &emsp; <strong>b)
+                                </strong>\(1\text{,}35 \cdot 10^{15} \text{ Hz}\)
+                            &emsp; <strong>c) </strong>\(9\text{,}86 \cdot 10^{14} \text{ Hz}\) &emsp; <strong>d) </strong>bruker \(W\) og \(f_g\); se nedenfor</p>
+                                                <figure>
+                        <img src="aluminiumFoto.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="W.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 67%;">
+                    </figure>
+                    <p>Lys med ulik frekvens \(f\) treffer et av metallene i tabellen ovenfor.
+                        Grafen nedenfor viser sammenhengen mellom frekvensen \(f\) til fotonene og den maksimale kinetiske energien \(E_k\) løsrevne elektroner kan få.</p>
+                    <figure>
+                        <img src="Ekf.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <p><strong>a) </strong>Hvilken type metall treffer fotonene?</p>
+                    <p><strong>b) </strong>Hva er grensefrekvensen til metallet?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>magnesium &emsp; <strong>b) </strong>\(\frac{W}{h} = \frac{0\text{,}586 \cdot 10^{-18}}{6\text{,}63\cdot 10^{-34}} = 8\text{,}84 \cdot 10^{14} \text{ Hz}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-fotospenning">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Fotoner med en bølgelengde på 245 nm treffer en metalloverflate. Elektroner frigjøres og får en
+maksimal kinetisk energi på \(1\text{,}18\cdot 10^{-19} \text{ J}\).</p>
+<p><strong>a) </strong>Bestem det fotoelektriske frigjøringsarbeidet fra metalloverflata.</p>
+                    <figure>
+                        <img src="fotoelSpenning.jpeg"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 24%;">
+                    </figure>
+                    <p>Figuren viser en krets hvor fotoner treffer en metalloverflate.
+Kretsen består også av en variabel spenningskilde og et amperemeter</p>
+<p><strong>b) </strong>Ta utgangspunkt i figuren for å forklare hvordan vi kan beregne
+den maksimale kinetiske energien til elektronene som frigjøres
+fra metalloverflata.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(W=\frac{hc}{\lambda}-E_k=6\text{,}93\cdot10^{-19}\,\mathrm{J}\)</p>
+                            <p><strong>b) </strong>Øk bremsespenningen til strømmen blir null. \(E_{k,\mathrm{maks}}=eU\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-fotospenning2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Albert gjennomfører et forsøk med fotoelektrisk effekt. En variabel spenningskilde og
+                        et amperemeter er koblet i en krets, slik figuren viser.</p>
+                    <figure>
+                        <img src="fotoelSpenning.jpeg"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 24%;">
+                    </figure>
+<p><strong>a) </strong>Forklar hvordan en spenning \(U\) kan stoppe strømmen gjennom amperemeteret.</p>
+<p>Albert sender lys med ulike frekvenser mot metallplata. For hver frekvens måler han den minste spenningen
+    som skal til for å stoppe strømmen gjennom amperemeteret.</p>
+<p>Resultatene plotter han på en graf med frekvensen \(f\) på førsteaksen og den minste spenningen \(U\) som
+    skal til for å stoppe strømmen på andreaksen.</p>
+                    <figure>
+                        <img src="spenningsMåling.jpeg"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 42%;">
+                    </figure>
+<p><strong>b) </strong>Bruk grafen til å bestemme Plancks konstant og løsrivingsarbeidet til metallet.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>Bremsespenningen hindrer selv de raskeste elektronene i
+                                å nå den andre plata.</p>
+                            <p><strong>b) </strong>\(U=\frac{h}{e}f-\frac{W}{e}\). Stigningstall \(a=\frac{h}{e}\),
+                                konstantledd \(b=-\frac{W}{e}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I et forsøk sender vi en laserstråle mot en gullplate. Lyset i laserstrålen har en frekvens
+                        \(f\). Elektroner løsrives fra gullplata og får en maksimal energi \(E_{k0}\).</p>
+                    <p>I et nytt forsøk bruker vi to laserstråler, slik at dobbelt så mye lys treffer gullplata.
+                        Lyset i begge laserstrålene har den samme frekvensen \(f\) som tidligere.</p>
+                    <p>Nils påstår at den maksimale energien de frigjorte elektronene nå kan få er større enn \(E_{k0}\).</p>
+                    <p>Vurder påstanden til Nils.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Påstanden er feil. \(E_{k,\mathrm{maks}}=hf-W\) er uendret. Ved vanlig fotoelektrisk
+                                effekt øker antallet frigjorte elektroner, ikke maksimalenergien.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Lys med ulike frekvenser \(f\) sendes mot et metall A.
+                        Grafen under viser den maksimale kinetiske energien \(E_k\) til de frigjorte elektronene som funksjon av frekvensen \(f\) til lyset, for dette metallet.</p>
+                    <figure>
+                        <img src="fotoforsøk.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <p>Lys sendes mot et annet metall B. Metall B har dobbelt så stort løsrivningsarbeid som metall A.</p>
+                    <div class="subtask">Tegn en skisse av grafen som viser den maksimale kinetiske energien
+                        \(E_k\) til de frigjorte elektronene som funksjon av frekvensen \(f\) til lyset, for
+                        metall B.
+                     Gjør rede for likheter og ulikheter mellom grafen for metall A og grafen for metall B.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Samme stigningstall \(h\), dobbelt så stor grensefrekvens og dobbelt så stort
+                                negativt konstantledd</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Et foton med frekvens \(6\text{,}3\cdot10^{18}\,\mathrm{Hz}\) beveger seg mot høyre
+                        før det vekselvirker med et elektron som ligger i ro. Etter vekselvirkningen får elektronet
+                        farten \(2\text{,}92\cdot10^{7}\,\mathrm{m/s}\) mot høyre, og vi får et foton som beveger
+                        seg mot venstre. All bevegelse foregår langs en rett linje.</p>
+                    <figure>
+                        <img src="Ck.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <p><strong>a) </strong>Hva kalles dette fenomenet?</p>
+                    <p><strong>b) </strong>Bestem frekvensen til fotonet som beveger seg mot venstre.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>Comptonspredning</p>
+                            <p><strong>b) </strong>\(f=\frac{f_0}{1+\frac{2hf_0}{m_ec^2}}=5\text{,}72\cdot10^{18}\,\mathrm{Hz}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+        <p>Et foton kolliderer med et elektron i ro. Før støtet har fotonet bølgelengde \(\lambda_1 = 0\text{,}80 \cdot 10^{-10}\)
+            m.
+            Fotonet etter kollisjonen har bølgelengde \(\lambda _2 = 0\text{,}82 \cdot 10^{-10}\) m.</p>
+
+          <img src="Co.png" alt="..." style="width: 52%;">
+
+        <p><strong>a) </strong>Bestem den kinetiske energien elektronet får.</p>
+        <p><strong>b) </strong>Bestem farten og bevegelsesmengden til elektronet.</p>
+        <p><strong>c) </strong>Bestem bevegelsesmengden til fotonet før og etter.</p>
+<p><strong>d) </strong>Bruk resultatene i b) og c) for å forklare at \(\theta \neq 0\).</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(E_k=hc\left(\frac{1}{\lambda_1}-\frac{1}{\lambda_2}\right)=6\text{,}06\cdot10^{-17}\,\mathrm{J}\)</p>
+                            <p><strong>b) </strong>\(v\approx1\text{,}15\cdot10^7\,\mathrm{m/s}\), \(p\approx1\text{,}05\cdot10^{-23}\,\mathrm{kg\,m/s}\)</p>
+                            <p><strong>c) </strong>\(p_1=8\text{,}28\cdot10^{-24}\,\mathrm{kg\,m/s}\), \(p_2=8\text{,}08\cdot10^{-24}\,\mathrm{kg\,m/s}\)</p>
+                            <p><strong>d) </strong>\(p_e\neq p_1-p_2\), derfor kan ikke \(\theta=0\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Avstanden mellom to metallplater er \(1\text{,}0\,\mathrm{cm}\).</p>
+                    <figure>
+                        <img src="FotoMspenning.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 33%;">
+                    </figure>
+                    <p> I oppgave a og b er spenningen mellom platene \(2\text{,}4\,\mathrm{V}\). Et foton
+                        river løs et elektron fra den positive plata. Anta at elektronet beveger seg rett mot
+                        den negative plata.</p>
+                    <div class="subtask"><strong>a) </strong>Forklar at elektronet ikke nødvendigvis kommer
+                        fram til den negative plata.</div>
+                    <div class="subtask"><strong>b) </strong>Hva er den største startfarten elektronet kan
+                        ha uten å ha nok energi for å komme fram til den andre plata?</div>
+                    <p>I et forsøk sender vi lys med en bestemt frekvens mot den positive plata slik at det
+                        blir revet løs elektroner. Tabellen under viser resultatet av fire forsøk på å finne
+                        den minste spenningen som skal til for å stoppe disse elektronene før de kommer fram
+                        til den negative plata.</p>
+                    <table style="border-collapse: collapse; margin: 15px 0;">
+                        <tr>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">Spenning (V)</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(0\text{,}85\)</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(0\text{,}81\)</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(0\text{,}87\)</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(0\text{,}91\)</td>
+                        </tr>
+                    </table>
+                    <div class="subtask"><strong>c) </strong>Regn ut gjennomsnittet og usikkerheten til den
+                        kinetiske energien til et elektron når det forlater den positive plata i dette forsøket.</div>
+                    <p>For å bestemme løsrivningsarbeidet til metallet og Plancks konstant gjentar vi forsøket
+                        med fire andre frekvenser. Energien til de løsrevne elektronene er beregnet på tilsvarende
+                        måte som i oppgave c.</p>
+                    <table style="border-collapse: collapse; margin: 15px 0;">
+                        <tr>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">Frekvens (\(10^{14}\,\mathrm{Hz}\))</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(6\text{,}1\)</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(7\text{,}2\)</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(8\text{,}5\)</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(9\text{,}8\)</td>
+                        </tr>
+                        <tr>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">Kinetisk energi (\(10^{-20}\,\mathrm{J}\))</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(3\pm 2\)</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(13\pm 4\)</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(17\pm 6\)</td>
+                            <td style="border: 1px solid #aaa; padding: 10px 25px;">\(29\pm 6\)</td>
+                        </tr>
+                    </table>
+                    <div class="subtask"><strong>d) </strong>Bestem løsrivningsarbeidet til metallet med usikkerhet.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>et elektrisk felt mellom platene bremser elektronet <br>
+                            <strong>b) </strong>\(\frac{1}{2}mv^2 = qU \; \Rightarrow \; v = \sqrt{\frac{2qU}{m}} = 9\text{,}18 \cdot 10^5 \text{ m/s}\)
+<br>
+                            <strong>c) </strong>\(E_k = \frac{qU_1 + qU_2 + qU_3 + qU_4}{4} = 1\text{,}38 \cdot 10^{-19} \text{ J}\) og \(\Delta E_k = \frac{qU_4 - qU_2}{2} = 0\text{,}08 \cdot 10^{-19} \text{ J}\)
+<br>
+                            <strong>d) </strong>\(W=hf-E_k\), \(W=(3\text{,}5\pm0\text{,}1)\cdot10^{-19}\,\mathrm{J}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-2">
+                <h2>Bølgeegenskaper</h2>
+
+                <article class="exercise" id="oppgave-9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Figuren viser en illustrasjon av fotoner som sendes gjennom en dobbeltspalte. På en
+                        vegg bak spalteåpningen treffer fotonene en vegg. Hver gule prikk på veggen illustrerer
+                        at et foton har truffet veggen på dette stedet.</p>
+                    <figure>
+                        <img src="ds.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 42%;">
+                    </figure>
+                    <p>Vi tenker oss nå at \(\underline{\textit{ett}}\) foton sendes gjennom dobbeltspalten.</p>
+                    <div class="subtask"><strong>a) </strong>Hvor på veggen er det mest sannsynlig at fotonet treffer?</div>
+                    <div class="subtask"><strong>b) </strong>Kunne fotonet truffet på det stedet du svarte
+                        i oppgave a hvis fotonet hadde oppført seg som en klassisk partikkel?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Kvantemekaniske bølgeegenskaper, f.eks. interferensmønster i dobbeltspalteeksperimenter,
+                        sånn som i oppgave <span data-oppgave-ref="9">9</span>, blir tydelige når spalteåpningene
+                        er omtrent på størrelse med bølgelengden til partiklene som går gjennom spalteåpningene.</p>
+                    <p>I et dobbeltspalteeksperiment er spalteåpningene \(2\text{,}0\cdot10^{-5}\,\mathrm{m}\).</p>
+                    <div class="subtask"><strong>a) </strong>Hvor stor fart har et elektron med bølgelengde
+                        \(2\text{,}0\cdot10^{-5}\,\mathrm{m}\)?</div>
+                    <div class="subtask"><strong>b) </strong>Bestem bølgelengden til</div>
+                    <div class="subtask">&emsp; <strong>1)</strong> &nbsp; et elektron som har fart 10 km/h</div>
+                    <div class="subtask">&emsp; <strong>2)</strong> &nbsp; et proton som har fart 10 km/h</div>
+                    <div class="subtask">&emsp; <strong>3)</strong> &nbsp; en fotball, med masse \(0\text{,}50\,\mathrm{kg}\),
+                        som har fart 10 km/h.</div>
+                    <div class="subtask"><strong>c) </strong>Begrunn at ikke vi trenger å ta hensyn til kvantemekaniske
+                        effekter når vi gjør beregninger på fotballer, men at vi ofte må ta hensyn til kvantemekaniske
+                        effekter når vi gjør beregninger på elektroner og protoner.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(v=\frac{h}{m_e\lambda}=36\,\mathrm{m/s}\)</p>
+                            <p><strong>b) </strong>1) \(2\text{,}6\cdot10^{-4}\,\mathrm{m}\), 2) \(1\text{,}4\cdot10^{-7}\,\mathrm{m}\),
+                                3) \(4\text{,}8\cdot10^{-34}\,\mathrm{m}\)</p>
+                            <p><strong>c) </strong>Fotballens bølgelengde er forsvinnende liten sammenlignet
+                                med relevante lengder.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Figuren illustrerer et forsøk hvor lys med bølgelengde \(\lambda\) sendes gjennom en
+                        dobbeltspalte. Lyset treffer en vegg bak spalteåpningene. Mesteparten av lyset treffer
+                        veggen i nærheten av punktene A, B og C.</p>
+                    <figure>
+                        <img src="inter2.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 42%;">
+                    </figure>
+                    <p>I et nytt forsøk sendes lys med bølgelengde \(\lambda_{\text{ny}}=2\)\(\lambda\) gjennom
+                        dobbeltspalten.</p>
+                    <p>Vil fortsatt mesteparten av lyset treffe veggen i punktene A, B og C?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Med dobbelt så stor bølgelengde, vil fortsatt bølgene fra de to åpningene overlagre rett fram.
+                                Altså vil mye lys gå rett fram, til punkt B. Punktene A og C vil derimot flyttes lenger ut til siden (omtrent dobbelt så langt bort fra B).
+                            </p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-heisenberg2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Anta at uskarpheten til et elektron rundt en hydrogenkjerne er \(1\text{,}0\cdot 10^{-10} \text{ m}\).</p>
+                    <figure>
+                        <img src="elektronsky.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 33%;">
+                    </figure>
+<p>Bruk tilnærmingene \(\frac{h}{4\pi} = 5 \cdot 10^{-35} \text{ Js}\) og \(m_e = 10^{-30} \text{ kg}\).</p>
+<p><strong>a) </strong>Bestem uskarpheten i bevegelsesmengde for elektronet.</p>
+<p>Vi antar at elektronet har en bevegelsesmengde som kan settes lik uskarpheten du
+fant i oppgave a).</p>
+<p><strong>b) </strong>Bestem farten til elektronet.</p>
+                        </div>
+                    </details>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(\Delta p\geq\frac{h}{4\pi\Delta x}=5\cdot10^{-25}\,\mathrm{kg\,m/s}\)</p>
+                            <p><strong>b) </strong>\(v=\frac{p}{m_e}=5\cdot10^5\,\mathrm{m/s}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-heisenberg">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Uskarpheten i posisjonen til et molekyl er 2 nm. Uskarpheten i bevegelsesmengden til molekylet
+er 50 % av bevegelsesmengden.</p>
+<p>Bruk tilnærmingen \(\frac{h}{4\pi} = 5 \cdot 10^{-35} \text{ Js}\).</p>
+<p>Bestem den minste mulige bevegelsesmengden til molekylet.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\Delta x \cdot \Delta p \geq \frac{h}{4\pi} \;\; \Rightarrow \;\; \Delta p
+                                \geq \frac{5 \cdot 10^{-35}}{2 \cdot 10^{-9}} = 2\text{,}5 \cdot 10^{-26}
+                                \;\; \Rightarrow \;\; p \geq 5 \cdot 10^{-26} \text{ kg m/s} \)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-påfølgendeåpninger">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Elektroner med energi \(1\text{,}18 \cdot 10^{-16} \text{ J}\) beveger seg i \(x\)-retning,
+                        gjennom en spalte med en åpning på
+12 nm i \(y\)-retning. Se figuren. Anta at posisjonen til
+elektronene som går gjennom spalten, har en uskarphet på 12 nm i
+\(y\)-retning.</p>
+                    <figure>
+                        <img src="enkeltspalte.jpeg"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 19%;">
+                    </figure>
+                    <p><strong>a) </strong>Bestem bevegelsesmengden og bølgelengden til elektronene.</p>
+                    <p><strong>b) </strong>Bestem den minste mulige uskarpheten til elektronenes
+bevegelsesmengde i \(y\)-retning.</p>
+<p>En annen spalte, med like stor åpning, plasseres på linje bak den første spalten.</p>
+                  <figure>
+                        <img src="enkeltspaltex2.jpeg"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 42%;">
+                    </figure>
+<p><strong>c) </strong>Ta utgangspunkt i at elektroner er kvantepartikler for å forklare at et elektron som går
+gjennom den første spalten, ikke nødvendigvis går gjennom den andre spalten.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\( p = 1\text{,}47 \cdot 10^{-23} \text{ kg m/s}\) og \(\lambda = 0\text{,}045 \text{ nm}\)
+                                &emsp; <strong>b) </strong>\(\Delta p = \frac{h}{4\pi \Delta y} = 4\text{,}40 \cdot 10^{-27} \text{ kg m/s}\)<br>
+                            <strong>c) </strong>Bølgefunksjonen brer seg utover etter den første spalteåpningen, som en vannbølge;
+                            Dette gjør at det er ganske stor sannsynlighet for at elektronet treffer et annet sted enn rett fram</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-12">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+<p>Et elektron blir akselerert fra ro i et homogent elektrisk felt i en elektronkanon. Spenningen
+mellom platene er 6000 V.</p>
+                    <figure>
+                        <img src="qkanon2.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 33%;">
+                    </figure>
+<p><strong>a) </strong>Bestem farten til elektronet ved hjelp av \(E_k = \frac{1}{2}mv^2\).</p>
+<p><strong>b) </strong>Bestem farten til elektronet ved hjelp av \(E_k = \left(\gamma-1\right)mc^2\).</p>
+<p><strong>Et proton </strong> akselereres fra ro av en spenning 6000 V.</p>
+<p><strong>c) </strong>Bestem bølgelengden og bevegelsesmengden til protonet.</p>
+<p>Anta at uskarpheten i posisjonen er lik bølgelengden.</p>
+<p><strong>d) </strong>Hva er den minste mulige uskarpheten i bevegelsesmengden.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(v=\sqrt{\frac{2eU}{m_e}}=4\text{,}59\cdot10^7\,\mathrm{m/s}\)</p>
+                            <p><strong>b) </strong>\(v=c\sqrt{1-\left(\frac{m_ec^2}{m_ec^2+eU}\right)^2}=4\text{,}55\cdot10^7\,\mathrm{m/s}\)</p>
+                            <p><strong>c) </strong>\(p=\sqrt{2m_peU}=1\text{,}79\cdot10^{-21}\,\mathrm{kg\,m/s}\),
+                                \(\lambda=\frac{h}{p}=3\text{,}70\cdot10^{-13}\,\mathrm{m}\)</p>
+                            <p><strong>d) </strong>\(\Delta p_{\min}=\frac{h}{4\pi\lambda}=1\text{,}42\cdot10^{-22}\,\mathrm{kg\,m/s}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-elektronmikro">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Anta at det minste objektet vi kan se med et mikroskop, har samme
+størrelse som bølgelengden til strålingen. I et elektronmikroskop brukes elektroner som stråling, i motsetning til tradisjonelle mikroskoper,
+hvor man bruker fotoner.</p>
+                    <figure>
+                        <img src="elektronmikroskop.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+<p>Vi ønsker å se et virus med diameter 20 nm.</p>
+<p><strong>a) </strong>Bestem den kinetiske energien elektronene i et elektronmikroskop må ha for at vi skal se viruset.</p>
+I et mikroskop som bruker fotoner, har fotonene energien du fant i a).
+<p><strong>b) </strong>Kan vi se viruset i dette mikroskopet?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(E_k=\frac{h^2}{2m_e\lambda^2}=6\text{,}0\cdot10^{-22}\,\mathrm{J}\)</p>
+                            <p><strong>b) </strong>Nei, \(\lambda=\frac{hc}{E}=3\text{,}3\cdot10^{-4}\,\mathrm{m}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-scinti">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Scintigrafi er en medisinsk avbildningsteknikk. Gammafotoner sendes ut fra et radioaktivt sporstoff i
+kroppen til pasienten og detekteres av et gammakamera. På vei ut av kroppen kan fotonene
+kollidere med elektroner i vevet.</p>
+                    <figure>
+                        <img src="scinti.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 67%;">
+                    </figure>
+                    <p>Et gammafoton med frekvens \(3\text{,}6 \cdot 10^{19} \text{ Hz}\) treffer et elektron
+                        i vevet. Frekvensen til fotonet etter
+kollisjonen er \(3\text{,}0 \cdot 10^{19} \text{ Hz}\). Anta at elektronet er fritt og i ro før det blir truffet.</p>
+
+<p><strong>a) </strong>Hva heter fenomenet?</p>
+<p><strong>b) </strong>Vis at elektronet får kinetisk energi \(4\text{,}0 \cdot 10^{-15} \text{ J}\).</p>
+<p><strong>c) </strong>Hvor stor fart får elektronet?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>Comptoneffekt &emsp; <strong>b) </strong>\(E_k = hf_0 - hf\) &emsp;
+                                <strong>c) </strong>\(E_k = \left(\gamma - 1\right)mc^2 \;\; \Rightarrow \;\; v = c \cdot \sqrt{1 - \left(\frac{mc^2}{mc^2 + E_k}\right)^2 } = 9\text{,}0 \cdot 10^7 \text{ m/s} \)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+
+
+
+            <section id="del-3">
+                <h2>Bølgefunksjonen</h2>
+
+                <article class="exercise" id="oppgave-13">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et elektron beveger seg mot høyre. Figuren illustrerer hvordan klassisk fysikk beskriver
+                        bevegelsen (øverst) og hvordan kvantefysikk beskriver bevegelsen (nederst).</p>
+                    <figure>
+                        <img src="kvantVSkl.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 67%;">
+                    </figure>
+                    <p>Ta utgangspunkt i figuren for å forklare forskjellen mellom en klassisk partikkel og
+                        en kvantepartikkel.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-14">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En kvantepartikkel beveger seg mot høyre i \(x\)-retning. Egenskapene til kvantepartikkelen
+                        beskrives av en bølgefunksjon \(\Psi\) som er avhengig av posisjon og tid. Figuren
+                        nedenfor viser bølgefunksjonen ved to ulike tidspunkter, \(t_0\) og \(t_1\).</p>
+                    <figure>
+                        <img src="KvantH.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <p>Ved tidspunktet \(t_0\) er uskarpheten i posisjonen \(\Delta x_0\), og den minste mulige
+                        uskarpheten i bevegelsesmengden er \(\Delta p_0\).</p>
+                    <p>Hva kan du si om uskarpheten i posisjonen \(\Delta x_1\), og den minste mulige uskarpheten
+                        i bevegelsesmengden \(\Delta p_1\) ved tidspunktet \(t_1\)?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-15">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Figuren nedenfor viser den kvadrerte av absoluttverdien av bølgefunksjonen for en kvantepartikkel.</p>
+                    <figure>
+                        <img src="sanns2.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 42%;">
+                    </figure>
+                    <p>Hvilken informasjon gir arealet av det skraverte området?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Sannsynligheten for å finne partikkelen i det skraverte intervallet</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-16">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Figuren viser bølgefunksjonen \(\Psi\) som funksjon av posisjon \(x\) for et elektron</p>
+                    <figure>
+                        <img src="kvanteSanns.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <p>I hvilket av intervallene er det minst sannsynlig å finne elektronet?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-17">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Figuren viser bølgefunksjonen til en partikkel som funksjon av posisjonen.</p>
+                    <figure>
+                        <img src="kvadrering.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 42%;">
+                    </figure>
+                    <p>Tegn en skisse av en graf som viser sannsynlighetsfordelingen til partikkelen.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Grafen til \(</p>
+                            <p>\Psi(x)</p>
+                            <p>^2\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-bølgefunksjoner">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En kvantepartikkel er i området mellom \(x = 0 \text{ nm}\) og \(x = 40 \text{ nm}\).
+                        Altså er sannsynligheten 100 %
+for å finne partikkelen i dette området. Grafene viser to mulige bølgefunksjoner for partikkelen.
+Du kan lese av bølgelengden til kvantepartikkelen i hver av grafene.</p>
+                    <figure>
+                        <img src="bølgefunksjoner.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 67%;">
+                    </figure>
+                    <p>Marie og Albert diskuterer bølgefunksjonene og kommer med følgende påstander:</p>
+                    <p>Marie: "Det er like sannsynlig å finne partikkelen mellom \(x = 0\) nm og \(x = 20\) nm for begge
+bølgefunksjonene."</p>
+<p>Albert: "Partikkelen har like mye kinetisk energi for begge bølgefunksjonene."</p>
+<p>Vurder påstandene.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Marie sin påstand stemmer. Albert sin påstand stemmer ikke.
+                                <br>NB: På en prøve må du begrunne svaret.
+                            </p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-18">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Figurene viser bølgefunksjonene \(\Psi_1\) og \(\Psi_2\) til to elektroner. Begge elektronene
+                        befinner seg i intervallet 0 &lt; \(x\) &lt; \(L\). Bølgelengdene til elektronene er
+                        markert i figurene.</p>
+                    <figure>
+                        <img src="2el.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 67%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Hvilket elektron har høyest energi?</div>
+                    <p>I resten av oppgaven setter vi \(L=10\) Å.</p>
+                    <div class="subtask"><strong>b) </strong>Bestem sannsynligheten for å finne elektron 1
+                        mellom \(x=0\) og \(x=2\) Å.</div>
+                    <p>Albert påstår at det er like sannsynlig å finne elektron 2 mellom \(x=0\) Å og \(x=1\text{,}0\)
+                        Å som det er å finne det mellom \(x=1\text{,}0\) Å og \(x=2\text{,}0\) Å.</p>
+                    <div class="subtask"><strong>c) </strong>Vurder påstanden.</div>
+                    <p>Forventningsverdien til posisjonen til en partikkel er gjennomsnittet av hvor vi finner
+                        partikkelen hvis vi gjør mange målinger av posisjonen.</p>
+                    <div class="subtask"><strong>d) </strong>Forklar at forventningsverdien til posisjonen
+                        til begge elektronene er \(L/2\).</div>
+                    <div class="subtask"><strong>e) </strong>Hvilket elektron har størst uskarphet i posisjon?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>d) </strong>Sannsynlighetsfordelingene er symmetriske om \(x=\frac{L}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-19">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Figuren viser bølgefunksjonen for et elektron.</p>
+                    <figure>
+                        <img src="friel.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <p>Bølgelengden er \(1\text{,}00\cdot10^{-10}\,\mathrm{m}\) og uskarpheten i posisjon er
+                        \(2\text{,}0\cdot10^{-10}\,\mathrm{m}\).</p>
+                    <p>Bestem farten og den minimale uskarpheten i farten for elektronet.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(v=\frac{h}{m_e\lambda}=7\text{,}27\cdot10^6\,\mathrm{m/s}\), \(\Delta v_{\min}=\frac{h}{4\pi m_e\Delta x}=2\text{,}9\cdot10^5\,\mathrm{m/s}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-20">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Figuren viser bølgefunksjonen for et foton.</p>
+                    <figure>
+                        <img src="frifo.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <p>Bølgelengden er \(1\text{,}00\cdot10^{-10}\,\mathrm{m}\) og uskarpheten i posisjon er
+                        \(2\text{,}0\cdot10^{-10}\,\mathrm{m}\).</p>
+                    <p>Bestem bevegelsesmengden og den minimale uskarpheten i bevegelsesmengden for fotonet.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(p=\frac{h}{\lambda}=6\text{,}63\cdot10^{-24}\,\mathrm{kg\,m/s}\), \(\Delta p_{\min}=\frac{h}{4\pi\Delta x}=2\text{,}6\cdot10^{-25}\,\mathrm{kg\,m/s}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-21">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Nedenfor ser du den kvadrerte av bølgefunksjonen til to kvantepartikler.</p>
+                    <figure>
+                        <img src="ABkvant.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 67%;">
+                    </figure>
+                    <p>Hvilken av kvantepartiklene har størst uskarphet i posisjon?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-22">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Et elektron er i en boks med lengde \(1\text{,}0\,\mathrm{Å}\).</p>
+                    <figure>
+                        <img src="Elboks.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 33%;">
+                    </figure>
+                    <p>Bølgefunksjonen til elektronet er</p>
+                    <div class="display-math">\[ \Psi(x) = \sqrt{2}\cdot \sin\left( n \cdot \pi \cdot x \right) \;\;\;,\;\;\; x \in [0,\;1] \]</div>
+                    <p>hvor \(x\) måles i Å, og hvor \(n\) er et heltall.</p>
+                    <div class="subtask"><strong>a) </strong>Tegn grafen til \(|\Psi(x)|^2\) for \(n\) = 1,
+                        \(n\) = 2, \(n=3\) og \(n=4\).</div>
+                    <div class="subtask"><strong>b) </strong>Løs integralet</div>
+                    <div class="display-math">\[  \int_0^1 \left(\Psi(x)\right)^2 dx \]</div>
+                    <div class="subtask">og gi en praktisk tolkning av svaret.</div>
+                    <p>Forventningsverdien til elektronet \(\langle\) \(x\) \(\rangle\) er definert som gjennomsnittet
+                        av der vi finner elektronet hvis vi gjør mange målinger av posisjonen. Forventningsverdien
+                        kan regnes ut med formelen</p>
+                    <div class="display-math">\[  \langle x \rangle = \int_0^1 x \cdot \left(\Psi(x)\right)^2 dx \]</div>
+                    <div class="subtask"><strong>c) </strong>Vis at forventningsverdien er \(x=0\text{,}50\)
+                        for alle verdier av \(n\).
+                        <br> &emsp; Forklar at vi kunne sett dette fra oppgave a) uten å regne.</div>
+                    <p>Uskarpheten i posisjon er definert som</p>
+                    <div class="display-math">\[ \Delta x = \sqrt{\int_0^1 \left( x - \langle x \rangle  \right)^2 \cdot \left(\Psi(x)\right)^2 dx }  \]</div>
+                    <div class="subtask"><strong>d) </strong>Vis at uskarpheten øker når \(n\) øker.
+                        <br> &emsp; Forklar at vi kunne sett dette fra oppgave a) uten å regne.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(</p>
+                            <p>\Psi(x)</p>
+                            <p>^2=2\sin^2(n\pi x)\), med \(n\) topper</p>
+                            <p><strong>b) </strong>\(\int_0^1 2\sin^2(n\pi x)\,dx=1\), sannsynlighet 100 %</p>
+                            <p><strong>c) </strong>\(\langle x\rangle=\int_0^1 2x\sin^2(n\pi x)\,dx=0\text{,}50\)
+                                på grunn av symmetri</p>
+                            <p><strong>d) </strong>\(\Delta x=\sqrt{\frac{1}{12}-\frac{1}{2n^2\pi^2}}\), som
+                                øker med \(n\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-4">
+                <h2>Kvantisering og tunnelering</h2>
+
+                <article class="exercise" id="oppgave-23">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I sola smelter protoner sammen og lager heliumkjerner. For at dette skal skje må protonene
+                        komme veldig nærme hverandre. Fordi protonene frastøter hverandre med elektriske krefter,
+                        krever dette veldig mye kinetisk energi.</p>
+                    <figure>
+                        <img src="Fusjon.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 37%;">
+                    </figure>
+                    <p>Et fenomen i kvantefysikk gjør at protonene kan smelte sammen selv om de ifølge klassisk
+                        fysikk ikke har nok energi .</p>
+                    <p>Hva kalles dette fenomenet?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Kvantemekanisk tunnelering</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-24">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En kule med masse \(m=1\text{,}66\) \(\cdot\) 10\(^{-27}\) kg er i en grop med bredde
+                        \(2\text{,}0\,\mathrm{Å}\). Ifølge klassisk fysikk har ikke kula nok energi til å komme
+                        ut av gropa.</p>
+                    <figure>
+                        <img src="brønn.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 42%;">
+                    </figure>
+                    <p>De blå grafene viser kulas bølgefunksjon for det laveste energinivået \(n\) = 1, det
+                        tredje laveste energinivået \(n=3\) og det femte laveste \(n=5\).</p>
+                    <figure>
+                        <img src="gropPhi.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 77%;">
+                    </figure>
+                    <p>De grå grafene viser den kvadrerte bølgefunksjonen innenfor gropa. <br> Arealene av
+                        de skraverte områdene er \(A_1\) = 0,983, \(A_3=0\text{,}961\) og \(A_5=0\text{,}924\).</p>
+                    <div class="subtask"><strong>a) </strong>Gi en praktisk tolkning av \(A_1\), \(A_3\) og \(A_5\).</div>
+                    <div class="subtask"><strong>b) </strong>Vis at den kinetiske energien til kula kan skrives som</div>
+                    <div class="display-math">\[ E = \frac{1}{2}mv^2 = \frac{h^2}{2m\lambda^2} \]</div>
+                    <div class="subtask">hvor \(\lambda\) er bølgelengden til kula.</div>
+                    <div class="subtask"><strong>c) </strong>Bruk uttrykket for \(E\) og gjør avlesninger for
+                        å bestemme \(E_1\), \(E_3\) og \(E_5\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>Sannsynligheten for å finne kula inne i gropa: 98,3 %, 96,1
+                                % og 92,4 %</p>
+                            <p><strong>b) </strong>\(p=mv=\frac{h}{\lambda}\Rightarrow E_k=\frac{p^2}{2m}=\frac{h^2}{2m\lambda^2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-25">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et elektron er sperret inne i en boks med bredde \(L=1\text{,}0\) Å.</p>
+                    <figure>
+                        <img src="boks10Å.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 24%;">
+                    </figure>
+                    <p>Når det kreves uendelig mye energi for å komme ut av boksen er det ikke mulig med tunnelering.
+                        Det vil da være et helt antall halve bølgelengder i brønnen, slik at de fire første
+                        mulige bølgefunksjonene til elektronet er gitt ved følgende:</p>
+                    <figure>
+                        <img src="lambdaBrønn.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 60%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Vis at den kinetiske energien \(E_k=\frac{1}{2}mv^2\)
+                        kan skrives som</div>
+                    <div class="display-math">\[ E_k = \frac{h^2}{8mL^2}\cdot n^2 \]</div>
+                    <div class="subtask"><strong>b) </strong>Hvor stor fart har elektronet når \(n=1\)?</div>
+                    <div class="subtask"><strong>c) </strong>Hva mener vi med at energien er kvantisert?</div>
+                    <p>En fotball med masse \(0\text{,}50\,\mathrm{kg}\) er sperret inne i en boks med bredde
+                        \(1\text{,}0\,\mathrm{m}\).</p>
+                    <div class="subtask"><strong>d) </strong>Hvor stor fart har fotballen når \(n=1\)?</div>
+                    <div class="subtask"><strong>e) </strong>Hva er \(n\) hvis farten til fotballen er \(1\text{,}0\,\mathrm{m/s}\)?</div>
+                    <div class="subtask"><strong>f) </strong>Forklar at vi kan se bort fra kvantiseringen av
+                        energien til fotballen.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(L=\frac{n\lambda}{2}\Rightarrow E_k=\frac{h^2}{2m\lambda^2}=\frac{h^2n^2}{8mL^2}\)</p>
+                            <p><strong>b) </strong>\(v=\frac{h}{2m_eL}=3\text{,}64\cdot10^6\,\mathrm{m/s}\)</p>
+                            <p><strong>c) </strong>Bare bestemte energiverdier er tillatt</p>
+                            <p><strong>d) </strong>\(v=6\text{,}63\cdot10^{-34}\,\mathrm{m/s}\)</p>
+                            <p><strong>e) </strong>\(n=\frac{2mLv}{h}=1\text{,}51\cdot10^{33}\)</p>
+                            <p><strong>f) </strong>Avstanden mellom tillatte energinivåer er svært liten.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-26">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En pendel svinger fram og tilbake mellom \(x_{\text{Min}}\) og \(x_{\text{Maks}}\).</p>
+                    <figure>
+                        <img src="pendel.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 33%;">
+                    </figure>
+                    <p>Ved et tilfeldig tidspunkt tar vi et bilde av pendelen.</p>
+                    <div class="subtask"><strong>a) </strong>Forklar at det er større sannsynlighet for at
+                        pendelen er nærme \(x_{\text{Min}}\) eller \(x_{\text{Maks}}\), enn at den er nærme
+                        midten av bevegelsen.</div>
+                    <p>Grafen nedenfor viser sannsynlighetsfordelingen for posisjonen til pendelen.</p>
+                    <figure>
+                        <img src="kvantpend.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 52%;">
+                    </figure>
+                    <div class="subtask"><strong>b) </strong>Hvorfor er grafene høyere i ytterkantene enn på midten?</div>
+                    <p>Ifølge klassisk fysikk (svart graf) kan bildet vi tar av pendelen bare vise at den er
+                        mellom \(x_{\text{Min}}\) og \(x_{\text{Maks}}\), men et fenomen i kvantefysikken gjør
+                        at bildet kan vise at pendelen er utenfor dette området.</p>
+                    <div class="subtask"><strong>c) </strong>Hva kalles dette fenomenet?</div>
+                    <div class="subtask"><strong>d) </strong>Forklar at arealet under den svarte grafen er
+                        like stort som arealet under den blå grafen.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>Pendelen beveger seg saktere nær ytterpunktene.</p>
+                            <p><strong>b) </strong>Pendelen oppholder seg lengre tid nær ytterpunktene.</p>
+                            <p><strong>c) </strong>Tunnelering</p>
+                            <p><strong>d) </strong>Begge sannsynlighetsfordelingene er normalisert til 1</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-27">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>I en klassisk modell av hydrogenatomet går elektronet rundt protonet i en sirkelbane,
+                        tilsvarende slik planetene går i sirkelbaner rundt sola.</p>
+                    <figure>
+                        <img src="e.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 17%;">
+                    </figure>
+                    <div class="subtask"><strong>a) </strong>Vis at den kinetiske energien til elektronet da
+                        er gitt ved</div>
+                    <div class="display-math">\[ E_k = \frac{k_e \cdot e^2}{2r} \]</div>
+                    <p>Ifølge en litt forenklet kvantemekanisk modell av hydrogenatomet går elektronet i en
+                        slags sirkelbane på en slik måte at det er et helt antall bølgelengder på ett omløp.
+                        Figuren viser et forsøk på å illustrere dette når det er 4 og 6 hele bølger på et omløp.</p>
+                    <figure>
+                        <img src="Hkvant.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 33%;">
+                    </figure>
+                    <div class="subtask"><strong>b) </strong>Forklar at 2\(\pi\) \(r=n\) \(\cdot\) \(\lambda=n\)
+                        \(\cdot\) \(\frac{h}{mv}\) hvor \(n\) er et heltall.</div>
+                    <div class="subtask"><strong>c) </strong>Vis at den kinetiske energien til elektronet,
+                        \(E_k=\frac{1}{2}mv^2\), kan uttrykkes ved</div>
+                    <div class="display-math">\[  E_k = \frac{B}{n^2} \]</div>
+                    <div class="subtask">&emsp; hvor \(B=2\text{,}17\) \(\cdot\) 10\(^{-18}\) J.</div>
+                    <div class="subtask"><strong>d) </strong>Forklar hva som menes med at energien til elektronet
+                        er kvantisert.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong>\(\frac{k_ee^2}{r^2}=\frac{mv^2}{r}\Rightarrow E_k=\frac{k_ee^2}{2r}\)</p>
+                            <p><strong>b) </strong>\(2\pi r=n\lambda=\frac{nh}{mv}\)</p>
+                            <p><strong>c) </strong>\(r=\frac{n^2h^2}{4\pi^2mk_ee^2}\Rightarrow E_k=\frac{2\pi^2mk_e^2e^4}{h^2n^2}=\frac{2\text{,}17\cdot10^{-18}\,\mathrm{J}}{n^2}\)</p>
+                            <p><strong>d) </strong>Bare diskrete energinivåer er tillatt</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section class="print-answers" id="fasit">
+                <h2>Fasit</h2>
+            </section>
+        </main>
+        <script>
+            // Nummerer oppgavene og bygg utskriftsfasiten fra samme kilde.
+            // Kjøres ved innlasting, før MathJax behandler formlene.
+            const fasit = document.getElementById('fasit');
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                document.querySelectorAll('[data-oppgave-ref]').forEach(ref => {
+                    if ('oppgave-' + ref.dataset.oppgaveRef === oppgave.id) ref.textContent = index + 1;
+                });
+            });
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                const nummer = index + 1;
+                const overskrift = oppgave.querySelector('header h3');
+                if (overskrift) overskrift.textContent = `Oppgave ${nummer}`;
+                const svar = oppgave.querySelector('.screen-answer .answer');
+                const rad = document.createElement('div');
+                rad.className = 'print-answer';
+                const etikett = document.createElement('strong');
+                etikett.textContent = nummer;
+                const innhold = document.createElement('div');
+                if (svar) innhold.innerHTML = svar.innerHTML;
+                else innhold.textContent = 'Ingen fasit oppgitt';
+                rad.append(etikett, innhold);
+                fasit.append(rad);
+            });
+        </script>
+    </body>
+</html>
