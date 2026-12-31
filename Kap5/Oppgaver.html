@@ -40,7 +40,11 @@
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p>Ingen fasit oppgitt.</p>
+                                                <figure>
+                        <img src="MagnetLøsning.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 42%;">
+                    </figure>
                         </div>
                     </details>
                 </article>
@@ -62,7 +66,11 @@
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p>Ingen fasit oppgitt.</p>
+                    <figure>
+                        <img src="superPosLøsning.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 55%;">
+                    </figure>
                         </div>
                     </details>
                 </article>
@@ -86,37 +94,12 @@
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p>Pingviner (jordas magnetiske nordpol i fysisk forstand ligger nær den geografiske
-                                sørpolen)</p>
+                            <p>Pingviner (jordas magnetiske nordpol ligger ved den geografiske sørpolen)</p>
                         </div>
                     </details>
                 </article>
 
-                <article class="exercise" id="oppgave-4">
-                    <header>
-                        <h3>Oppgave</h3>
-                        <span class="aid">Uten hjelpemidler</span>
-                    </header>
-
-                    <p>I et forsøk undersøkes sammenhengen mellom avstand og magnetisk flukstetthet fra en lang rett
-strømførende leder. Lederen henger loddrett, slik bildet til venstre viser. Et kompass ligger på bordet.
-Det blir påvirket av både feltet fra lederen og jordmagnetfeltet. Når det ikke går strøm i lederen, vil
-den røde pilen på kompasset peke mot nord og rett på lederen. Når det går strøm i lederen, vil pila
-dreie og vise retningen til det samlede feltet i horisontalplanet.</p>
-                    <figure>
-                        <img src="kompassforsøk.png"
-                             alt="Illustrasjon til oppgaveteksten."
-                             style="width: 77%;">
-                    </figure>
-                    <p>Høst 2020....</p>
-
-                    <details class="screen-answer">
-                        <summary>Fasit</summary>
-                        <div class="answer">
-                            <p>Ingen fasit oppgitt.</p>
-                        </div>
-                    </details>
-                </article>
+               
 
             </section>
 
@@ -148,7 +131,7 @@ dreie og vise retningen til det samlede feltet i horisontalplanet.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>c) </strong>\(r=\frac{mv}{|q|B}\)<br>
+                            <p><strong>a) </strong> høyre neg., og venstre pos. &emsp;<strong>b) </strong> høyre &emsp;<strong>c) </strong>\(r=\frac{mv}{|q|B}\) &emsp;
                             <strong>d) </strong>\(t=\frac{\pi m}{|q|B}\)</p>
                         </div>
                     </details>
@@ -176,9 +159,14 @@ dreie og vise retningen til det samlede feltet i horisontalplanet.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>b) </strong>Kraften står alltid vinkelrett på farten og virker som sentripetalkraft.<br>
+                            <p><strong>a) </strong> med klokka &emsp; <strong>b) </strong>Kraften står alltid vinkelrett på farten og virker som sentripetalkraft.<br>
                             <strong>c) </strong>\(r=\frac{m_ev}{eB}=1\text{,}42\,\mathrm{cm}\), \(T=\frac{2\pi m_e}{eB}=11\text{,}2\,\mathrm{ns}\)<br>
-                            <strong>d) </strong>\(t\approx142\,\mathrm{ns}\)</p><pre><code>t = 0\nfor n in range(1, 21):\n    B = (3.20 + n*0.20)*1e-3\n    t += 2*3.141592653589793*9.11e-31/(1.60e-19*B)\nprint(t)</code></pre>
+                            <strong>d) </strong>\(t\approx142\,\mathrm{ns}\)</p>
+                            <pre><code>t = 0
+for n in range(1, 21):
+     B = (3.20 + n*0.20)*1E-3
+     t = t + 2*pi*9.11E-31/(1.60E-19*B)
+print(t)</code></pre>
                         </div>
                     </details>
                 </article>
@@ -212,6 +200,8 @@ dreie og vise retningen til det samlede feltet i horisontalplanet.</p>
                         <summary>Fasit</summary>
                         <div class="answer">
                             <p><strong>a) </strong>Magnetkraften står vinkelrett på farten og virker som sentripetalkraft.<br>
+                                <strong>b) </strong> \(\frac{mv^2}{r} = qvB \;\; \Rightarrow \;\; r = \frac{mv}{qB} = 3\text{,}8 \cdot 10^{-7} \text{ m}\)<br>
+                                <strong>c) </strong> \(qvB = qE \;\; \Rightarrow \;\; E = vB = 6\text{,}0 \cdot 10^5 \text{ N/C}\) oppover, langs papirplanet <br>
                             <strong>d) </strong>Protonet går rett fram, siden begge kreftene skifter retning og fortsatt opphever hverandre.</p>
                         </div>
                     </details>
@@ -254,7 +244,7 @@ spenningen mellom platene er \(U_2 = 60 \text{ V}\).</div>
                             <strong>b) </strong>\(E=\frac{U_2}{d}=1200\,\mathrm{V/m}\)<br>
                             <strong>c) </strong>\(eE=evB\)<br>
                             <strong>d) </strong>\(v=\frac{U_2}{dB}\Rightarrow\frac{e}{m_e}=\frac{1}{2U_1}\left(\frac{U_2}{dB}\right)^2\)<br>
-                            <strong>e) </strong>Relativistisk kinetisk energi må brukes ved høy fart.</p>
+                            <strong>e) </strong>Relativistisk kinetisk energi må brukes ved høy fart: \(eU_1 = (\gamma - 1)mc^2 \neq \frac{1}{2}mv^2\) når \(v \rightarrow c\).</p>
                         </div>
                     </details>
                 </article>
@@ -288,7 +278,8 @@ spenningen mellom platene er \(U_2 = 60 \text{ V}\).</div>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>b) </strong>\(v=\frac{E}{B}\), \(qvB=\frac{mv^2}{r}\Rightarrow m=\frac{qrB^2}{E}\)<br>
+                            <p><strong>a) </strong>magnetfelt ut av papirplanet, og elektrisk felt oppover langs papirplanet<br>
+                                <strong>b) </strong>\(v=\frac{E}{B}\), \(qvB=\frac{mv^2}{r}\Rightarrow m=\frac{qrB^2}{E}\)<br>
                             <strong>c) </strong>Rett gjennom filteret, deretter sirkelbane med radius \(2r\)<br>
                             <strong>d) </strong>Magnetkraften er større enn den elektriske kraften, og ionet avbøyes.<br>
                             <strong>e) </strong>Massen påvirker akselerasjonen, men ikke hvilken fart som slipper rett gjennom.</p>
@@ -346,22 +337,20 @@ spenningen mellom platene er \(U_2 = 60 \text{ V}\).</div>
                              alt="Illustrasjon til oppgaveteksten."
                              style="width: 37%;">
                     </figure>
-                    <div class="subtask"><strong>a) </strong> Hvilken retning har det magnetiske feltet og det
-                        elektriske feltet når ionene følger banen som er vist i figuren ovenfor?</div>
+                    <div class="subtask"><strong>a) </strong> Bruk figuren til å bestemme retning til det magnetiske og det elektriske feltet.</div>
                     <div class="subtask"><strong>b) </strong> Hvor stor er den magnetiske kraften som virker på
                         ionene som går rett fram i fartsfilteret?</div>
                     <div class="subtask"><strong>c) </strong> Hvor stor er den elektriske feltstyrken \(E\) i
                         fartsfilteret?</div>
-                    <p>Massen til en kobberisotop er \(1\text{,}04\cdot10^{-25}\,\mathrm{kg}\).</p>
-                    <div class="subtask"><strong>d) </strong> Bestem baneradien til isotopen dersom den blir
-                        ionisert til \(\mathrm{Cu}^{2+}\) og sendt inn i massespektrografen med farten
-                        \(2\text{,}00\cdot10^{5}\,\mathrm{m/s}\) .</div>
+                    <p>Massen til en kobberisotop \(\mathrm{Cu}^{2+}\) er \(1\text{,}04\cdot10^{-25}\,\mathrm{kg}\).</p>
+                    <div class="subtask"><strong>d) </strong> Bestem baneradien hvis farten er \(2\text{,}00\cdot10^{5}\,\mathrm{m/s}\) .</div>
 
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>b) </strong>\(F=2evB=9\text{,}60\cdot10^{-15}\,\mathrm{N}\)<br>
-                            <strong>c) </strong>\(E=vB=3\text{,}00\cdot10^4\,\mathrm{V/m}\)<br>
+                            <p><strong>a) </strong> magnetfelt ut av papirplanet, og elektrisk felt oppover langs papirplanet<br>
+                                <strong>b) </strong>\(F=2evB=9\text{,}60\cdot10^{-15}\,\mathrm{N}\) &emsp;
+                            <strong>c) </strong>\(E=vB=3\text{,}00\cdot10^4\,\mathrm{V/m}\) &emsp;
                             <strong>d) </strong>\(r=\frac{mv}{2eB}=0\text{,}433\,\mathrm{m}\)</p>
                         </div>
                     </details>
@@ -397,8 +386,8 @@ spenningen mellom platene er \(U_2 = 60 \text{ V}\).</div>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>a) </strong>\(n=\frac{mv^2}{2eU}\approx88\)<br>
-                            <strong>b) </strong>\(r=\frac{mv}{eB}=0\text{,}213\,\mathrm{m}\)<br>
+                            <p><strong>a) </strong>\(n=\frac{mv^2}{2eU}\approx88\) &emsp;
+                            <strong>b) </strong>\(r=\frac{mv}{eB}=0\text{,}213\,\mathrm{m}\) &emsp;
                             <strong>c) </strong>\(\frac{eB}{\pi m}=4\text{,}33\cdot10^7\,\mathrm{s^{-1}}\)</p>
                         </div>
                     </details>
@@ -433,8 +422,8 @@ spenningen mellom platene er \(U_2 = 60 \text{ V}\).</div>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>a) </strong>\(\vec F=q\vec v\times\vec B\), \(\vec B=B\hat z\Rightarrow F_x=qv_yB,\ F_y=-qv_xB\)<br>
-                            <strong>b) </strong>\(F_y=qE-qv_xB\), \(\vec a=\frac{\vec F}{m}\)<br>
+                            <p><strong>a) </strong>høyrehåndsregelen gir \(F_x=qv_yB\) og \(F_y=-qv_xB\)<br>
+                            <strong>b) </strong>\(F_y=qE-qv_xB\) og newtons 2. lov: \(\vec a=\frac{\vec F}{m}\) &emsp; 
                             <strong>c) </strong>\(E=vB=1\text{,}2\cdot10^4\,\mathrm{V/m}\)</p>
                         </div>
                     </details>
@@ -665,6 +654,41 @@ protonet seg en avstand \(x_2\) i horisontal retning før det treffer den neders
                         <div class="answer">
                             <p><strong>a) </strong>\(m=\frac{1\text{,}97}{9\text{,}81}=0\text{,}201\,\mathrm{kg}\)<br>
                             <strong>b) </strong>Lineær regresjon: \(B=(1\text{,}04\pm0\text{,}06)\,\mathrm{T}\) (standardfeil)</p>
+                        </div>
+                    </details>
+                </article>
+
+                 <article class="exercise" id="oppgave-4lederfosøk">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>I et forsøk skal noen elever teste Biot-Savarts lov.</p>
+                    
+                    <p>En strømleder henger loddrett og et kompass ligger foran lederen, slik bildet viser.
+Kompasset blir påvirket av både feltet fra lederen og jordmagnetfeltet. Når det ikke går strøm i lederen, vil
+den røde pilen på kompasset peke mot nord og rett på lederen. Når det går strøm i lederen, vil pila
+dreie og vise retningen til det samlede feltet i horisontalplanet.</p>
+                    <figure>
+                        <img src="kompassforsøk.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 77%;">
+                    </figure>
+                    <p>Bildet over viser situasjonen når det går strøm i lederen.</p>
+<p><strong>a) </strong>Hvilken vei går strømmen i lederen?</p>
+<p>Strømstyrken i lederen er 8,4 A, og avstanden \(r=0\text{,}25 \text{ m\).}</p>
+<p><strong>b) </strong>Bruk Biot-Savarts lov for å beregne styrken \(B\) på magnetfeltet.</p>
+<p>Utslaget på kompassnåla er \(\theta = 20^\circ\), og styrken på jordas magnetfelt i horisontalretning er \(1\text{,}54 \cdot 10^{-5} \text{ T}\).</p>
+<p><strong>c) </strong>Bruk dette for å beregne styrken \(B\) på magnetfeltet.</p>
+<p>Usikkerheten i \(r\) er \(\Delta r = 2 \text{ cm}\), usikkerheten i strømstyrken er 3 % og usikkerheten i vinkelen er \(\Delta \theta = 2^\circ\).</p>
+<p><strong>d) </strong>Sammenlign resultatet i oppgave b) og c).</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a) </strong> oppover &emsp; <strong>b) </strong> \(6\text{,}7 \cdot 10^{-6} \text{ T}\) &emsp; <strong>c) </strong> \(5\text{,}6 \cdot 10^{-6} \text{ T}\)<br>
+                            <strong>d) </strong> Usikkerhene i b) og c) er \(\Delta B = 0\text{,}7 \cdot 10^{-6} \text{ T} \) og \(\Delta B = 0\text{,}6 \cdot 10^{-6} \text{ T} \),<br>
+                            &emsp; som gir at det er overenstemmelse mellom resultatene i b) og c).</p>
                         </div>
                     </details>
                 </article>

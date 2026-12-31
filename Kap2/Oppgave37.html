@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flervalgsoppgaver Fysikk 2</title>
+
+<!-- MathJax -->
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+<link rel="stylesheet" href="../FlervalgsStyle.css">
+
+<script src="../FlervalgScript.js" defer></script>
+
+<style>
+img {
+       max-height: 450px; /* Maks høyde */
+    max-width: 500px; /* Maks bredde*/    
+}
+</style>
+</head>
+
+
+<body>
+
+<a href="../index.html">← Tilbake til hovedsiden</a>
+
+<div class="status">
+    <div class="progress-bar">
+        <div class="progress" id="progress"></div>
+    </div>
+    <div class="teller">
+        Riktig: <span id="riktig">0</span> |
+        Feil: <span id="feil">0</span> |
+        Score: <span id="prosent">0</span>%
+    </div>
+</div>
+
+
+
+
+
+
+
+<div class="container">
+    <div class="box">
+        <p>Se figur. </p>
+
+        <p>Lars og Johanna står i en togvogn og kaster ball til hverandre.</p>
+
+        <p>I deres referansesystem beveger ballen seg tilnærmet horisontalt mot Johanna (mot høyre) med en fart 10 m/s.</p>
+
+        <p>Togvognen beveger seg med en fart 30 m/s <em>mot venstre</em>.</p>
+
+        <p><strong>Sett fra utsiden...</strong></p>
+
+        <form id="quiz">
+            <label class="svar">
+                <input type="radio" name="svar" value="feil">
+                <span>beveger ballen seg med en fart 40 m/s.</span>
+            </label>
+            <label class="svar">
+                <input type="radio" name="svar" value="feil">
+                <span>beveger ballen seg med en fart 10 m/s.</span>
+            </label>
+            <label class="svar">
+                <input type="radio" name="svar" value="riktig">
+                <span>beveger ballen seg med en fart 20 m/s.</span>
+            </label>
+        </form>
+
+        <div id="resultat"></div>
+        <button id="neste" onclick="nesteSporsmal()">Neste spørsmål</button>
+    </div>
+
+   <div class="box" style="display: grid; place-items: center;">
+        <img src="BallKastTog.png" alt=" " >
+    </div>
+</div>
+
+
+</body>
+</html>
