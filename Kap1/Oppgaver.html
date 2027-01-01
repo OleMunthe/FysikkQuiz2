@@ -108,15 +108,15 @@ print(t)</code></pre>
                         <summary>Fasit</summary>
                         <div class="answer">
                             <p><strong>a)</strong> \(14\,\mathrm{m/s^2}\) nedover.</p>
-                            <p><strong>b)</strong></p>
-                            <pre><code>m, g, k = 0.25, 9.81, 0.010
-v, t = 10, 0
+                            <p><strong>b)</strong> Standardkode med \(L\) fra oppgaveteksten:</p>
+                            <pre><code>m, g, k = 0.25, 9.81, 0.010 # Konstanter
+v, t = 10, 0 # Startverdier
 dt = 0.0001
 while v &gt; 0:
     a = -g - k*v**2/m
-    v += a*dt
-    t += dt
-print(t)</code></pre><p>Ca. 0,91 s.</p>
+    v = v + a*dt
+    t = t + dt
+print(t)</code></pre>
                         </div>
                     </details>
                 </article>
@@ -140,15 +140,15 @@ print(t)</code></pre><p>Ca. 0,91 s.</p>
                         <div class="answer">
                             <p><strong>a)</strong> \(k=mg/v_{\text{maks}}^2=0\text{,}510\,\mathrm{kg/m}\).</p>
                             <p><strong>b)</strong></p>
-                            <pre><code>m, g = 20, 9.81
+                            <pre><code>m, g = 20, 9.81 # Konstanter
 k = m*g/19.62**2
-s, v, t = 0, 0, 0
+s, v, t = 0, 0, 0 # Startverdier
 dt = 0.001
 while s &lt; 600:
     a = g - k*v**2/m
-    v += a*dt
-    s += v*dt
-    t += dt
+    v = v + a*dt
+    s = s + v*dt
+    t = t + dt
 print(t)</code></pre><p>Ca. 32 s.</p>
                         </div>
                     </details>
@@ -167,6 +167,7 @@ print(t)</code></pre><p>Ca. 32 s.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
+                            <p>\(G\) er konstant og rett ned. \(L\) er mot fartsretningen, og øker når \(v\) øker.</p>
                            <img src="KastMedLuft.png" alt="Fasit" style="width: 42%;">
                         </div>
                     </details>
@@ -510,9 +511,10 @@ horisontalen og snora som holder dokka, er 35°.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>a)</strong> \(F_y=26\cos25^\circ\approx mg=23\text{,}5\,\mathrm{N}\), slik at akselerasjonen er tilnærmet horisontal. \(a=26\sin25^\circ/2\text{,}4=4\text{,}6\,\mathrm{m/s^2}\).</p>
-                            <p><strong>b)</strong> Tyngden nedover, luftmotstanden bakover og snordraget langs snora mot dronen. \(S=mg/\sin35^\circ=8\text{,}6\,\mathrm{N}\).</p>
-                            <p><strong>c)</strong> \(F_x=S\cos35^\circ\), \(F_y=(2\text{,}4+0\text{,}50)g\). Dermed \(F=\sqrt{F_x^2+F_y^2}\approx29\,\mathrm{N}\).</p>
+                            <p><strong>a)</strong> \(F_y=26\cos25^\circ\approx mg=23\text{,}5\,\mathrm{N}\), slik at akselerasjonen er tilnærmet horisontal.<br>
+                                &emsp;  \(a=26\sin25^\circ/2\text{,}4=4\text{,}6\,\mathrm{m/s^2}\). <br>
+                            <strong>b)</strong> Tyngden nedover, luftmotstanden bakover og snordraget langs snora mot dronen. \(S=\frac{mg}{\sin35^\circ}=8\text{,}6\,\mathrm{N}\).</p>
+                            <br><strong>c)</strong> \(F_x=S\cos35^\circ\) og \(F_y=(2\text{,}4+0\text{,}50)g\), som gir \(F=\sqrt{F_x^2+F_y^2}\approx29\,\mathrm{N}\).
                         </div>
                     </details>
                 </article>
@@ -817,7 +819,9 @@ print(v)</code></pre>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p>Luftmotstanden virker mot fartsretningen. Kodene er <code>a = -g*sinu - k*v**2/m</code> når v &gt; 0, og <code>a = -g*sinu + k*v**2/m</code> ellers.</p>
+                            <p>Luftmotstanden virker mot fartsretningen. <br>
+                                Når \(v > 0\): <code>a = -g*sinu - k*v**2/m</code> <br>
+                                Ellers, altså når \(v \leq 0\): <code>a = -g*sinu + k*v**2/m</code> </p>
                         </div>
                     </details>
                 </article>
@@ -836,8 +840,8 @@ print(v)</code></pre>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>a)</strong> Tyngde \(3mg\), normalkraft \(N=3mg\cos30^\circ=3\sqrt{3}mg/2\) og snordrag \(S=9mg/5\) opp langs skråplanet.</p>
-                            <p><strong>b)</strong> \(a=(2mg-3mg\sin30^\circ)/(5m)=g/10\), oppover skråplanet.</p>
+                            <p><strong>a)</strong>                    <figure><img src="trinsefasit.png" alt="Illustrasjon til oppgaven" style="width: 30%;"></figure> </p>
+                            <p><strong>b)</strong> \(a=\frac{2mg-3mg\sin30^\circ}{5m}=\frac{g}{10}\), oppover skråplanet.</p>
                         </div>
                     </details>
                 </article>
@@ -996,8 +1000,7 @@ rotasjonsenergien.</div>
 retning er 8,0 m/s, og startfarten i vertikal retning er 4,0 m/s oppover. Ballen lander
 etter 1,0 s. 
 Se bort fra luftmotstand.</p>
-                    <div class="subtask"><strong>a)</strong> Bestem høyden \(h\).</div>
-                    <div class="subtask"><strong>b)</strong> Bestem lengden på kastet.</div>
+                    <div class="subtask"><strong>a)</strong> Bestem høyden \(h\). &emsp; &emsp; <strong>b)</strong> Bestem lengden på kastet.</div>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
@@ -1087,7 +1090,7 @@ Se bort fra luftmotstand.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p>5,0 m/s</p>
+                            <p>\(10 \cdot \sin 30^\circ = 5,0 \text{ m/s}\)</p>
                         </div>
                     </details>
                 </article>
@@ -1180,7 +1183,7 @@ bryggekanten.</p>
                         <div class="answer">
                             <p><strong>a)</strong> \(0=2+7\text{,}5t-5t^2\) gir \(t\approx1\text{,}73\,\mathrm{s}\) med \(g=10\,\mathrm{m/s^2}\) (ca. 1,8 s med \(g=9\text{,}81\,\mathrm{m/s^2}\)).</p>
                             <p><strong>b)</strong> \(x=15\cos30^\circ\cdot t\approx23\,\mathrm{m}\).</p>
-                            <p><strong>c)</strong> Med \(x=21\text{,}5\,\mathrm{m}\) får vi \(0\text{,}50=2+x\tan30^\circ-gx^2/(2v_0^2\cos^230^\circ)\), som gir \(v_0\approx15\,\mathrm{m/s}\).</p>
+                            <p><strong>c)</strong> Med \(x=21\text{,}5\,\mathrm{m}\) får vi \(0\text{,}50=2+x\tan30^\circ-\frac{gx^2}{2v_0^2\cos^230^\circ}\), som gir \(v_0\approx15\,\mathrm{m/s}\).</p>
                         </div>
                     </details>
                 </article>
@@ -1189,11 +1192,11 @@ bryggekanten.</p>
                                                 <article class="exercise" id="oppgave-6.5">
                     <header>
                         <h3>Oppgave</h3>
-                        <span class="aid">Uten hjelpemidler</span>
+                        <span class="aid">Med kalkulator</span>
                     </header>
                     <p>I et forsøk med skrått kast blir ei stålkule skutt ut fra røret på et kasteapparat.
-Kasteapparatet er stilt inn slik at kula får en startvinkel med horisontalen på \(45^\circ\).
-Fabrikanten av kasteapparatet oppgir at utgangsfarten fra munningen er 3,8 m/s.
+Kasteapparatet er stilt inn slik at kula får en startvinkel med horisontalen på \(45^\circ\).</p>
+<p>Fabrikanten av kasteapparatet oppgir at utgangsfarten fra munningen er 3,8 m/s.
 Munningen på røret og landingsstedet er plassert i samme høyde.</p>
 <p><strong>a) </strong> Beregn hvor kula lander, ut fra opplysningene over.</p>
                     <figure><img src="kastoppbord2.png" alt="Illustrasjon til oppgaven" style="width: 42%;"></figure>
@@ -1210,8 +1213,12 @@ med linjal.</p>
                         <summary>Fasit</summary>
                         <div class="answer">
                             <p><strong>a)</strong> \(d=v_0^2/g\approx1\text{,}44\,\mathrm{m}\) med \(g=10\,\mathrm{m/s^2}\).</p>
-                            <p><strong>b)</strong> Gjennomsnittet er \(1\text{,}4334\,\mathrm{m}\), og halve variasjonsbredden er \(0\text{,}046\,\mathrm{m}\). Altså \(d=(1\text{,}43\pm0\text{,}05)\,\mathrm{m}\).</p>
-                            <p><strong>c)</strong> Uten luftmotstand og med \(g=9\text{,}81\,\mathrm{m/s^2}\) er kastetiden 0,548 s og kastelengden 1,47 m. Begge er omtrent forenlige med målingene og usikkerhetene. Det er derfor rimelig å se bort fra luftmotstand.</p>
+                            <p><strong>b)</strong> Gjennomsnittet er \(1\text{,}4334\,\mathrm{m}\) og  \(\Delta d = \frac{1\text{,}489 - 1\text{,}397}{2} = 0\text{,}046\), 
+                                som gir \(d = 1\text{,}43 \text{ m} \pm 0\text{,}05 \text{ m}\).</p>
+                            <p><strong>c)</strong> Teoretisk tid og lengde med \(v_0 = 3\text{,}8 \text{ m} \) og \(\alpha = 45^\circ\):
+                                \[ h = v_0 \sin 45^\circ \cdot t - \frac{1}{2}gt^2 \Rightarrow t = \frac{2v_0 \sin 45^\circ}{g} = \underline{0\text{,}548 \text{ s }} 
+                                \Rightarrow d = v_0 \cos 45^\circ \cdot t = \underline{1\text{,}47 \text{ m}}\]
+                            &emsp; Svarene er i overenstemmelse med målt kastlengde og tid (med usikkerhet), så vi kan se bort fra luftmotstand. </p>
                         </div>
                     </details>
                 </article>
@@ -1416,7 +1423,7 @@ underlaget. Utgangsfarten til ballen er 20 m/s, og vinkelen med horisontalplanet
                         <summary>Fasit</summary>
                         <div class="answer">
                             <p><strong>a)</strong>   \(14\,\mathrm{m/s}\)   &emsp;  <strong>b)</strong>   \(11\,\mathrm{m/s}\) &emsp;   
-                                      \(c\))   \(14\,\mathrm{m/s}\) (samme som bunnen i oppgave a)</p>
+                                      <strong>c) </strong>   \(14\,\mathrm{m/s}\) (samme som bunnen i oppgave a)</p>
                         </div>
                     </details>
                 </article>
@@ -1443,8 +1450,8 @@ underlaget. Utgangsfarten til ballen er 20 m/s, og vinkelen med horisontalplanet
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>a)</strong> \(\Sigma F=mv^2/r=8000\,\mathrm{N}\), inn mot sentrum.</p>
-                            <p><strong>b)</strong> \(\mu\ge v^2/(rg)=0\text{,}408\), altså minst ca. 0,41.</p>
+                            <p><strong>a)</strong> \(\Sigma F=\frac{mv^2}{r}=8000\,\mathrm{N}\), inn mot sentrum.
+                                &emsp; <strong>b)</strong> \(\mu\ge \frac{v^2}{gr}=0\text{,}41\)</p>
                         </div>
                     </details>
                 </article>
@@ -1459,7 +1466,7 @@ underlaget. Utgangsfarten til ballen er 20 m/s, og vinkelen med horisontalplanet
                     <p>En buss kjører med konstant banefart \(v\) i en horisontal sirkelbane. Ei kule med masse \(m\)
 henger i ei snor som er festet i taket i bussen. Opphengingspunktet til snora har en horisontal
 avstand \(R\) til sentrum av sirkelbanen. Kula har en horisontal avstand \(r\) fra opphengingspunktet.</p>
-                    <div class="subtask">Bestem summen av kreftene som virker på kula.</div>
+                    <div class="subtask">Bestem et uttrykk for summen av kreftene som virker på kula.</div>
 
                     <details class="screen-answer">
                         <summary>Fasit</summary>
@@ -1477,13 +1484,14 @@ avstand \(R\) til sentrum av sirkelbanen. Kula har en horisontal avstand \(r\) f
                     </header>
                     <figure><img src="plateMedBoks.png" alt="Illustrasjon til oppgaven" style="width: 52%;"></figure>
                     <p>Ei plate roterer i horisontalplanet med omløpstiden \(T\). På
-plata ligger en boks i en avstand \(r\) fra sentrum av plata.
-Friksjonstallet mellom plata og boksen er \(\mu\).</p>
+plata ligger en boks i en avstand \(r = 10 \text{ cm}\) fra sentrum av plata.
+Friksjonstallet mellom plata og boksen er \(\mu = 0\text{,}25\).</p>
                     <div class="subtask">Bestem et uttrykk for den minste omløpstiden \(T\) plata kan ha uten at boksen glir av.</div>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p>\( R = \mu N = \mu mg = \frac{mv^2}{r} = \frac{m4\pi^2 r}{T^2} \;\; \Rightarrow \;\; T = 2\pi \sqrt{\frac{r}{\mu g}}\)
+                            <p>\( R = \mu N = \mu mg = \frac{mv^2}{r} = \frac{m4\pi^2 r}{T^2} \;\; \Rightarrow \;\; T = 2\pi \sqrt{\frac{r}{\mu g}} = 2\pi \sqrt{\frac{0\text{,}10}{0\text{,}25 \cdot 10}} 
+                                = 0\text{,}40 \pi \approx 1\text{,}2 \text{ s}\)
                             </p>
                         </div>
                     </details>
@@ -1497,8 +1505,7 @@ Friksjonstallet mellom plata og boksen er \(\mu\).</p>
                     <figure><img src="Lekefly.png" alt="Illustrasjon til oppgaven" style="width: 37%;"></figure>
                     <p>Et lekefly med masse 200 g henger i en 30 cm lang snor. 
                         En propell på flyet får det til å kjøre i en horisontal sirkel, slik at vinkelen mellom snora og vertikalen er 27\(^\circ\).</p>
-                    <div class="subtask"><strong>a) </strong> Bestem snordraget.</div>
-                    <div class="subtask"><strong>b) </strong> Bestem banefarten og rundetiden.</div>
+                    <div class="subtask"><strong>a) </strong> Bestem snordraget. &emsp; &emsp; <strong>b) </strong> Bestem banefarten og rundetiden.</div>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
@@ -1570,7 +1577,7 @@ målinger med resultat som vist under.</p>
                             <p><strong>b)</strong> \(S\cos\theta=mg\), \(S\sin\theta=ma\), dermed \(a=g\tan\theta\).</p>
                             <p><strong>c)</strong> \(r=L\sin\theta\) og \(a=4\pi^2r/T^2=4\pi^2L\sin\theta/T^2\).</p>
                             <p><strong>d)</strong> Ved å kombinere b) og c) får vi \(g=4\pi^2L\cos\theta/T^2\).</p>
-                            <p><strong>e)</strong> Målingene gir omtrent 9,89, 9,81, 9,59 og 9,44 m/s². Gjennomsnitt og halv variasjonsbredde gir \(g=(9\text{,}7\pm0\text{,}2)\,\mathrm{m/s^2}\).</p>
+                            <p><strong>e)</strong> Målingene gir 9,89, 9,81, 9,59 og 9,44 m/s², som gir \(g=(9\text{,}7\pm0\text{,}2)\,\mathrm{m/s^2}\).</p>
                             <p><strong>f)</strong> \(\cos\theta=mg/S\), \(r=L\sin\theta\) og \(v=\sqrt{rS\sin\theta/m}\approx6\text{,}7\,\mathrm{m/s}\).</p>
                         </div>
                     </details>
@@ -1675,8 +1682,7 @@ vertikalen. Begge snorene er stramme.</p>
                         <summary>Fasit</summary>
                         <div class="answer">
                             <p><strong>a)</strong> Tyngden \(G=1\text{,}96\,\mathrm{N}\) nedover og snordraget \(S=G/\cos30^\circ=2\text{,}27\,\mathrm{N}\) langs snora mot opphenget.</p>
-                            <p><strong>b)</strong> \(v=\sqrt{rg\tan30^\circ}=7\text{,}5\,\mathrm{m/s}\).</p>
-                            <p><strong>c)</strong> \(30^\circ\).</p>
+                            <p><strong>b)</strong> \(v=\sqrt{rg\tan30^\circ}=7\text{,}5\,\mathrm{m/s}\) &emsp; <strong>c)</strong> \(30^\circ\)</p>
                         </div>
                     </details>
                 </article>
@@ -1758,7 +1764,7 @@ fra minst til størst. Husk begrunnelse.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p>\(3mg\)</p>
+                            <p>\(\frac{1}{2}mv^2 = mgh \;\Rightarrow\; v = \sqrt{2gh} \; \Rightarrow \; N = \Sigma F + mg = \frac{mv^2}{r} + mg = 2mg + mg = 3mg\)</p>
                         </div>
                     </details>
                 </article>
@@ -1776,7 +1782,7 @@ fra minst til størst. Husk begrunnelse.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p>\(\frac{mv^2}{R} + \frac{mg}{2}\)</p>
+                            <p>\(\Sigma F_{\text{sentrum}} = \frac{mv^2}{R^2} = N - mg \sin 30^\circ \; \Rightarrow \; N = \frac{mv^2}{R} + \frac{mg}{2}\)</p>
                         </div>
                     </details>
                 </article>
@@ -2105,7 +2111,10 @@ er 50 cm over underlaget?</div>
                             <p><strong>a)</strong> \(v=2\pi rf=15\text{,}1\,\mathrm{m/s}\).</p>
                             <p><strong>b)</strong> Samlet radialt snordrag: størst i bunnen, \(mv^2/r+mg\approx32\,\mathrm{N}\), og minst i toppen, \(mv^2/r-mg\approx30\,\mathrm{N}\).</p>
                             <p><strong>c)</strong> Når steinen er i samme høyde som sirkelens sentrum.</p>
-                            <p><strong>d)</strong> Avhenger av rotasjonsretningen og hvilken side av banen steinen slippes fra; figuren må kontrolleres.</p>
+                            <p><strong>d)</strong> Utgangsvinkelen til startfarten: \(\sin^{-1} \left(\frac{60 \text{ cm}}{80 \text{ cm}}\right) = 41\text{,}41^\circ\)
+                                <br>&emsp; Komponentene av startfarten: \(v_x = 15 \cos 41\text{,}41^\circ = 11\text{,}25 \text{ m/s}\) og \(v_y = 15 \sin 41\text{,}41^\circ = 9\text{,}92 \text{ m/s}\)
+                                <br>&emsp; Lander når: \(h = h_0 + v_y \cdot t - \frac{1}{2}gt^2 \), som med \(abc\)-formelen gir \(t=2\text{,}0719 \text{ s}\).
+                                <br>&emsp; Strekningen blir \(x = v_x \cdot t = 23 \text{ m} \)</p>
                         </div>
                     </details>
                 </article>
@@ -2130,16 +2139,16 @@ banen til pinnen er \(r\).</p>
 <div class="subtask"><strong>c)</strong> Vis at snordraget på pendelkula i det øverste punktet i sirkelbanen rundt pinnen
 kan uttrykkes
 \[ S = mg\left( \frac{2h}{r}- 5\right)\]
-der \(h\) er høyden pendelkula ble sluppet fra i forhold til det laveste punktet i banen.</div>
+&emsp; der \(h\) er høyden pendelkula ble sluppet fra i forhold til det laveste punktet i banen.</div>
 <div class="subtask"><strong>d)</strong> Hvor må pinnen plasseres dersom kula akkurat skal fullføre den vertikale sirkelen
 med stram snor?</div>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
                             <p><strong>a)</strong> \(h=0\text{,}40\,\mathrm{m}\), \(v^2=2gh\), og \(S=mg+mv^2/L=3\text{,}92\,\mathrm{N}\).</p>
-                            <p><strong>b)</strong> Nei. Kravet er \(h\ge 5r/2=0\text{,}45\,\mathrm{m}\). Snora blir slakk ved høyden \(y=(2h+r)/3\approx0\text{,}327\,\mathrm{m}\). Kula fortsetter i et skrått kast og når ca. 0,35 m over bunnpunktet.</p>
+                            <p><strong>b)</strong> Nei, snora blir slakk ved høyden \(y=(2h+r)/3\approx0\text{,}327\,\mathrm{m}\)</p>
                             <p><strong>c)</strong> Energibevaring gir \(v^2=2g(h-2r)\). I toppen er \(S+mg=mv^2/r\), som gir det oppgitte uttrykket.</p>
-                            <p><strong>d)</strong> Sett \(S=0\): \(r=2h/5=0\text{,}16\,\mathrm{m}\) over bunnpunktet.</p>
+                            <p><strong>d)</strong> \(S=0\) gir  \(r=\frac{2h}{5}=0\text{,}16\,\mathrm{m}\) over bunnpunktet.</p>
                         </div>
                     </details>
                 </article>
@@ -2161,10 +2170,9 @@ med stram snor?</div>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>a)</strong> \(G=0\text{,}147\,\mathrm{N}\), \(N=mg\cos28^\circ=0\text{,}130\,\mathrm{N}\). Friksjonen er \(R=(mgh-mv^2/2)/(h/\sin28^\circ)\approx0\text{,}020\,\mathrm{N}\).</p>
-                            <p><strong>b)</strong> \(N=mg+mv^2/r\approx1\text{,}16\,\mathrm{N}\).</p>
-                            <p><strong>c)</strong> Ved siden av loopen: \(N=m(v^2-2gr)/r\approx0\text{,}71\,\mathrm{N}\).</p>
-                            <p><strong>d)</strong> \(N=m(v^2-4gr)/r-mg\approx0\text{,}27\,\mathrm{N}\).</p>
+                            <p><strong>a)</strong> \(G=0\text{,}147\,\mathrm{N}\), \(N=mg\cos28^\circ=0\text{,}130\,\mathrm{N}\) og \(R=0\text{,}020\,\mathrm{N}\)</p>
+                            <p><strong>b)</strong> \(N=mg+mv^2/r\approx1\text{,}16\,\mathrm{N}\) &emsp; <strong>c)</strong> \(N=m(v^2-2gr)/r\approx0\text{,}71\,\mathrm{N}\)</p>
+                            <p><strong>d)</strong> \(N=m(v^2-4gr)/r-mg\approx0\text{,}27\,\mathrm{N}\)</p>
                         </div>
                     </details>
                 </article>
@@ -2196,8 +2204,9 @@ banen.</p>
                         <div class="answer">
                             <p><strong>a)</strong> \(v^2=v_0^2+4gr(1-\mu/\tan\alpha)\), som gir \(v\approx1\text{,}5\,\mathrm{m/s}\).</p>
                             <p><strong>b)</strong> \(N=mg+mv^2/r\approx2\text{,}9\,\mathrm{N}\).</p>
-                            <p><strong>c)</strong> I toppen er \(v_{\text{topp}}^2=gr\), så farten i bunnen må oppfylle \(v_{\text{bunn}}^2=5gr\). Dermed \(v_0=\sqrt{gr(1+4\mu/\tan\alpha)}\approx1\text{,}9\,\mathrm{m/s}\).</p>
-                            <p><strong>d)</strong> Ved kontaktbrudd gir radiallikningen \(v^2=g(y-r)\). Energibevaring gir \(v^2=1\text{,}8^2-2gy\). Dermed \(y=(1\text{,}8^2/g+r)/3\approx0\text{,}15\,\mathrm{m}\).</p>
+                            <p><strong>c)</strong> I toppen er \(v_{\text{topp}}^2=gr\), så farten i bunnen må oppfylle \(v_{\text{bunn}}^2=5gr\).<br>
+                                &emsp; Dette gir \(v_0=\sqrt{gr(1+4\mu/\tan\alpha)}\approx1\text{,}9\,\mathrm{m/s}\).</p>
+                            <p><strong>d)</strong> \(\Sigma F_{\text{sentrum}} = \frac{mv^2}{r} = mg \cdot \frac{\sqrt{2hr-h^2}}{r} \) og \(\frac{1}{2}mv_0^2 = \frac{1}{2}mv^2 + mgh\) gir \(h = 0\text{,}15\,\mathrm{m}\).</p>
                         </div>
                     </details>
                 </article>
@@ -2225,7 +2234,8 @@ banen.</p>
                             <p><strong>a)</strong> Tyngden nedover, normalkraften vinkelrett på skråplanet og friksjonen ned langs skråplanet.</p>
                             <p><strong>b)</strong> \(a=-g(\sin30^\circ+\mu\cos30^\circ)=-3g/4\).</p>
                             <p><strong>c)</strong> I toppen er \(N=0\), så \(mg=mv^2/(2h)\), dvs. \(v=\sqrt{2gh}\).</p>
-                            <p><strong>d)</strong> Friksjonsarbeidet på skråplanet er \(-\mu mg\cos30^\circ\cdot2h=-mgh/2\). Energilikningen gir \(mv_0^2/2=mv^2/2+2mgh+mgh/2\), altså \(v_0=\sqrt{7gh}\).</p>
+                            <p><strong>d)</strong> Friksjonsarbeidet på skråplanet er \(-\mu mg\cos30^\circ\cdot2h=-mgh/2\). 
+                                <br>&emsp; Energibevaring gir \(mv_0^2/2=mv^2/2+2mgh+mgh/2\), altså \(v_0=\sqrt{7gh}\).</p>
                         </div>
                     </details>
                 </article>

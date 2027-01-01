@@ -560,10 +560,6 @@ strømretningen</div>
  <div class="subtask">&emsp; <strong>1) </strong>idet sløyfa kommer inn i feltet</div>           
  <div class="subtask">&emsp; <strong>2) </strong>når sløyfa er helt inne i feltet</div>  
   <div class="subtask">&emsp; <strong>3) </strong>idet sløyfa begynner å gå ut av feltet.</div>  
-   <div class="subtask"><strong>d) </strong>Tegn en skisse som viser farten til sløyfa som funksjon av tiden fra den slippes,
-                        til den er helt ute av magnetfeltet.</div>
-    <div class="subtask"><strong>e) </strong>Skriv en programkode som beregner farten til ledersløyfa idet hele ledersløyfa er
-                        ute av feltet.</div>  
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
@@ -610,15 +606,19 @@ magnetfeltet.</p>
                         <div class="answer">
                             <p><strong>a) </strong>Fluksen endres. \(I=\frac{BLv}{R}=200\,\mathrm{A}\)<br>
                             <strong>b) </strong>\(G=N=3\text{,}43\,\mathrm{N}\), \(F_B=BIL=8\text{,}0\,\mathrm{N}\) mot farten<br>
-                            <strong>c) </strong>Magnetisk bremsing ved inn- og utpassering; ingen bremsing når fluksen er konstant</p>
+                            <strong>c) </strong>Magnetisk bremsing ved inn- og utpassering; ingen bremsing når fluksen er konstant<br> 
+                            <strong>d) </strong> Programkode: </p>
                             <pre><code>x, t, v = 0, 0, 2.0
 dt = 0.0001
-while x &lt; 0.15 and v &gt; 1e-8:
-    a = -0.40**2*0.10**2*v/(0.00040*0.35) if x &lt; 0.05 or x &gt;= 0.10 else 0
+while x &lt; 0.15:
+    if x &lt; 0.05 or x &gt;= 0.10:
+        a = -0.40**2*0.10**2*v/(0.00040*0.35)  
+    else:
+        a = 0
     print(t, a)
-    v += a*dt
-    x += v*dt
-    t += dt</code></pre>
+    v = v + a*dt
+    x = x + v*dt
+    t = t + dt</code></pre>
                         </div>
                     </details>
                 </article>
@@ -649,9 +649,9 @@ er 20 g.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>a) </strong>\(v=\sqrt{\frac{2m_lgs}{m_l+m_v}}=0\text{,}89\,\mathrm{m/s}\)<br>
-                            <strong>b) </strong>\(F_B=\frac{B^2L^2v}{R}\approx m_lg\), dermed \(a\approx0\)<br>
-                            <strong>c) </strong>Både strømmen og feltet snur, så kraftretningen er uendret.<br>
+                            <p><strong>a) </strong>\(v=\sqrt{\frac{2m_lgs}{m_l+m_v}}=0\text{,}89\,\mathrm{m/s}\) &emsp;
+                            <strong>b) </strong>\(F_B=\frac{B^2L^2v}{R}\approx mg\), dermed er \(a\approx0\)<br>
+                            <strong>c) </strong>Både strømmen og feltet snur, så kraftretningen er uendret. &emsp; 
                             <strong>d) </strong>\(t=\frac{0\text{,}080}{0\text{,}89}=0\text{,}090\,\mathrm{s}\) på vei inn</p>
                         </div>
                     </details>
@@ -676,7 +676,8 @@ er 20 g.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p>Fluksen endres når stanga beveger seg. Den induserte strømmen gir en magnetisk kraft mot fartsretningen.</p>
+                            <p>Fluksen endres når stanga beveger seg, noe som gir strøm \(I = \frac{\varepsilon}{R} = \frac{1}{R} \frac{\Delta \Phi}{\Delta t}\)
+                                <br> Lenz lov gir at strømmen gir \(F_m\) mot fartsretningen.</p>
                         </div>
                     </details>
                 </article>
@@ -708,8 +709,14 @@ er 20 g.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>b) </strong>Tyngde nedover, normalkraft normalt på skinnene og magnetisk kraft horisontalt mot bevegelsens horisontale komponent<br>
-                            <strong>c) </strong>\(mg\sin\alpha=\frac{B^2L^2v\cos^2\alpha}{R}\Rightarrow v=1\text{,}16\,\mathrm{m/s}\)<br>
+                            <p><strong>a) </strong>  Lenz og høyrehåndsregel gir strøm mot klokka &emsp; 
+                                <strong>b) </strong> se nedenfor
+                                                    <figure>
+                        <img src="Uløsning.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 60%;">
+                    </figure>
+                            <strong>c) </strong>\(mg\sin\alpha=\frac{B^2L^2v\cos^2\alpha}{R}\Rightarrow v=1\text{,}16\,\mathrm{m/s}\) &emsp; 
                             <strong>d) </strong>\(I=\frac{BLv\cos\alpha}{R}=1\text{,}13\,\mathrm{A}\)</p>
                         </div>
                     </details>
@@ -742,14 +749,16 @@ er 20 g.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>b) </strong>Tyngde, normalkraft og magnetisk kraft opp langs skinnene<br>
-                            <strong>c) </strong>\(I=\frac{BLv}{R}\), \(ma=mg\sin\alpha-BIL\)<br>
+                            <p><strong>a) </strong> Lenz og høyrehåndsoppgave gir strøm med klokka (sett ovenfra) <br>
+                                <strong>b) </strong>Tyngde, normalkraft og magnetisk kraft opp langs skinnene<br>
+                            <strong>c) </strong>\(I=\frac{BLv}{R}\), \(ma=mg\sin\alpha-BIL\) &emsp; 
                             <strong>d) </strong>\(v=\frac{mgR\sin\alpha}{L^2B^2}=1\text{,}72\,\mathrm{m/s}\)<br>
                             <strong>e) </strong>\(s\approx4\text{,}50\,\mathrm{m}\)</p>
                             <pre><code>s, v, t = 0, 0, 0
+sinu = 0.454
 dt = 0.001
 while t &lt; 3:
-    a = 9.81*__import__(&quot;math&quot;).sin(__import__(&quot;math&quot;).radians(27)) - 0.15**2*0.91**2*v/(0.09*0.08)
+    a = 9.81*sinu - 0.15**2*0.91**2*v/(0.09*0.08)
     v += a*dt
     s += v*dt
     t += dt
@@ -826,10 +835,10 @@ print(t)</code></pre>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>a) </strong>\(\bar\varepsilon=\frac{BL\Delta x}{\Delta t}=0\text{,}117\,\mathrm{V}\)<br>
-                            <strong>b) </strong>\(v=\frac{IR}{BL}=0\text{,}48\,\mathrm{m/s}\)<br>
-                            <strong>c) </strong>\(a=\frac{F-BIL}{m}=0\text{,}71\,\mathrm{m/s^2}\)<br>
-                            <strong>d) </strong>\(I\to\frac{F}{BL}=1\text{,}11\,\mathrm{A}\)</p>
+                            <p><strong>a) </strong>\(\bar\varepsilon=\frac{BL\Delta x}{\Delta t}=0\text{,}117\,\mathrm{V}\) &emsp; 
+                            <strong>b) </strong>\(v=\frac{IR}{BL}=0\text{,}48\,\mathrm{m/s}\) &emsp; 
+                            <strong>c) </strong>\(a=\frac{F-BIL}{m}=0\text{,}71\,\mathrm{m/s^2}\) &emsp;
+                            <strong>d) </strong>\(I = \frac{F}{BL}=1\text{,}11\,\mathrm{A}\)</p>
                         </div>
                     </details>
                 </article>
@@ -859,8 +868,8 @@ figuren.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>a) </strong>Tyngde nedover og magnetisk kraft oppover<br>
-                            <strong>b) </strong>\(U=\frac{mgR}{BL}=1\text{,}57\,\mathrm{V}\)<br>
+                            <p><strong>a) </strong>\(mg\) ned og \(F_m\) opp, strøm med klokka &emsp;
+                            <strong>b) </strong>\(U=\frac{mgR}{BL}=1\text{,}57\,\mathrm{V}\) &emsp;
                             <strong>c) </strong>\(v=\frac{U-mgR/(BL)}{BL}=14\text{,}7\,\mathrm{m/s}\)</p>
                         </div>
                     </details>
@@ -882,7 +891,7 @@ figuren.</p>
                                 <article class="exercise" id="oppgave-20tranformator">
                     <header>
                         <h3>Oppgave</h3>
-                        <span class="aid">Uten hjelpemidler</span>
+                        <span class="aid">Med kalkulator</span>
                     </header>
 
                         <p>I et forsøk har noen elever koblet sammen to spoler slik figuren viser. Det settes på en
@@ -906,9 +915,9 @@ figuren.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>a) </strong>\(N_2=\frac{600\cdot16}{6\text{,}5}\approx1477\)<br>
-                            <strong>b) </strong>\(\Phi_{\max}=\frac{U_{\max}T}{2\pi N}=3\text{,}45\cdot10^{-5}\,\mathrm{Wb}\) per vinding<br>
-                            <strong>c) </strong>Samme fluks per vinding for ideell transformator</p>
+                            <p><strong>a) </strong>\(N_2=\frac{600\cdot16}{6\text{,}5}\approx1477\) &emsp;
+                            <strong>b) </strong>\(\Phi_{\max}=\frac{U_{\max}T}{2\pi N}=3\text{,}45\cdot10^{-5}\,\mathrm{Wb}\) per vinding; \(0\text{,}021\,\mathrm{Wb}\)<br>
+                            <strong>c) </strong>Samme fluks per vinding på primær- og sekundærsiden; \(3\text{,}45\cdot10^{-5}\,\mathrm{Wb}\) per vinding, og totalt \(0\text{,}051\,\mathrm{Wb}\) </p>
                         </div>
                     </details>
                 </article>
@@ -931,9 +940,9 @@ figuren.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>a) </strong>\(55\,\mathrm{V}\)<br>
+                            <p><strong>a) </strong>\(55\,\mathrm{V}\) &emsp;
                             <strong>b) </strong>\(100\,\mathrm{Hz}\)<br>
-                            <strong>c) </strong>En varierende magnetisk fluks induserer spenning i sekundærspolen.<br>
+                            <strong>c) </strong>En varierende magnetisk fluks induserer spenning i sekundærspolen. &emsp;
                             <strong>d) </strong>\(40\,\mathrm{A}\) (ideell transformator)</p>
                         </div>
                     </details>
@@ -965,6 +974,7 @@ figuren.</p>
                         <summary>Fasit</summary>
                         <div class="answer">
                             <p><strong>a) </strong>\(\Phi_{\max}=BA=5\text{,}0\cdot10^{-4}\,\mathrm{Wb}\) per vinding<br>
+                            <strong>b) </strong> med klokka (Lenz regel og høyrehåndsregel), rotasjonsretningen har ikke noe å si<br>    
                             <strong>c) </strong>\(\varepsilon_{\max}=NBA\cdot2\pi f=3\text{,}14\,\mathrm{V}\)<br>
                             <strong>d) </strong>Sinuskurve med periode \(0\text{,}20\,\mathrm{s}\) og amplitude \(3\text{,}14\,\mathrm{V}\)</p>
                         </div>
@@ -998,7 +1008,9 @@ figuren.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p><strong>c) </strong>Generatorer i vindkraftverk, vannkraftverk og bølgekraftverk</p>
+                            <p><strong>a) </strong> \(T=0\text{,}10 \text{ s}\) og \(\omega=\frac{2\pi}{T}=20\pi \text{ s}^{-1}\) 
+                                &emsp; <strong>b) \(\varepsilon = R \cdot I = \omega NBA \; \Rightarrow \; B = \frac{R \cdot I}{\omega NA} = 0\text{,}010 \text{ T}\)</strong>
+                                <br><strong>c) </strong>Generatorer i vindkraftverk, vannkraftverk og bølgekraftverk</p>
                         </div>
                     </details>
                 </article>
@@ -1053,7 +1065,7 @@ figuren.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p>Større rotasjonsfart gir større \(\left|\frac{d\Phi}{dt}\right|\) og dermed større maksimal indusert spenning</p>
+                            <p>Større rotasjonsfart gir større \(|\varepsilon| = \left|\frac{d\Phi}{dt}\right|\), siden \(dt\) blir mindre, og dermed større maksimal indusert spenning</p>
                         </div>
                     </details>
                 </article>
@@ -1071,15 +1083,21 @@ figuren.</p>
                              alt="Illustrasjon til oppgaveteksten."
                              style="width: 77%;">
                     </figure>
-                    <p><strong>a) </strong>Tegn det samlede feltet fra de to magnetene i området mellom dem og rundt dem.</p>
-                    <p><strong>b) </strong>Lag en hensiktsmessig figur og gjør rede for strømretningen i spolene når
-                        magnetene beveger seg nedover fra posisjonen vist på bildet over.</p>
-                    <p><strong>c) </strong>Vurder om vi henter ut mer eller mindre energi fra bølgene hvis vi snur den
+                    <p><strong>a) </strong>Tegn feltet rundt magnetene og forklar at det induseres spenning når magnetene går opp og ned.</p>
+                    <p><strong>b) </strong>Vurder om vi henter ut mer eller mindre energi fra bølgene hvis vi snur den
                         øverste magneten.</p>
                     <details class="screen-answer">
                         <summary>Fasit</summary>
                         <div class="answer">
-                            <p>Ingen fasit oppgitt.</p>
+                            <p><strong>a) </strong> Med nordpolene mot hverandre blir det et sterkt, konsentrert magnetfelt ut til sidene.
+                            Fluksendringen gjennom spol blir da veldig stor når magnetene passerer spolene.<br>
+                        <strong>b) </strong> Ved å snu den øverste magneten, får vi mye mindre magnetfelt "presset" ut til sidene, slik at fluksendringen blir mindre,
+                    og vi får hentet ut mindre energi.</p>
+                                                <figure>
+                        <img src="bølge.png"
+                             alt="Illustrasjon til oppgaveteksten."
+                             style="width: 77%;">
+                    </figure>
                         </div>
                     </details>
                 </article>
